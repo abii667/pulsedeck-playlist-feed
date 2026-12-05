@@ -7,14 +7,14 @@
   "country": "RO",
   "countryName": "Romania",
   "sourceUrl": "https://rss.marketingtools.apple.com/api/v2/ro/music/most-played/100/songs.json",
-  "updatedAt": "2026-12-02T03:18:56.000Z",
-  "checkedAt": "2026-12-04T14:51:26.277Z",
-  "status": "stale",
+  "updatedAt": "2026-12-05T16:34:44.000Z",
+  "checkedAt": "2026-12-05T15:38:16.781Z",
+  "status": "fresh",
   "available": true,
   "official": true,
-  "stale": true,
-  "error": "JSON fetch failed: 502 <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>Apple</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
-  "providerError": "JSON fetch failed: 502 <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>Apple</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
+  "stale": false,
+  "error": null,
+  "providerError": null,
   "trackCount": 100,
   "tracks": [
     {
@@ -44,22 +44,22 @@
     },
     {
       "position": 2,
-      "id": "apple:6819802968",
+      "id": "apple:6842594052",
       "provider": "apple-music",
-      "appleId": "6819802968",
-      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "appleId": "6842594052",
+      "title": "VOGUE (feat. FKA twigs & Tame Impala)",
+      "artist": "Don Toliver",
       "artistNames": [
-        "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard"
+        "Don Toliver"
       ],
       "albumTitle": "",
-      "releaseDate": "2026-10-15",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968",
-      "sourceUrl": "https://music.apple.com/ro/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968",
+      "releaseDate": "2026-12-04",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/vogue-feat-fka-twigs-tame-impala/6842594048?i=6842594052",
+      "sourceUrl": "https://music.apple.com/ro/album/vogue-feat-fka-twigs-tame-impala/6842594048?i=6842594052",
       "explicit": false,
       "genres": [
-        "Alternative",
+        "Hip-Hop/Rap",
         "Music"
       ],
       "country": "RO",
@@ -69,6 +69,132 @@
     },
     {
       "position": 3,
+      "id": "apple:6842594054",
+      "provider": "apple-music",
+      "appleId": "6842594054",
+      "title": "$100,000,000",
+      "artist": "Don Toliver",
+      "artistNames": [
+        "Don Toliver"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/%24100-000-000/6842594048?i=6842594054",
+      "sourceUrl": "https://music.apple.com/ro/album/%24100-000-000/6842594048?i=6842594054",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 4,
+      "id": "apple:6812477273",
+      "provider": "apple-music",
+      "appleId": "6812477273",
+      "title": "Flower In A Hurricane",
+      "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+      "artistNames": [
+        "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-11-20",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/flower-in-a-hurricane/6812476961?i=6812477273",
+      "sourceUrl": "https://music.apple.com/ro/album/flower-in-a-hurricane/6812476961?i=6812477273",
+      "explicit": false,
+      "genres": [
+        "Alternative",
+        "Music",
+        "Pop"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 5,
+      "id": "apple:6842594051",
+      "provider": "apple-music",
+      "appleId": "6842594051",
+      "title": "CENTERSTAGE",
+      "artist": "Don Toliver",
+      "artistNames": [
+        "Don Toliver"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-12-04",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/centerstage/6842594048?i=6842594051",
+      "sourceUrl": "https://music.apple.com/ro/album/centerstage/6842594048?i=6842594051",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 6,
+      "id": "apple:6828537514",
+      "provider": "apple-music",
+      "appleId": "6828537514",
+      "title": "Shotta's.",
+      "artist": "Season 25",
+      "artistNames": [
+        "Season 25"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-09-20",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/de/6a/24/de6a24ad-61f6-0e9b-9b55-4a1b837cd173/859747113777.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/shottas/6828537513?i=6828537514",
+      "sourceUrl": "https://music.apple.com/ro/album/shottas/6828537513?i=6828537514",
+      "explicit": false,
+      "genres": [
+        "R&B/Soul",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 7,
+      "id": "apple:6842594056",
+      "provider": "apple-music",
+      "appleId": "6842594056",
+      "title": "NEW LIFE (feat. Ye)",
+      "artist": "Don Toliver",
+      "artistNames": [
+        "Don Toliver"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/new-life-feat-ye/6842594048?i=6842594056",
+      "sourceUrl": "https://music.apple.com/ro/album/new-life-feat-ye/6842594048?i=6842594056",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 8,
       "id": "apple:202117984",
       "provider": "apple-music",
       "appleId": "202117984",
@@ -95,32 +221,7 @@
       ]
     },
     {
-      "position": 4,
-      "id": "apple:6828537514",
-      "provider": "apple-music",
-      "appleId": "6828537514",
-      "title": "Shotta's.",
-      "artist": "Season 25",
-      "artistNames": [
-        "Season 25"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-09-20",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/de/6a/24/de6a24ad-61f6-0e9b-9b55-4a1b837cd173/859747113777.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/shottas/6828537513?i=6828537514",
-      "sourceUrl": "https://music.apple.com/ro/album/shottas/6828537513?i=6828537514",
-      "explicit": false,
-      "genres": [
-        "R&B/Soul",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 5,
+      "position": 9,
       "id": "apple:6830646387",
       "provider": "apple-music",
       "appleId": "6830646387",
@@ -137,107 +238,6 @@
       "explicit": false,
       "genres": [
         "Worldwide",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 6,
-      "id": "apple:585972803",
-      "provider": "apple-music",
-      "appleId": "585972803",
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
-      "artistNames": [
-        "Mariah Carey"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1994-10-28",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
-      "sourceUrl": "https://music.apple.com/ro/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Christmas"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 7,
-      "id": "apple:669854831",
-      "provider": "apple-music",
-      "appleId": "669854831",
-      "title": "It's Beginning To Look a Lot Like Christmas",
-      "artist": "Michael Bublé",
-      "artistNames": [
-        "Michael Bublé"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2011-10-14",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
-      "sourceUrl": "https://music.apple.com/ro/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 8,
-      "id": "apple:6766964964",
-      "provider": "apple-music",
-      "appleId": "6766964964",
-      "title": "DEUCESS",
-      "artist": "Berechet & Vanilla",
-      "artistNames": [
-        "Berechet & Vanilla"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-05-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/15/82/8b1582b9-4fb3-088f-6315-88af7d71f2ad/5942381004145_cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/deucess/6766964962?i=6766964964",
-      "sourceUrl": "https://music.apple.com/ro/album/deucess/6766964962?i=6766964964",
-      "explicit": false,
-      "genres": [
-        "R&B/Soul",
-        "Music",
-        "Hip-Hop/Rap"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 9,
-      "id": "apple:6795132084",
-      "provider": "apple-music",
-      "appleId": "6795132084",
-      "title": "Vb Frumos",
-      "artist": "Aerozen",
-      "artistNames": [
-        "Aerozen"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-08-08",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/6f/a0/9e6fa0dc-16aa-237e-448f-8113cfb3c4cd/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/vb-frumos/6795131871?i=6795132084",
-      "sourceUrl": "https://music.apple.com/ro/album/vb-frumos/6795131871?i=6795132084",
-      "explicit": false,
-      "genres": [
-        "Hip-Hop/Rap",
         "Music"
       ],
       "country": "RO",
@@ -272,19 +272,95 @@
     },
     {
       "position": 11,
-      "id": "apple:6837508830",
+      "id": "apple:669854831",
       "provider": "apple-music",
-      "appleId": "6837508830",
-      "title": "Burn This Shit Down (from GTAVI: The Album)",
-      "artist": "Travis Scott",
+      "appleId": "669854831",
+      "title": "It's Beginning To Look a Lot Like Christmas",
+      "artist": "Michael Bublé",
       "artistNames": [
-        "Travis Scott"
+        "Michael Bublé"
       ],
       "albumTitle": "",
-      "releaseDate": "2026-11-19",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/10/78/6d1078ca-b86e-9d5b-ffef-c3b01937f837/075679545770.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/burn-this-shit-down-from-gtavi-the-album/6837508827?i=6837508830",
-      "sourceUrl": "https://music.apple.com/ro/album/burn-this-shit-down-from-gtavi-the-album/6837508827?i=6837508830",
+      "releaseDate": "2011-10-14",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+      "sourceUrl": "https://music.apple.com/ro/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+      "explicit": false,
+      "genres": [
+        "Christmas",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 12,
+      "id": "apple:585972803",
+      "provider": "apple-music",
+      "appleId": "585972803",
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "artistNames": [
+        "Mariah Carey"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1994-10-28",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
+      "sourceUrl": "https://music.apple.com/ro/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Christmas"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 13,
+      "id": "apple:6766964964",
+      "provider": "apple-music",
+      "appleId": "6766964964",
+      "title": "DEUCESS",
+      "artist": "Berechet & Vanilla",
+      "artistNames": [
+        "Berechet & Vanilla"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-05-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/15/82/8b1582b9-4fb3-088f-6315-88af7d71f2ad/5942381004145_cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/deucess/6766964962?i=6766964964",
+      "sourceUrl": "https://music.apple.com/ro/album/deucess/6766964962?i=6766964964",
+      "explicit": false,
+      "genres": [
+        "R&B/Soul",
+        "Music",
+        "Hip-Hop/Rap"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 14,
+      "id": "apple:6842594061",
+      "provider": "apple-music",
+      "appleId": "6842594061",
+      "title": "MSG (feat. SZA)",
+      "artist": "Don Toliver",
+      "artistNames": [
+        "Don Toliver"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/msg-feat-sza/6842594048?i=6842594061",
+      "sourceUrl": "https://music.apple.com/ro/album/msg-feat-sza/6842594048?i=6842594061",
       "explicit": false,
       "genres": [
         "Hip-Hop/Rap",
@@ -296,7 +372,7 @@
       ]
     },
     {
-      "position": 12,
+      "position": 15,
       "id": "apple:6770612668",
       "provider": "apple-music",
       "appleId": "6770612668",
@@ -322,20 +398,20 @@
       ]
     },
     {
-      "position": 13,
-      "id": "apple:6833993617",
+      "position": 16,
+      "id": "apple:6842594065",
       "provider": "apple-music",
-      "appleId": "6833993617",
-      "title": "LUCA BRASI",
-      "artist": "Amuly, MVRCU, Ian & Azteca",
+      "appleId": "6842594065",
+      "title": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
+      "artist": "Don Toliver",
       "artistNames": [
-        "Amuly, MVRCU, Ian & Azteca"
+        "Don Toliver"
       ],
       "albumTitle": "",
-      "releaseDate": "2026-11-27",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/d9/0a/d2d90a67-4a06-5416-2b65-36455cfba1e6/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/luca-brasi/6833993601?i=6833993617",
-      "sourceUrl": "https://music.apple.com/ro/album/luca-brasi/6833993601?i=6833993617",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/cr%C3%A8me-br%C3%BBl%C3%A9e-feat-youngboy-never-broke-again/6842594048?i=6842594065",
+      "sourceUrl": "https://music.apple.com/ro/album/cr%C3%A8me-br%C3%BBl%C3%A9e-feat-youngboy-never-broke-again/6842594048?i=6842594065",
       "explicit": false,
       "genres": [
         "Hip-Hop/Rap",
@@ -347,7 +423,7 @@
       ]
     },
     {
-      "position": 14,
+      "position": 17,
       "id": "apple:1625911003",
       "provider": "apple-music",
       "appleId": "1625911003",
@@ -372,20 +448,120 @@
       ]
     },
     {
-      "position": 15,
-      "id": "apple:1662368863",
+      "position": 18,
+      "id": "apple:6842594075",
       "provider": "apple-music",
-      "appleId": "1662368863",
-      "title": "Bine Ai Venit in Balcani",
-      "artist": "Lele",
+      "appleId": "6842594075",
+      "title": "War Hero",
+      "artist": "Don Toliver",
       "artistNames": [
-        "Lele"
+        "Don Toliver"
       ],
       "albumTitle": "",
-      "releaseDate": "2022-12-29",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/33/34/f4/3334f4bc-c9e6-d4d9-634c-0c6881c2144f/859769162555_cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/bine-ai-venit-in-balcani/1662368861?i=1662368863",
-      "sourceUrl": "https://music.apple.com/ro/album/bine-ai-venit-in-balcani/1662368861?i=1662368863",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/war-hero/6842594048?i=6842594075",
+      "sourceUrl": "https://music.apple.com/ro/album/war-hero/6842594048?i=6842594075",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 19,
+      "id": "apple:6842594063",
+      "provider": "apple-music",
+      "appleId": "6842594063",
+      "title": "DONCHELLA",
+      "artist": "Don Toliver",
+      "artistNames": [
+        "Don Toliver"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/donchella/6842594048?i=6842594063",
+      "sourceUrl": "https://music.apple.com/ro/album/donchella/6842594048?i=6842594063",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 20,
+      "id": "apple:6842594062",
+      "provider": "apple-music",
+      "appleId": "6842594062",
+      "title": "Are You In Love?",
+      "artist": "Don Toliver",
+      "artistNames": [
+        "Don Toliver"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/are-you-in-love/6842594048?i=6842594062",
+      "sourceUrl": "https://music.apple.com/ro/album/are-you-in-love/6842594048?i=6842594062",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 21,
+      "id": "apple:6795132084",
+      "provider": "apple-music",
+      "appleId": "6795132084",
+      "title": "Vb Frumos",
+      "artist": "Aerozen",
+      "artistNames": [
+        "Aerozen"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-08-08",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/6f/a0/9e6fa0dc-16aa-237e-448f-8113cfb3c4cd/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/vb-frumos/6795131871?i=6795132084",
+      "sourceUrl": "https://music.apple.com/ro/album/vb-frumos/6795131871?i=6795132084",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 22,
+      "id": "apple:6838739799",
+      "provider": "apple-music",
+      "appleId": "6838739799",
+      "title": "De ce ma suni?",
+      "artist": "Alex Velea & Vanilla",
+      "artistNames": [
+        "Alex Velea & Vanilla"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-11-27",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/c3/d3/1cc3d308-7f4b-5c56-3cec-e9c32fb880e8/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/de-ce-ma-suni/6838739484?i=6838739799",
+      "sourceUrl": "https://music.apple.com/ro/album/de-ce-ma-suni/6838739484?i=6838739799",
       "explicit": false,
       "genres": [
         "Pop",
@@ -397,32 +573,7 @@
       ]
     },
     {
-      "position": 16,
-      "id": "apple:6821871132",
-      "provider": "apple-music",
-      "appleId": "6821871132",
-      "title": "Condeiul cu cerneala neagra",
-      "artist": "Tzanca Uraganu",
-      "artistNames": [
-        "Tzanca Uraganu"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-10-09",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/5f/16/ad5f16b4-c9ba-bb99-b2d9-a3bb43e03239/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/condeiul-cu-cerneala-neagra/6821871129?i=6821871132",
-      "sourceUrl": "https://music.apple.com/ro/album/condeiul-cu-cerneala-neagra/6821871129?i=6821871132",
-      "explicit": false,
-      "genres": [
-        "Worldwide",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 17,
+      "position": 23,
       "id": "apple:1877666444",
       "provider": "apple-music",
       "appleId": "1877666444",
@@ -447,24 +598,24 @@
       ]
     },
     {
-      "position": 18,
-      "id": "apple:1536744570",
+      "position": 24,
+      "id": "apple:6842594070",
       "provider": "apple-music",
-      "appleId": "1536744570",
-      "title": "Obsesia (feat. Zanni)",
-      "artist": "Bogdan DLP",
+      "appleId": "6842594070",
+      "title": "2 MUCH $ (feat. THE-DREAM)",
+      "artist": "Don Toliver",
       "artistNames": [
-        "Bogdan DLP"
+        "Don Toliver"
       ],
       "albumTitle": "",
-      "releaseDate": "2020-10-21",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c2/06/9d/c2069dcb-0df9-8cff-94fc-12b37b220552/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/obsesia-feat-zanni/1536744552?i=1536744570",
-      "sourceUrl": "https://music.apple.com/ro/album/obsesia-feat-zanni/1536744552?i=1536744570",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
+      "sourceUrl": "https://music.apple.com/ro/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
       "explicit": false,
       "genres": [
-        "Music",
-        "Worldwide"
+        "Hip-Hop/Rap",
+        "Music"
       ],
       "country": "RO",
       "regions": [
@@ -472,24 +623,24 @@
       ]
     },
     {
-      "position": 19,
-      "id": "apple:1882057912",
+      "position": 25,
+      "id": "apple:6842594064",
       "provider": "apple-music",
-      "appleId": "1882057912",
-      "title": "Taj Mahal",
-      "artist": "rares, Lazy Ed & Costel Biju",
+      "appleId": "6842594064",
+      "title": "Headache",
+      "artist": "Don Toliver",
       "artistNames": [
-        "rares, Lazy Ed & Costel Biju"
+        "Don Toliver"
       ],
       "albumTitle": "",
-      "releaseDate": "2026-03-11",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/1e/78/0d1e78a7-ad6a-656f-40d5-c15526a4ed32/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/taj-mahal/1882057909?i=1882057912",
-      "sourceUrl": "https://music.apple.com/ro/album/taj-mahal/1882057909?i=1882057912",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/headache/6842594048?i=6842594064",
+      "sourceUrl": "https://music.apple.com/ro/album/headache/6842594048?i=6842594064",
       "explicit": false,
       "genres": [
-        "Music",
-        "Worldwide"
+        "Hip-Hop/Rap",
+        "Music"
       ],
       "country": "RO",
       "regions": [
@@ -497,20 +648,20 @@
       ]
     },
     {
-      "position": 20,
-      "id": "apple:6838739799",
+      "position": 26,
+      "id": "apple:1662368863",
       "provider": "apple-music",
-      "appleId": "6838739799",
-      "title": "De ce ma suni?",
-      "artist": "Alex Velea & Vanilla",
+      "appleId": "1662368863",
+      "title": "Bine Ai Venit in Balcani",
+      "artist": "Lele",
       "artistNames": [
-        "Alex Velea & Vanilla"
+        "Lele"
       ],
       "albumTitle": "",
-      "releaseDate": "2026-11-27",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/80/1c/f9801cde-69db-60d9-2284-d75b77a94c44/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/de-ce-ma-suni/6838739484?i=6838739799",
-      "sourceUrl": "https://music.apple.com/ro/album/de-ce-ma-suni/6838739484?i=6838739799",
+      "releaseDate": "2022-12-29",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/33/34/f4/3334f4bc-c9e6-d4d9-634c-0c6881c2144f/859769162555_cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/bine-ai-venit-in-balcani/1662368861?i=1662368863",
+      "sourceUrl": "https://music.apple.com/ro/album/bine-ai-venit-in-balcani/1662368861?i=1662368863",
       "explicit": false,
       "genres": [
         "Pop",
@@ -522,23 +673,23 @@
       ]
     },
     {
-      "position": 21,
-      "id": "apple:6822497774",
+      "position": 27,
+      "id": "apple:6842594067",
       "provider": "apple-music",
-      "appleId": "6822497774",
-      "title": "Housewife",
-      "artist": "Tate McRae",
+      "appleId": "6842594067",
+      "title": "Party With The Boys",
+      "artist": "Don Toliver",
       "artistNames": [
-        "Tate McRae"
+        "Don Toliver"
       ],
       "albumTitle": "",
-      "releaseDate": "2026-10-15",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/housewife/6822497770?i=6822497774",
-      "sourceUrl": "https://music.apple.com/ro/album/housewife/6822497770?i=6822497774",
+      "releaseDate": "2026-10-29",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/party-with-the-boys/6842594048?i=6842594067",
+      "sourceUrl": "https://music.apple.com/ro/album/party-with-the-boys/6842594048?i=6842594067",
       "explicit": false,
       "genres": [
-        "Pop",
+        "Hip-Hop/Rap",
         "Music"
       ],
       "country": "RO",
@@ -547,32 +698,7 @@
       ]
     },
     {
-      "position": 22,
-      "id": "apple:1567560657",
-      "provider": "apple-music",
-      "appleId": "1567560657",
-      "title": "Ma Suni Noaptea",
-      "artist": "Bogdan DLP & BOB",
-      "artistNames": [
-        "Bogdan DLP & BOB"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2021-05-15",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9c/68/9c/9c689c6d-019a-ab7a-3214-c9963c1eb78d/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/ma-suni-noaptea/1567560638?i=1567560657",
-      "sourceUrl": "https://music.apple.com/ro/album/ma-suni-noaptea/1567560638?i=1567560657",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 23,
+      "position": 28,
       "id": "apple:6832523739",
       "provider": "apple-music",
       "appleId": "6832523739",
@@ -597,148 +723,24 @@
       ]
     },
     {
-      "position": 24,
-      "id": "apple:1714908987",
-      "provider": "apple-music",
-      "appleId": "1714908987",
-      "title": "Wicked Games",
-      "artist": "The Weeknd",
-      "artistNames": [
-        "The Weeknd"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2011-03-21",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/d5/13/66d513dd-3cb0-b86b-4d11-1fbab2e6a639/12UMGIM54989.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/wicked-games/1714908584?i=1714908987",
-      "sourceUrl": "https://music.apple.com/ro/album/wicked-games/1714908584?i=1714908987",
-      "explicit": false,
-      "genres": [
-        "R&B/Soul",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 25,
-      "id": "apple:6833848173",
-      "provider": "apple-music",
-      "appleId": "6833848173",
-      "title": "Tu Piele Alba, Eu Maro",
-      "artist": "Jador",
-      "artistNames": [
-        "Jador"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-11-14",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/d2/22/40d222d6-992e-9843-517d-2f9aeff71573/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/tu-piele-alba-eu-maro/6833848168?i=6833848173",
-      "sourceUrl": "https://music.apple.com/ro/album/tu-piele-alba-eu-maro/6833848168?i=6833848173",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 26,
-      "id": "apple:1612803960",
-      "provider": "apple-music",
-      "appleId": "1612803960",
-      "title": "Buzele Cu Rosu Inchis",
-      "artist": "Tzanca Uraganu",
-      "artistNames": [
-        "Tzanca Uraganu"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2021-06-18",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e8/e3/d4/e8e3d4f0-cf38-2201-4349-cebc2c42d0f0/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/buzele-cu-rosu-inchis/1612803945?i=1612803960",
-      "sourceUrl": "https://music.apple.com/ro/album/buzele-cu-rosu-inchis/1612803945?i=1612803960",
-      "explicit": false,
-      "genres": [
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 27,
-      "id": "apple:1783375990",
-      "provider": "apple-music",
-      "appleId": "1783375990",
-      "title": "Vino să te f",
-      "artist": "Dani Mocanu",
-      "artistNames": [
-        "Dani Mocanu"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2024-12-14",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/8f/ae/008fae79-5058-224e-f603-1347a96f3181/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/vino-s%C4%83-te-f/1783375971?i=1783375990",
-      "sourceUrl": "https://music.apple.com/ro/album/vino-s%C4%83-te-f/1783375971?i=1783375990",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 28,
-      "id": "apple:1887554599",
-      "provider": "apple-music",
-      "appleId": "1887554599",
-      "title": "Te juri ca vrei",
-      "artist": "Mariano",
-      "artistNames": [
-        "Mariano"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-03-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/d5/41/eed541ce-dbc5-96af-7802-36601c5f1aa5/artwork.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/te-juri-ca-vrei/1887554598?i=1887554599",
-      "sourceUrl": "https://music.apple.com/ro/album/te-juri-ca-vrei/1887554598?i=1887554599",
-      "explicit": false,
-      "genres": [
-        "Worldwide",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
       "position": 29,
-      "id": "apple:1607505187",
+      "id": "apple:1882057912",
       "provider": "apple-music",
-      "appleId": "1607505187",
-      "title": "Amantul Tau Fidel",
-      "artist": "Costel Biju",
+      "appleId": "1882057912",
+      "title": "Taj Mahal",
+      "artist": "rares, Lazy Ed & Costel Biju",
       "artistNames": [
-        "Costel Biju"
+        "rares, Lazy Ed & Costel Biju"
       ],
       "albumTitle": "",
-      "releaseDate": "2022-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4c/6b/42/4c6b4252-2b16-1af9-4fcb-a400f73c5400/859753425918_cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/amantul-tau-fidel/1607504963?i=1607505187",
-      "sourceUrl": "https://music.apple.com/ro/album/amantul-tau-fidel/1607504963?i=1607505187",
+      "releaseDate": "2026-03-11",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/1e/78/0d1e78a7-ad6a-656f-40d5-c15526a4ed32/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/taj-mahal/1882057909?i=1882057912",
+      "sourceUrl": "https://music.apple.com/ro/album/taj-mahal/1882057909?i=1882057912",
       "explicit": false,
       "genres": [
-        "Pop",
-        "Music"
+        "Music",
+        "Worldwide"
       ],
       "country": "RO",
       "regions": [
@@ -747,119 +749,19 @@
     },
     {
       "position": 30,
-      "id": "apple:1454507456",
+      "id": "apple:6822497774",
       "provider": "apple-music",
-      "appleId": "1454507456",
-      "title": "Poza Ta Nu Ma Saruta",
-      "artist": "Florin Salam",
+      "appleId": "6822497774",
+      "title": "Housewife",
+      "artist": "Tate McRae",
       "artistNames": [
-        "Florin Salam"
+        "Tate McRae"
       ],
       "albumTitle": "",
-      "releaseDate": "2015-05-21",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/05/a5/a005a56c-029f-4a8c-d543-15f10e598362/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/poza-ta-nu-ma-saruta/1454507353?i=1454507456",
-      "sourceUrl": "https://music.apple.com/ro/album/poza-ta-nu-ma-saruta/1454507353?i=1454507456",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 31,
-      "id": "apple:6785977873",
-      "provider": "apple-music",
-      "appleId": "6785977873",
-      "title": "Ți-am furat femeia",
-      "artist": "MADATORRICELLI",
-      "artistNames": [
-        "MADATORRICELLI"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-07-02",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/a5/32/b1a53293-7149-707d-b9b6-e644fda01edb/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/%C8%9Bi-am-furat-femeia/6785977870?i=6785977873",
-      "sourceUrl": "https://music.apple.com/ro/album/%C8%9Bi-am-furat-femeia/6785977870?i=6785977873",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Latin"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 32,
-      "id": "apple:1888297629",
-      "provider": "apple-music",
-      "appleId": "1888297629",
-      "title": "Cum arde tigara (feat. Costel Biju)",
-      "artist": "Mariano",
-      "artistNames": [
-        "Mariano"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2022-01-07",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/39/6c/f5396c9d-4c98-752e-5df7-d5d0d68e9c21/artwork.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/cum-arde-tigara-feat-costel-biju/1888297628?i=1888297629",
-      "sourceUrl": "https://music.apple.com/ro/album/cum-arde-tigara-feat-costel-biju/1888297628?i=1888297629",
-      "explicit": false,
-      "genres": [
-        "Worldwide",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 33,
-      "id": "apple:1642397331",
-      "provider": "apple-music",
-      "appleId": "1642397331",
-      "title": "Parfumul Tau",
-      "artist": "Bogdan DLP & Alessio Marco",
-      "artistNames": [
-        "Bogdan DLP & Alessio Marco"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2022-08-27",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0e/bc/1d/0ebc1d81-d4f4-1b44-5978-9de54ba1d07f/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/parfumul-tau/1642397099?i=1642397331",
-      "sourceUrl": "https://music.apple.com/ro/album/parfumul-tau/1642397099?i=1642397331",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 34,
-      "id": "apple:1631723275",
-      "provider": "apple-music",
-      "appleId": "1631723275",
-      "title": "O Noapte in Medellin",
-      "artist": "Lele",
-      "artistNames": [
-        "Lele"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2022-05-24",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/14/69/33/1469335a-8238-1bd2-045e-3152887dac3d/859763196792_cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/o-noapte-in-medellin/1631723273?i=1631723275",
-      "sourceUrl": "https://music.apple.com/ro/album/o-noapte-in-medellin/1631723273?i=1631723275",
+      "releaseDate": "2026-10-15",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/housewife/6822497770?i=6822497774",
+      "sourceUrl": "https://music.apple.com/ro/album/housewife/6822497770?i=6822497774",
       "explicit": false,
       "genres": [
         "Pop",
@@ -871,70 +773,20 @@
       ]
     },
     {
-      "position": 35,
-      "id": "apple:1793654350",
+      "position": 31,
+      "id": "apple:1536744570",
       "provider": "apple-music",
-      "appleId": "1793654350",
-      "title": "Cry For Me",
-      "artist": "The Weeknd",
+      "appleId": "1536744570",
+      "title": "Obsesia (feat. Zanni)",
+      "artist": "Bogdan DLP",
       "artistNames": [
-        "The Weeknd"
+        "Bogdan DLP"
       ],
       "albumTitle": "",
-      "releaseDate": "2025-01-31",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/9b/6e/499b6e2d-648f-1a4e-31b8-fb7f06a8123c/25UMGIM09490.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/cry-for-me/1793654348?i=1793654350",
-      "sourceUrl": "https://music.apple.com/ro/album/cry-for-me/1793654348?i=1793654350",
-      "explicit": false,
-      "genres": [
-        "R&B/Soul",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 36,
-      "id": "apple:1635772333",
-      "provider": "apple-music",
-      "appleId": "1635772333",
-      "title": "Havana",
-      "artist": "Tzanca Uraganu",
-      "artistNames": [
-        "Tzanca Uraganu"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2022-07-21",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d2/24/03/d22403a2-b241-117f-9f55-8941145d138b/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/havana/1635772317?i=1635772333",
-      "sourceUrl": "https://music.apple.com/ro/album/havana/1635772317?i=1635772333",
-      "explicit": false,
-      "genres": [
-        "Worldwide",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 37,
-      "id": "apple:1454507359",
-      "provider": "apple-music",
-      "appleId": "1454507359",
-      "title": "Cuba, Cuba",
-      "artist": "Florin Salam",
-      "artistNames": [
-        "Florin Salam"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2015-05-21",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/05/a5/a005a56c-029f-4a8c-d543-15f10e598362/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/cuba-cuba/1454507353?i=1454507359",
-      "sourceUrl": "https://music.apple.com/ro/album/cuba-cuba/1454507353?i=1454507359",
+      "releaseDate": "2020-10-21",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c2/06/9d/c2069dcb-0df9-8cff-94fc-12b37b220552/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/obsesia-feat-zanni/1536744552?i=1536744570",
+      "sourceUrl": "https://music.apple.com/ro/album/obsesia-feat-zanni/1536744552?i=1536744570",
       "explicit": false,
       "genres": [
         "Music",
@@ -946,20 +798,20 @@
       ]
     },
     {
-      "position": 38,
-      "id": "apple:1584281493",
+      "position": 32,
+      "id": "apple:6842594074",
       "provider": "apple-music",
-      "appleId": "1584281493",
-      "title": "Fair Trade (feat. Travis Scott)",
-      "artist": "Drake",
+      "appleId": "6842594074",
+      "title": "Let's Get Back",
+      "artist": "Don Toliver",
       "artistNames": [
-        "Drake"
+        "Don Toliver"
       ],
       "albumTitle": "",
-      "releaseDate": "2021-09-03",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/36/38/1136384a-eebc-697a-c005-d890e41c0854/21UM1IM07518.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/fair-trade-feat-travis-scott/1584281467?i=1584281493",
-      "sourceUrl": "https://music.apple.com/ro/album/fair-trade-feat-travis-scott/1584281467?i=1584281493",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/lets-get-back/6842594048?i=6842594074",
+      "sourceUrl": "https://music.apple.com/ro/album/lets-get-back/6842594048?i=6842594074",
       "explicit": false,
       "genres": [
         "Hip-Hop/Rap",
@@ -971,20 +823,45 @@
       ]
     },
     {
-      "position": 39,
-      "id": "apple:6838250457",
+      "position": 33,
+      "id": "apple:6821871132",
       "provider": "apple-music",
-      "appleId": "6838250457",
-      "title": "Colt de rai",
-      "artist": "Alex Botea",
+      "appleId": "6821871132",
+      "title": "Condeiul cu cerneala neagra",
+      "artist": "Tzanca Uraganu",
       "artistNames": [
-        "Alex Botea"
+        "Tzanca Uraganu"
       ],
       "albumTitle": "",
-      "releaseDate": "2026-11-22",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/42/d7/9c42d7c6-b115-68b8-b014-f2dc99a894a5/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/colt-de-rai/6838250456?i=6838250457",
-      "sourceUrl": "https://music.apple.com/ro/album/colt-de-rai/6838250456?i=6838250457",
+      "releaseDate": "2026-10-09",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/5f/16/ad5f16b4-c9ba-bb99-b2d9-a3bb43e03239/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/condeiul-cu-cerneala-neagra/6821871129?i=6821871132",
+      "sourceUrl": "https://music.apple.com/ro/album/condeiul-cu-cerneala-neagra/6821871129?i=6821871132",
+      "explicit": false,
+      "genres": [
+        "Worldwide",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 34,
+      "id": "apple:1567560657",
+      "provider": "apple-music",
+      "appleId": "1567560657",
+      "title": "Ma Suni Noaptea",
+      "artist": "Bogdan DLP & BOB",
+      "artistNames": [
+        "Bogdan DLP & BOB"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2021-05-15",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9c/68/9c/9c689c6d-019a-ab7a-3214-c9963c1eb78d/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/ma-suni-noaptea/1567560638?i=1567560657",
+      "sourceUrl": "https://music.apple.com/ro/album/ma-suni-noaptea/1567560638?i=1567560657",
       "explicit": false,
       "genres": [
         "Music",
@@ -996,7 +873,32 @@
       ]
     },
     {
-      "position": 40,
+      "position": 35,
+      "id": "apple:6837508830",
+      "provider": "apple-music",
+      "appleId": "6837508830",
+      "title": "Burn This Shit Down (from GTAVI: The Album)",
+      "artist": "Travis Scott",
+      "artistNames": [
+        "Travis Scott"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-11-19",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/10/78/6d1078ca-b86e-9d5b-ffef-c3b01937f837/075679545770.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/burn-this-shit-down-from-gtavi-the-album/6837508827?i=6837508830",
+      "sourceUrl": "https://music.apple.com/ro/album/burn-this-shit-down-from-gtavi-the-album/6837508827?i=6837508830",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 36,
       "id": "apple:1440098017",
       "provider": "apple-music",
       "appleId": "1440098017",
@@ -1021,7 +923,331 @@
       ]
     },
     {
+      "position": 37,
+      "id": "apple:6842594073",
+      "provider": "apple-music",
+      "appleId": "6842594073",
+      "title": "Company Pt. 4 (feat. USHER)",
+      "artist": "Don Toliver",
+      "artistNames": [
+        "Don Toliver"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/company-pt-4-feat-usher/6842594048?i=6842594073",
+      "sourceUrl": "https://music.apple.com/ro/album/company-pt-4-feat-usher/6842594048?i=6842594073",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 38,
+      "id": "apple:6842594072",
+      "provider": "apple-music",
+      "appleId": "6842594072",
+      "title": "SURREAL (feat. SAILORR)",
+      "artist": "Don Toliver",
+      "artistNames": [
+        "Don Toliver"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-12-04",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/surreal-feat-sailorr/6842594048?i=6842594072",
+      "sourceUrl": "https://music.apple.com/ro/album/surreal-feat-sailorr/6842594048?i=6842594072",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 39,
+      "id": "apple:1612803960",
+      "provider": "apple-music",
+      "appleId": "1612803960",
+      "title": "Buzele Cu Rosu Inchis",
+      "artist": "Tzanca Uraganu",
+      "artistNames": [
+        "Tzanca Uraganu"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2021-06-18",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e8/e3/d4/e8e3d4f0-cf38-2201-4349-cebc2c42d0f0/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/buzele-cu-rosu-inchis/1612803945?i=1612803960",
+      "sourceUrl": "https://music.apple.com/ro/album/buzele-cu-rosu-inchis/1612803945?i=1612803960",
+      "explicit": false,
+      "genres": [
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 40,
+      "id": "apple:1887554599",
+      "provider": "apple-music",
+      "appleId": "1887554599",
+      "title": "Te juri ca vrei",
+      "artist": "Mariano",
+      "artistNames": [
+        "Mariano"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-03-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/d5/41/eed541ce-dbc5-96af-7802-36601c5f1aa5/artwork.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/te-juri-ca-vrei/1887554598?i=1887554599",
+      "sourceUrl": "https://music.apple.com/ro/album/te-juri-ca-vrei/1887554598?i=1887554599",
+      "explicit": false,
+      "genres": [
+        "Worldwide",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
       "position": 41,
+      "id": "apple:1714908987",
+      "provider": "apple-music",
+      "appleId": "1714908987",
+      "title": "Wicked Games",
+      "artist": "The Weeknd",
+      "artistNames": [
+        "The Weeknd"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2011-03-21",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/d5/13/66d513dd-3cb0-b86b-4d11-1fbab2e6a639/12UMGIM54989.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/wicked-games/1714908584?i=1714908987",
+      "sourceUrl": "https://music.apple.com/ro/album/wicked-games/1714908584?i=1714908987",
+      "explicit": false,
+      "genres": [
+        "R&B/Soul",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 42,
+      "id": "apple:1793654350",
+      "provider": "apple-music",
+      "appleId": "1793654350",
+      "title": "Cry For Me",
+      "artist": "The Weeknd",
+      "artistNames": [
+        "The Weeknd"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2025-01-31",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/9b/6e/499b6e2d-648f-1a4e-31b8-fb7f06a8123c/25UMGIM09490.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/cry-for-me/1793654348?i=1793654350",
+      "sourceUrl": "https://music.apple.com/ro/album/cry-for-me/1793654348?i=1793654350",
+      "explicit": false,
+      "genres": [
+        "R&B/Soul",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 43,
+      "id": "apple:1499378597",
+      "provider": "apple-music",
+      "appleId": "1499378597",
+      "title": "Heartless",
+      "artist": "The Weeknd",
+      "artistNames": [
+        "The Weeknd"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2019-11-27",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6f/bc/e6/6fbce6c4-c38c-72d8-4fd0-66cfff32f679/20UMGIM12176.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/heartless/1499378108?i=1499378597",
+      "sourceUrl": "https://music.apple.com/ro/album/heartless/1499378108?i=1499378597",
+      "explicit": false,
+      "genres": [
+        "R&B/Soul",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 44,
+      "id": "apple:6785977873",
+      "provider": "apple-music",
+      "appleId": "6785977873",
+      "title": "Ți-am furat femeia",
+      "artist": "MADATORRICELLI",
+      "artistNames": [
+        "MADATORRICELLI"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-07-02",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/a5/32/b1a53293-7149-707d-b9b6-e644fda01edb/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/%C8%9Bi-am-furat-femeia/6785977870?i=6785977873",
+      "sourceUrl": "https://music.apple.com/ro/album/%C8%9Bi-am-furat-femeia/6785977870?i=6785977873",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Latin"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 45,
+      "id": "apple:1783375990",
+      "provider": "apple-music",
+      "appleId": "1783375990",
+      "title": "Vino să te f",
+      "artist": "Dani Mocanu",
+      "artistNames": [
+        "Dani Mocanu"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2024-12-14",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/8f/ae/008fae79-5058-224e-f603-1347a96f3181/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/vino-s%C4%83-te-f/1783375971?i=1783375990",
+      "sourceUrl": "https://music.apple.com/ro/album/vino-s%C4%83-te-f/1783375971?i=1783375990",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Worldwide"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 46,
+      "id": "apple:1635772333",
+      "provider": "apple-music",
+      "appleId": "1635772333",
+      "title": "Havana",
+      "artist": "Tzanca Uraganu",
+      "artistNames": [
+        "Tzanca Uraganu"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2022-07-21",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d2/24/03/d22403a2-b241-117f-9f55-8941145d138b/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/havana/1635772317?i=1635772333",
+      "sourceUrl": "https://music.apple.com/ro/album/havana/1635772317?i=1635772333",
+      "explicit": false,
+      "genres": [
+        "Worldwide",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 47,
+      "id": "apple:6842594076",
+      "provider": "apple-music",
+      "appleId": "6842594076",
+      "title": "Leave This Moment (feat. Malcolm Todd)",
+      "artist": "Don Toliver",
+      "artistNames": [
+        "Don Toliver"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-12-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/leave-this-moment-feat-malcolm-todd/6842594048?i=6842594076",
+      "sourceUrl": "https://music.apple.com/ro/album/leave-this-moment-feat-malcolm-todd/6842594048?i=6842594076",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 48,
+      "id": "apple:1631723275",
+      "provider": "apple-music",
+      "appleId": "1631723275",
+      "title": "O Noapte in Medellin",
+      "artist": "Lele",
+      "artistNames": [
+        "Lele"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2022-05-24",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/14/69/33/1469335a-8238-1bd2-045e-3152887dac3d/859763196792_cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/o-noapte-in-medellin/1631723273?i=1631723275",
+      "sourceUrl": "https://music.apple.com/ro/album/o-noapte-in-medellin/1631723273?i=1631723275",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 49,
+      "id": "apple:1607505187",
+      "provider": "apple-music",
+      "appleId": "1607505187",
+      "title": "Amantul Tau Fidel",
+      "artist": "Costel Biju",
+      "artistNames": [
+        "Costel Biju"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2022-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4c/6b/42/4c6b4252-2b16-1af9-4fcb-a400f73c5400/859753425918_cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/amantul-tau-fidel/1607504963?i=1607505187",
+      "sourceUrl": "https://music.apple.com/ro/album/amantul-tau-fidel/1607504963?i=1607505187",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 50,
       "id": "apple:1888153616",
       "provider": "apple-music",
       "appleId": "1888153616",
@@ -1046,32 +1272,7 @@
       ]
     },
     {
-      "position": 42,
-      "id": "apple:1721164281",
-      "provider": "apple-music",
-      "appleId": "1721164281",
-      "title": "FREEZING COLD",
-      "artist": "Robi, Aerozen & Tussin",
-      "artistNames": [
-        "Robi, Aerozen & Tussin"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2023-12-28",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1e/80/f5/1e80f51b-c669-3d6e-6b46-bc0cec8b5afc/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/freezing-cold/1721163774?i=1721164281",
-      "sourceUrl": "https://music.apple.com/ro/album/freezing-cold/1721163774?i=1721164281",
-      "explicit": false,
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 43,
+      "position": 51,
       "id": "apple:6788309622",
       "provider": "apple-music",
       "appleId": "6788309622",
@@ -1096,45 +1297,20 @@
       ]
     },
     {
-      "position": 44,
-      "id": "apple:1454507355",
+      "position": 52,
+      "id": "apple:1888297629",
       "provider": "apple-music",
-      "appleId": "1454507355",
-      "title": "A Iesit Soarele Din Nori",
-      "artist": "Florin Salam",
+      "appleId": "1888297629",
+      "title": "Cum arde tigara (feat. Costel Biju)",
+      "artist": "Mariano",
       "artistNames": [
-        "Florin Salam"
+        "Mariano"
       ],
       "albumTitle": "",
-      "releaseDate": "2015-05-21",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/05/a5/a005a56c-029f-4a8c-d543-15f10e598362/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/a-iesit-soarele-din-nori/1454507353?i=1454507355",
-      "sourceUrl": "https://music.apple.com/ro/album/a-iesit-soarele-din-nori/1454507353?i=1454507355",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 45,
-      "id": "apple:1632615907",
-      "provider": "apple-music",
-      "appleId": "1632615907",
-      "title": "De Ce Sa Ne Certam Iubi",
-      "artist": "Dani Mocanu",
-      "artistNames": [
-        "Dani Mocanu"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2015-05-21",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/19/cc/c7/19ccc72c-c015-be5f-9da7-89d6d79d6644/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/de-ce-sa-ne-certam-iubi/1632615889?i=1632615907",
-      "sourceUrl": "https://music.apple.com/ro/album/de-ce-sa-ne-certam-iubi/1632615889?i=1632615907",
+      "releaseDate": "2022-01-07",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/39/6c/f5396c9d-4c98-752e-5df7-d5d0d68e9c21/artwork.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/cum-arde-tigara-feat-costel-biju/1888297628?i=1888297629",
+      "sourceUrl": "https://music.apple.com/ro/album/cum-arde-tigara-feat-costel-biju/1888297628?i=1888297629",
       "explicit": false,
       "genres": [
         "Worldwide",
@@ -1146,22 +1322,23 @@
       ]
     },
     {
-      "position": 46,
-      "id": "apple:1612638773",
+      "position": 53,
+      "id": "apple:1584281493",
       "provider": "apple-music",
-      "appleId": "1612638773",
-      "title": "Bagabond Asa Ma Vrea",
-      "artist": "Tzanca Uraganu",
+      "appleId": "1584281493",
+      "title": "Fair Trade (feat. Travis Scott)",
+      "artist": "Drake",
       "artistNames": [
-        "Tzanca Uraganu"
+        "Drake"
       ],
       "albumTitle": "",
-      "releaseDate": "2021-04-15",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/0f/7d/5c0f7d0a-77f1-2795-4b44-e9e9d9b4f8be/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/bagabond-asa-ma-vrea/1612638771?i=1612638773",
-      "sourceUrl": "https://music.apple.com/ro/album/bagabond-asa-ma-vrea/1612638771?i=1612638773",
+      "releaseDate": "2021-09-03",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/36/38/1136384a-eebc-697a-c005-d890e41c0854/21UM1IM07518.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/fair-trade-feat-travis-scott/1584281467?i=1584281493",
+      "sourceUrl": "https://music.apple.com/ro/album/fair-trade-feat-travis-scott/1584281467?i=1584281493",
       "explicit": false,
       "genres": [
+        "Hip-Hop/Rap",
         "Music"
       ],
       "country": "RO",
@@ -1170,58 +1347,7 @@
       ]
     },
     {
-      "position": 47,
-      "id": "apple:1701178945",
-      "provider": "apple-music",
-      "appleId": "1701178945",
-      "title": "Ia-ma Du-ma",
-      "artist": "Babasha",
-      "artistNames": [
-        "Babasha"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2023-08-04",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ad/a4/aa/ada4aa6e-d170-6810-a695-3a24bc2f871b/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/ia-ma-du-ma/1701178869?i=1701178945",
-      "sourceUrl": "https://music.apple.com/ro/album/ia-ma-du-ma/1701178869?i=1701178945",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 48,
-      "id": "apple:6831700450",
-      "provider": "apple-music",
-      "appleId": "6831700450",
-      "title": "Blood In Your Eyes (from GTAVI: The Album)",
-      "artist": "Tove Lo",
-      "artistNames": [
-        "Tove Lo"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-11-10",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/e6/99/cfe699ff-fb91-c69c-5665-1161ccfdef0a/075679550101.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/blood-in-your-eyes-from-gtavi-the-album/6831700338?i=6831700450",
-      "sourceUrl": "https://music.apple.com/ro/album/blood-in-your-eyes-from-gtavi-the-album/6831700338?i=6831700450",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music",
-        "Electronic"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 49,
+      "position": 54,
       "id": "apple:1612632722",
       "provider": "apple-music",
       "appleId": "1612632722",
@@ -1246,145 +1372,20 @@
       ]
     },
     {
-      "position": 50,
-      "id": "apple:1876909717",
-      "provider": "apple-music",
-      "appleId": "1876909717",
-      "title": "Mă sună nebunele",
-      "artist": "Lazy Ed",
-      "artistNames": [
-        "Lazy Ed"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-02-13",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/f0/89/63f08975-1d05-ea75-cfa2-02a55ab8efb3/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/m%C4%83-sun%C4%83-nebunele/1876909507?i=1876909717",
-      "sourceUrl": "https://music.apple.com/ro/album/m%C4%83-sun%C4%83-nebunele/1876909507?i=1876909717",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 51,
-      "id": "apple:1656661346",
-      "provider": "apple-music",
-      "appleId": "1656661346",
-      "title": "Ebal (From “Romina VTM” The Movie)",
-      "artist": "Bogdan DLP & Alex Velea",
-      "artistNames": [
-        "Bogdan DLP & Alex Velea"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2022-11-26",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/9f/f5/699ff5af-9f01-c128-bd60-e8e8fb831428/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/ebal-from-romina-vtm-the-movie/1656661344?i=1656661346",
-      "sourceUrl": "https://music.apple.com/ro/album/ebal-from-romina-vtm-the-movie/1656661344?i=1656661346",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 52,
-      "id": "apple:1363310482",
-      "provider": "apple-music",
-      "appleId": "1363310482",
-      "title": "Call Out My Name",
-      "artist": "The Weeknd",
-      "artistNames": [
-        "The Weeknd"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2018-03-30",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/aa/b4/2aaab42a-a4cb-a600-4a25-d78961495960/18UMGIM17204.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/call-out-my-name/1363309866?i=1363310482",
-      "sourceUrl": "https://music.apple.com/ro/album/call-out-my-name/1363309866?i=1363310482",
-      "explicit": false,
-      "genres": [
-        "R&B/Soul",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 53,
-      "id": "apple:1538129235",
-      "provider": "apple-music",
-      "appleId": "1538129235",
-      "title": "Fresh",
-      "artist": "Puya",
-      "artistNames": [
-        "Puya"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2009-11-10",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/c3/f7/85c3f7e5-0a6d-499b-57ae-f36ad6f6da2d/20UMGIM27827.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/fresh/1538128914?i=1538129235",
-      "sourceUrl": "https://music.apple.com/ro/album/fresh/1538128914?i=1538129235",
-      "explicit": false,
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 54,
-      "id": "apple:6833993623",
-      "provider": "apple-music",
-      "appleId": "6833993623",
-      "title": "O FAC LATĂ",
-      "artist": "Amuly, MVRCU & Ian",
-      "artistNames": [
-        "Amuly, MVRCU & Ian"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-11-27",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/d9/0a/d2d90a67-4a06-5416-2b65-36455cfba1e6/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/o-fac-lat%C4%83/6833993601?i=6833993623",
-      "sourceUrl": "https://music.apple.com/ro/album/o-fac-lat%C4%83/6833993601?i=6833993623",
-      "explicit": false,
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
       "position": 55,
-      "id": "apple:1624054995",
+      "id": "apple:1642397331",
       "provider": "apple-music",
-      "appleId": "1624054995",
-      "title": "Ce iubita am",
-      "artist": "Lele",
+      "appleId": "1642397331",
+      "title": "Parfumul Tau",
+      "artist": "Bogdan DLP & Alessio Marco",
       "artistNames": [
-        "Lele"
+        "Bogdan DLP & Alessio Marco"
       ],
       "albumTitle": "",
-      "releaseDate": "2022-05-13",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c1/3e/19/c13e19d1-35d9-85a0-cd84-ddc9da6e65de/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/ce-iubita-am/1624054798?i=1624054995",
-      "sourceUrl": "https://music.apple.com/ro/album/ce-iubita-am/1624054798?i=1624054995",
+      "releaseDate": "2022-08-27",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0e/bc/1d/0ebc1d81-d4f4-1b44-5978-9de54ba1d07f/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/parfumul-tau/1642397099?i=1642397331",
+      "sourceUrl": "https://music.apple.com/ro/album/parfumul-tau/1642397099?i=1642397331",
       "explicit": false,
       "genres": [
         "Music",
@@ -1422,243 +1423,19 @@
     },
     {
       "position": 57,
-      "id": "apple:1612637005",
+      "id": "apple:6833848173",
       "provider": "apple-music",
-      "appleId": "1612637005",
-      "title": "Viata Exclusivista",
-      "artist": "Tzanca Uraganu",
+      "appleId": "6833848173",
+      "title": "Tu Piele Alba, Eu Maro",
+      "artist": "Jador",
       "artistNames": [
-        "Tzanca Uraganu"
+        "Jador"
       ],
       "albumTitle": "",
-      "releaseDate": "2021-04-07",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e3/6c/c9/e36cc901-d6ab-1ddf-2149-4cc31306ed1d/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/viata-exclusivista/1612636997?i=1612637005",
-      "sourceUrl": "https://music.apple.com/ro/album/viata-exclusivista/1612636997?i=1612637005",
-      "explicit": false,
-      "genres": [
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 58,
-      "id": "apple:6769744518",
-      "provider": "apple-music",
-      "appleId": "6769744518",
-      "title": "Doar Pentru Tine Amore (feat. Antonia Cercel)",
-      "artist": "Florin Cercel",
-      "artistNames": [
-        "Florin Cercel"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-05-15",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/f8/93/3ef893d5-09eb-8fe9-54b3-ea0482fc54f3/859738159692_cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/doar-pentru-tine-amore-feat-antonia-cercel/6769744513?i=6769744518",
-      "sourceUrl": "https://music.apple.com/ro/album/doar-pentru-tine-amore-feat-antonia-cercel/6769744513?i=6769744518",
-      "explicit": false,
-      "genres": [
-        "Worldwide",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 59,
-      "id": "apple:6832957173",
-      "provider": "apple-music",
-      "appleId": "6832957173",
-      "title": "Life Is Real",
-      "artist": "Dj Johnny By",
-      "artistNames": [
-        "Dj Johnny By"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-03-08",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/f1/96/4bf196fc-a04b-69d0-e398-5d773670e4cb/4751690.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/life-is-real/6832957168?i=6832957173",
-      "sourceUrl": "https://music.apple.com/ro/album/life-is-real/6832957168?i=6832957173",
-      "explicit": false,
-      "genres": [
-        "Dance",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 60,
-      "id": "apple:1632606301",
-      "provider": "apple-music",
-      "appleId": "1632606301",
-      "title": "Saint Tropez",
-      "artist": "Florin Salam",
-      "artistNames": [
-        "Florin Salam"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2013-02-10",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/de/4e/72/de4e7252-649a-2f2e-d90d-ed54ff7c7ad6/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/saint-tropez/1632606289?i=1632606301",
-      "sourceUrl": "https://music.apple.com/ro/album/saint-tropez/1632606289?i=1632606301",
-      "explicit": false,
-      "genres": [
-        "Dance",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 61,
-      "id": "apple:1484726473",
-      "provider": "apple-music",
-      "appleId": "1484726473",
-      "title": "Te Fac Sa Mori De Mine",
-      "artist": "Vali Vijelie & Laura Vass",
-      "artistNames": [
-        "Vali Vijelie & Laura Vass"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2017-09-15",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6a/05/25/6a0525c5-6a00-70b0-a6ca-4478d9bb41a7/d02f0313-c010-4ea3-b5e1-e8fd0cbe9710.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/te-fac-sa-mori-de-mine/1484726471?i=1484726473",
-      "sourceUrl": "https://music.apple.com/ro/album/te-fac-sa-mori-de-mine/1484726471?i=1484726473",
-      "explicit": false,
-      "genres": [
-        "Worldwide",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 62,
-      "id": "apple:1638346000",
-      "provider": "apple-music",
-      "appleId": "1638346000",
-      "title": "Fa spagatu",
-      "artist": "Tzanca Uraganu",
-      "artistNames": [
-        "Tzanca Uraganu"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2022-08-05",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/16/dc/6c/16dc6c42-9702-9e82-2236-de9840450641/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/fa-spagatu/1638345991?i=1638346000",
-      "sourceUrl": "https://music.apple.com/ro/album/fa-spagatu/1638345991?i=1638346000",
-      "explicit": false,
-      "genres": [
-        "Worldwide",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 63,
-      "id": "apple:6828067438",
-      "provider": "apple-music",
-      "appleId": "6828067438",
-      "title": "Bolnavi amândoi",
-      "artist": "Lele & Manele VTM",
-      "artistNames": [
-        "Lele & Manele VTM"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-11-04",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/b6/e8/cdb6e8c4-a91c-5766-ddea-126e457733d9/26UM1IM40689.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/bolnavi-am%C3%A2ndoi/6828067437?i=6828067438",
-      "sourceUrl": "https://music.apple.com/ro/album/bolnavi-am%C3%A2ndoi/6828067437?i=6828067438",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 64,
-      "id": "apple:6834396828",
-      "provider": "apple-music",
-      "appleId": "6834396828",
-      "title": "SEXY THING (RELE)",
-      "artist": "Alex Wave & Yakki",
-      "artistNames": [
-        "Alex Wave & Yakki"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-11-20",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/95/0c/b5950cf3-b878-1e75-a65b-96456e3b3eeb/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/sexy-thing-rele/6834396825?i=6834396828",
-      "sourceUrl": "https://music.apple.com/ro/album/sexy-thing-rele/6834396825?i=6834396828",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Hip-Hop/Rap"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 65,
-      "id": "apple:1867479246",
-      "provider": "apple-music",
-      "appleId": "1867479246",
-      "title": "Balans",
-      "artist": "Lazy Ed & Mario",
-      "artistNames": [
-        "Lazy Ed & Mario"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-01-15",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/e0/ca/64e0ca06-6677-2443-9c58-dad36100d3b0/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/balans/1867479243?i=1867479246",
-      "sourceUrl": "https://music.apple.com/ro/album/balans/1867479243?i=1867479246",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 66,
-      "id": "apple:1754567259",
-      "provider": "apple-music",
-      "appleId": "1754567259",
-      "title": "Amo, Amo",
-      "artist": "Babasha & Ministerul Manelelor",
-      "artistNames": [
-        "Babasha & Ministerul Manelelor"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2024-07-05",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/73/b5/ef73b5e6-e62f-d0d1-9a9d-e8d2eb3896b3/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/amo-amo/1754567248?i=1754567259",
-      "sourceUrl": "https://music.apple.com/ro/album/amo-amo/1754567248?i=1754567259",
+      "releaseDate": "2026-11-14",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/d2/22/40d222d6-992e-9843-517d-2f9aeff71573/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/tu-piele-alba-eu-maro/6833848168?i=6833848173",
+      "sourceUrl": "https://music.apple.com/ro/album/tu-piele-alba-eu-maro/6833848168?i=6833848173",
       "explicit": false,
       "genres": [
         "Music",
@@ -1670,23 +1447,24 @@
       ]
     },
     {
-      "position": 67,
-      "id": "apple:1612930047",
+      "position": 58,
+      "id": "apple:1454507456",
       "provider": "apple-music",
-      "appleId": "1612930047",
-      "title": "M-as Certa Iar Cu Tine",
+      "appleId": "1454507456",
+      "title": "Poza Ta Nu Ma Saruta",
       "artist": "Florin Salam",
       "artistNames": [
         "Florin Salam"
       ],
       "albumTitle": "",
-      "releaseDate": "2020-01-19",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fa/aa/71/faaa71ba-7c99-a3f4-62c1-a7c11b3406c4/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/m-as-certa-iar-cu-tine/1612930043?i=1612930047",
-      "sourceUrl": "https://music.apple.com/ro/album/m-as-certa-iar-cu-tine/1612930043?i=1612930047",
+      "releaseDate": "2015-05-21",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/05/a5/a005a56c-029f-4a8c-d543-15f10e598362/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/poza-ta-nu-ma-saruta/1454507353?i=1454507456",
+      "sourceUrl": "https://music.apple.com/ro/album/poza-ta-nu-ma-saruta/1454507353?i=1454507456",
       "explicit": false,
       "genres": [
-        "Music"
+        "Music",
+        "Worldwide"
       ],
       "country": "RO",
       "regions": [
@@ -1694,24 +1472,24 @@
       ]
     },
     {
-      "position": 68,
-      "id": "apple:1611406593",
+      "position": 59,
+      "id": "apple:6838250457",
       "provider": "apple-music",
-      "appleId": "1611406593",
-      "title": "CUM SE MIȘCĂ (feat. Nosfe & YNY SEBI)",
-      "artist": "RAVA",
+      "appleId": "6838250457",
+      "title": "Colt de rai",
+      "artist": "Alex Botea",
       "artistNames": [
-        "RAVA"
+        "Alex Botea"
       ],
       "albumTitle": "",
-      "releaseDate": "2022-03-11",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a5/44/0d/a5440d99-3bb3-0cfc-9c30-21e9033134d0/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/cum-se-mi%C8%99c%C4%83-feat-nosfe-yny-sebi/1611404119?i=1611406593",
-      "sourceUrl": "https://music.apple.com/ro/album/cum-se-mi%C8%99c%C4%83-feat-nosfe-yny-sebi/1611404119?i=1611406593",
+      "releaseDate": "2026-11-22",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/42/d7/9c42d7c6-b115-68b8-b014-f2dc99a894a5/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/colt-de-rai/6838250456?i=6838250457",
+      "sourceUrl": "https://music.apple.com/ro/album/colt-de-rai/6838250456?i=6838250457",
       "explicit": false,
       "genres": [
-        "Hip-Hop/Rap",
-        "Music"
+        "Music",
+        "Worldwide"
       ],
       "country": "RO",
       "regions": [
@@ -1719,24 +1497,24 @@
       ]
     },
     {
-      "position": 69,
-      "id": "apple:1814889962",
+      "position": 60,
+      "id": "apple:1454507359",
       "provider": "apple-music",
-      "appleId": "1814889962",
-      "title": "Defectul tău sunt eu",
-      "artist": "Alex Velea",
+      "appleId": "1454507359",
+      "title": "Cuba, Cuba",
+      "artist": "Florin Salam",
       "artistNames": [
-        "Alex Velea"
+        "Florin Salam"
       ],
       "albumTitle": "",
-      "releaseDate": "2014-12-10",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/e1/b4/36e1b46e-383c-b930-b32d-483fe53e64d1/25UMGIM71065.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/defectul-t%C4%83u-sunt-eu/1814889958?i=1814889962",
-      "sourceUrl": "https://music.apple.com/ro/album/defectul-t%C4%83u-sunt-eu/1814889958?i=1814889962",
+      "releaseDate": "2015-05-21",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/05/a5/a005a56c-029f-4a8c-d543-15f10e598362/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/cuba-cuba/1454507353?i=1454507359",
+      "sourceUrl": "https://music.apple.com/ro/album/cuba-cuba/1454507353?i=1454507359",
       "explicit": false,
       "genres": [
-        "Pop",
-        "Music"
+        "Music",
+        "Worldwide"
       ],
       "country": "RO",
       "regions": [
@@ -1744,7 +1522,7 @@
       ]
     },
     {
-      "position": 70,
+      "position": 61,
       "id": "apple:1713773370",
       "provider": "apple-music",
       "appleId": "1713773370",
@@ -1769,20 +1547,45 @@
       ]
     },
     {
-      "position": 71,
-      "id": "apple:1768635695",
+      "position": 62,
+      "id": "apple:1876909717",
       "provider": "apple-music",
-      "appleId": "1768635695",
-      "title": "Dancing In The Flames",
+      "appleId": "1876909717",
+      "title": "Mă sună nebunele",
+      "artist": "Lazy Ed",
+      "artistNames": [
+        "Lazy Ed"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-02-13",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/f0/89/63f08975-1d05-ea75-cfa2-02a55ab8efb3/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/m%C4%83-sun%C4%83-nebunele/1876909507?i=1876909717",
+      "sourceUrl": "https://music.apple.com/ro/album/m%C4%83-sun%C4%83-nebunele/1876909507?i=1876909717",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 63,
+      "id": "apple:1363310482",
+      "provider": "apple-music",
+      "appleId": "1363310482",
+      "title": "Call Out My Name",
       "artist": "The Weeknd",
       "artistNames": [
         "The Weeknd"
       ],
       "albumTitle": "",
-      "releaseDate": "2024-09-13",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/ae/7c/26ae7c91-3ea9-a3d4-444b-93fb563b3d48/24UM1IM01029.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/dancing-in-the-flames/1768635694?i=1768635695",
-      "sourceUrl": "https://music.apple.com/ro/album/dancing-in-the-flames/1768635694?i=1768635695",
+      "releaseDate": "2018-03-30",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/aa/b4/2aaab42a-a4cb-a600-4a25-d78961495960/18UMGIM17204.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/call-out-my-name/1363309866?i=1363310482",
+      "sourceUrl": "https://music.apple.com/ro/album/call-out-my-name/1363309866?i=1363310482",
       "explicit": false,
       "genres": [
         "R&B/Soul",
@@ -1794,20 +1597,219 @@
       ]
     },
     {
-      "position": 72,
-      "id": "apple:1713773641",
+      "position": 64,
+      "id": "apple:1721164281",
       "provider": "apple-music",
-      "appleId": "1713773641",
-      "title": "BUGATTI",
-      "artist": "Aerozen",
+      "appleId": "1721164281",
+      "title": "FREEZING COLD",
+      "artist": "Robi, Aerozen & Tussin",
       "artistNames": [
-        "Aerozen"
+        "Robi, Aerozen & Tussin"
       ],
       "albumTitle": "",
-      "releaseDate": "2022-11-18",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/92/ad/b092adf3-2710-2ec0-ad66-a2fe1394c504/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/bugatti/1713773630?i=1713773641",
-      "sourceUrl": "https://music.apple.com/ro/album/bugatti/1713773630?i=1713773641",
+      "releaseDate": "2023-12-28",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1e/80/f5/1e80f51b-c669-3d6e-6b46-bc0cec8b5afc/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/freezing-cold/1721163774?i=1721164281",
+      "sourceUrl": "https://music.apple.com/ro/album/freezing-cold/1721163774?i=1721164281",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 65,
+      "id": "apple:6833993617",
+      "provider": "apple-music",
+      "appleId": "6833993617",
+      "title": "LUCA BRASI",
+      "artist": "Amuly, MVRCU, Ian & Azteca",
+      "artistNames": [
+        "Amuly, MVRCU, Ian & Azteca"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-11-27",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/d9/0a/d2d90a67-4a06-5416-2b65-36455cfba1e6/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/luca-brasi/6833993601?i=6833993617",
+      "sourceUrl": "https://music.apple.com/ro/album/luca-brasi/6833993601?i=6833993617",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 66,
+      "id": "apple:6834396828",
+      "provider": "apple-music",
+      "appleId": "6834396828",
+      "title": "SEXY THING (RELE)",
+      "artist": "Alex Wave & Yakki",
+      "artistNames": [
+        "Alex Wave & Yakki"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-11-20",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/95/0c/b5950cf3-b878-1e75-a65b-96456e3b3eeb/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/sexy-thing-rele/6834396825?i=6834396828",
+      "sourceUrl": "https://music.apple.com/ro/album/sexy-thing-rele/6834396825?i=6834396828",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Hip-Hop/Rap"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 67,
+      "id": "apple:1754567259",
+      "provider": "apple-music",
+      "appleId": "1754567259",
+      "title": "Amo, Amo",
+      "artist": "Babasha & Ministerul Manelelor",
+      "artistNames": [
+        "Babasha & Ministerul Manelelor"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2024-07-05",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/73/b5/ef73b5e6-e62f-d0d1-9a9d-e8d2eb3896b3/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/amo-amo/1754567248?i=1754567259",
+      "sourceUrl": "https://music.apple.com/ro/album/amo-amo/1754567248?i=1754567259",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Worldwide"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 68,
+      "id": "apple:1867479246",
+      "provider": "apple-music",
+      "appleId": "1867479246",
+      "title": "Balans",
+      "artist": "Lazy Ed & Mario",
+      "artistNames": [
+        "Lazy Ed & Mario"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-01-15",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/e0/ca/64e0ca06-6677-2443-9c58-dad36100d3b0/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/balans/1867479243?i=1867479246",
+      "sourceUrl": "https://music.apple.com/ro/album/balans/1867479243?i=1867479246",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 69,
+      "id": "apple:6832957173",
+      "provider": "apple-music",
+      "appleId": "6832957173",
+      "title": "Life Is Real",
+      "artist": "Dj Johnny By",
+      "artistNames": [
+        "Dj Johnny By"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-03-08",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/f1/96/4bf196fc-a04b-69d0-e398-5d773670e4cb/4751690.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/life-is-real/6832957168?i=6832957173",
+      "sourceUrl": "https://music.apple.com/ro/album/life-is-real/6832957168?i=6832957173",
+      "explicit": false,
+      "genres": [
+        "Dance",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 70,
+      "id": "apple:1701178945",
+      "provider": "apple-music",
+      "appleId": "1701178945",
+      "title": "Ia-ma Du-ma",
+      "artist": "Babasha",
+      "artistNames": [
+        "Babasha"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2023-08-04",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ad/a4/aa/ada4aa6e-d170-6810-a695-3a24bc2f871b/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/ia-ma-du-ma/1701178869?i=1701178945",
+      "sourceUrl": "https://music.apple.com/ro/album/ia-ma-du-ma/1701178869?i=1701178945",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Worldwide"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 71,
+      "id": "apple:1612638773",
+      "provider": "apple-music",
+      "appleId": "1612638773",
+      "title": "Bagabond Asa Ma Vrea",
+      "artist": "Tzanca Uraganu",
+      "artistNames": [
+        "Tzanca Uraganu"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2021-04-15",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/0f/7d/5c0f7d0a-77f1-2795-4b44-e9e9d9b4f8be/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/bagabond-asa-ma-vrea/1612638771?i=1612638773",
+      "sourceUrl": "https://music.apple.com/ro/album/bagabond-asa-ma-vrea/1612638771?i=1612638773",
+      "explicit": false,
+      "genres": [
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 72,
+      "id": "apple:1611406593",
+      "provider": "apple-music",
+      "appleId": "1611406593",
+      "title": "CUM SE MIȘCĂ (feat. Nosfe & YNY SEBI)",
+      "artist": "RAVA",
+      "artistNames": [
+        "RAVA"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2022-03-11",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a5/44/0d/a5440d99-3bb3-0cfc-9c30-21e9033134d0/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/cum-se-mi%C8%99c%C4%83-feat-nosfe-yny-sebi/1611404119?i=1611406593",
+      "sourceUrl": "https://music.apple.com/ro/album/cum-se-mi%C8%99c%C4%83-feat-nosfe-yny-sebi/1611404119?i=1611406593",
       "explicit": false,
       "genres": [
         "Hip-Hop/Rap",
@@ -1820,24 +1822,23 @@
     },
     {
       "position": 73,
-      "id": "apple:1591976610",
+      "id": "apple:1538129235",
       "provider": "apple-music",
-      "appleId": "1591976610",
-      "title": "Beast Mode (feat. Aerozen)",
-      "artist": "Oscar",
+      "appleId": "1538129235",
+      "title": "Fresh",
+      "artist": "Puya",
       "artistNames": [
-        "Oscar"
+        "Puya"
       ],
       "albumTitle": "",
-      "releaseDate": "2021-11-02",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/90/b0/ee90b0ca-6469-cbcd-59c5-383fff05a04b/artwork.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/beast-mode-feat-aerozen/1591976609?i=1591976610",
-      "sourceUrl": "https://music.apple.com/ro/album/beast-mode-feat-aerozen/1591976609?i=1591976610",
+      "releaseDate": "2009-11-10",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/c3/f7/85c3f7e5-0a6d-499b-57ae-f36ad6f6da2d/20UMGIM27827.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/fresh/1538128914?i=1538129235",
+      "sourceUrl": "https://music.apple.com/ro/album/fresh/1538128914?i=1538129235",
       "explicit": false,
       "genres": [
         "Hip-Hop/Rap",
-        "Music",
-        "Alternative"
+        "Music"
       ],
       "country": "RO",
       "regions": [
@@ -1846,44 +1847,19 @@
     },
     {
       "position": 74,
-      "id": "apple:6814807570",
+      "id": "apple:1612637005",
       "provider": "apple-music",
-      "appleId": "6814807570",
-      "title": "Nu răsăriți stele",
-      "artist": "Babasha",
-      "artistNames": [
-        "Babasha"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-09-25",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/72/df/4072df5d-6003-1af2-1894-906a75b3e7b8/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/nu-r%C4%83s%C4%83ri%C8%9Bi-stele/6814807557?i=6814807570",
-      "sourceUrl": "https://music.apple.com/ro/album/nu-r%C4%83s%C4%83ri%C8%9Bi-stele/6814807557?i=6814807570",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 75,
-      "id": "apple:1612821391",
-      "provider": "apple-music",
-      "appleId": "1612821391",
-      "title": "Fac Deranj",
+      "appleId": "1612637005",
+      "title": "Viata Exclusivista",
       "artist": "Tzanca Uraganu",
       "artistNames": [
         "Tzanca Uraganu"
       ],
       "albumTitle": "",
-      "releaseDate": "2021-11-05",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/c1/66/5ec16642-2a61-1778-d13b-e76186c4bd65/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/fac-deranj/1612821385?i=1612821391",
-      "sourceUrl": "https://music.apple.com/ro/album/fac-deranj/1612821385?i=1612821391",
+      "releaseDate": "2021-04-07",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e3/6c/c9/e36cc901-d6ab-1ddf-2149-4cc31306ed1d/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/viata-exclusivista/1612636997?i=1612637005",
+      "sourceUrl": "https://music.apple.com/ro/album/viata-exclusivista/1612636997?i=1612637005",
       "explicit": false,
       "genres": [
         "Music"
@@ -1894,20 +1870,45 @@
       ]
     },
     {
-      "position": 76,
-      "id": "apple:1749494539",
+      "position": 75,
+      "id": "apple:1150135924",
       "provider": "apple-music",
-      "appleId": "1749494539",
-      "title": "Păi naa",
-      "artist": "Babasha & Ministerul Manelelor",
+      "appleId": "1150135924",
+      "title": "goosebumps",
+      "artist": "Travis Scott",
       "artistNames": [
-        "Babasha & Ministerul Manelelor"
+        "Travis Scott"
       ],
       "albumTitle": "",
-      "releaseDate": "2024-06-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/5c/cf/365ccf24-6dd7-1bb8-218a-c2707fc90769/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/p%C4%83i-naa/1749494513?i=1749494539",
-      "sourceUrl": "https://music.apple.com/ro/album/p%C4%83i-naa/1749494513?i=1749494539",
+      "releaseDate": "2016-09-02",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/50/f7/a3/50f7a39d-3bd5-28e9-0264-532f08b5b810/886446074726.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/goosebumps/1150135681?i=1150135924",
+      "sourceUrl": "https://music.apple.com/ro/album/goosebumps/1150135681?i=1150135924",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 76,
+      "id": "apple:1624054995",
+      "provider": "apple-music",
+      "appleId": "1624054995",
+      "title": "Ce iubita am",
+      "artist": "Lele",
+      "artistNames": [
+        "Lele"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2022-05-13",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c1/3e/19/c13e19d1-35d9-85a0-cd84-ddc9da6e65de/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/ce-iubita-am/1624054798?i=1624054995",
+      "sourceUrl": "https://music.apple.com/ro/album/ce-iubita-am/1624054798?i=1624054995",
       "explicit": false,
       "genres": [
         "Music",
@@ -1920,22 +1921,22 @@
     },
     {
       "position": 77,
-      "id": "apple:6773377003",
+      "id": "apple:1638346000",
       "provider": "apple-music",
-      "appleId": "6773377003",
-      "title": "Cântă lăutare",
-      "artist": "Lele & Manele VTM",
+      "appleId": "1638346000",
+      "title": "Fa spagatu",
+      "artist": "Tzanca Uraganu",
       "artistNames": [
-        "Lele & Manele VTM"
+        "Tzanca Uraganu"
       ],
       "albumTitle": "",
-      "releaseDate": "2026-06-03",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/3c/26/483c26e7-2bd6-e5ad-bcfd-7250ff9b8d16/26UMGIM68075.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/c%C3%A2nt%C4%83-l%C4%83utare/6773376742?i=6773377003",
-      "sourceUrl": "https://music.apple.com/ro/album/c%C3%A2nt%C4%83-l%C4%83utare/6773376742?i=6773377003",
+      "releaseDate": "2022-08-05",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/16/dc/6c/16dc6c42-9702-9e82-2236-de9840450641/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/fa-spagatu/1638345991?i=1638346000",
+      "sourceUrl": "https://music.apple.com/ro/album/fa-spagatu/1638345991?i=1638346000",
       "explicit": false,
       "genres": [
-        "Pop",
+        "Worldwide",
         "Music"
       ],
       "country": "RO",
@@ -1945,22 +1946,22 @@
     },
     {
       "position": 78,
-      "id": "apple:6795697687",
+      "id": "apple:1871258330",
       "provider": "apple-music",
-      "appleId": "6795697687",
-      "title": "Stop The Wedding!",
-      "artist": "Ashe",
+      "appleId": "1871258330",
+      "title": "E85",
+      "artist": "Don Toliver",
       "artistNames": [
-        "Ashe"
+        "Don Toliver"
       ],
       "albumTitle": "",
-      "releaseDate": "2026-08-07",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/stop-the-wedding/6795697684?i=6795697687",
-      "sourceUrl": "https://music.apple.com/ro/album/stop-the-wedding/6795697684?i=6795697687",
+      "releaseDate": "2026-01-22",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/e5/c6/e8e5c690-a958-622e-eb62-0dce6059300e/075679599360.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/e85/1871258329?i=1871258330",
+      "sourceUrl": "https://music.apple.com/ro/album/e85/1871258329?i=1871258330",
       "explicit": false,
       "genres": [
-        "Pop",
+        "Hip-Hop/Rap",
         "Music"
       ],
       "country": "RO",
@@ -1995,23 +1996,23 @@
     },
     {
       "position": 80,
-      "id": "apple:1622210045",
+      "id": "apple:1454507355",
       "provider": "apple-music",
-      "appleId": "1622210045",
-      "title": "Tarabanele",
-      "artist": "Bogdan DLP & YNY Sebi",
+      "appleId": "1454507355",
+      "title": "A Iesit Soarele Din Nori",
+      "artist": "Florin Salam",
       "artistNames": [
-        "Bogdan DLP & YNY Sebi"
+        "Florin Salam"
       ],
       "albumTitle": "",
-      "releaseDate": "2022-05-03",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fe/42/77/fe427798-4e0c-8f73-15c4-c135989619fd/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/tarabanele/1622210039?i=1622210045",
-      "sourceUrl": "https://music.apple.com/ro/album/tarabanele/1622210039?i=1622210045",
+      "releaseDate": "2015-05-21",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/05/a5/a005a56c-029f-4a8c-d543-15f10e598362/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/a-iesit-soarele-din-nori/1454507353?i=1454507355",
+      "sourceUrl": "https://music.apple.com/ro/album/a-iesit-soarele-din-nori/1454507353?i=1454507355",
       "explicit": false,
       "genres": [
-        "Hip-Hop/Rap",
-        "Music"
+        "Music",
+        "Worldwide"
       ],
       "country": "RO",
       "regions": [
@@ -2020,181 +2021,6 @@
     },
     {
       "position": 81,
-      "id": "apple:1150135924",
-      "provider": "apple-music",
-      "appleId": "1150135924",
-      "title": "goosebumps",
-      "artist": "Travis Scott",
-      "artistNames": [
-        "Travis Scott"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2016-09-02",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/50/f7/a3/50f7a39d-3bd5-28e9-0264-532f08b5b810/886446074726.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/goosebumps/1150135681?i=1150135924",
-      "sourceUrl": "https://music.apple.com/ro/album/goosebumps/1150135681?i=1150135924",
-      "explicit": false,
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 82,
-      "id": "apple:6820017628",
-      "provider": "apple-music",
-      "appleId": "6820017628",
-      "title": "SUPERSTAR",
-      "artist": "Marrio Nadal & Vanilla",
-      "artistNames": [
-        "Marrio Nadal & Vanilla"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-10-06",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/af/17/25af17a9-16d4-9506-772a-18f8fda039a1/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/superstar/6820017489?i=6820017628",
-      "sourceUrl": "https://music.apple.com/ro/album/superstar/6820017489?i=6820017628",
-      "explicit": false,
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 83,
-      "id": "apple:1599800743",
-      "provider": "apple-music",
-      "appleId": "1599800743",
-      "title": "Pardon, pardon (feat. Rico Nadara)",
-      "artist": "Costel Biju",
-      "artistNames": [
-        "Costel Biju"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2021-12-13",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bc/76/cd/bc76cd75-2ffa-d1d7-ee92-bd2e12c8cd63/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/pardon-pardon-feat-rico-nadara/1599800162?i=1599800743",
-      "sourceUrl": "https://music.apple.com/ro/album/pardon-pardon-feat-rico-nadara/1599800162?i=1599800743",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 84,
-      "id": "apple:1761326105",
-      "provider": "apple-music",
-      "appleId": "1761326105",
-      "title": "Merhaba (Stil Turcesc)",
-      "artist": "Denis Ramniceanu & Ministerul Manelelor",
-      "artistNames": [
-        "Denis Ramniceanu & Ministerul Manelelor"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2024-08-19",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/66/66/cb6666b9-90cc-2e96-0ee4-2883e97c13ec/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/merhaba-stil-turcesc/1761325788?i=1761326105",
-      "sourceUrl": "https://music.apple.com/ro/album/merhaba-stil-turcesc/1761325788?i=1761326105",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 85,
-      "id": "apple:1690659015",
-      "provider": "apple-music",
-      "appleId": "1690659015",
-      "title": "4K",
-      "artist": "El Alfa, Darell & Noriel",
-      "artistNames": [
-        "El Alfa, Darell & Noriel"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2020-03-12",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/78/e3/5c/78e35c60-c4b6-32d8-3666-10e5c24ec9bd/197189039256.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/4k/1690659001?i=1690659015",
-      "sourceUrl": "https://music.apple.com/ro/album/4k/1690659001?i=1690659015",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Latin"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 86,
-      "id": "apple:1481874619",
-      "provider": "apple-music",
-      "appleId": "1481874619",
-      "title": "HIGHEST IN THE ROOM",
-      "artist": "Travis Scott",
-      "artistNames": [
-        "Travis Scott"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2019-10-04",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/30/5f/c4/305fc4b4-155d-8e67-7c7a-8eb35032fbcb/886448042792.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/highest-in-the-room/1481874613?i=1481874619",
-      "sourceUrl": "https://music.apple.com/ro/album/highest-in-the-room/1481874613?i=1481874619",
-      "explicit": false,
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 87,
-      "id": "apple:1770380890",
-      "provider": "apple-music",
-      "appleId": "1770380890",
-      "title": "Timeless",
-      "artist": "The Weeknd & Playboi Carti",
-      "artistNames": [
-        "The Weeknd & Playboi Carti"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2024-09-27",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/77/cb/4077cbd1-b6a0-d8df-b9d3-e9a339dbc0ea/24UM1IM04061.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/timeless/1770380869?i=1770380890",
-      "sourceUrl": "https://music.apple.com/ro/album/timeless/1770380869?i=1770380890",
-      "explicit": false,
-      "genres": [
-        "R&B/Soul",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 88,
       "id": "apple:1603420612",
       "provider": "apple-music",
       "appleId": "1603420612",
@@ -2219,7 +2045,331 @@
       ]
     },
     {
+      "position": 82,
+      "id": "apple:1591976610",
+      "provider": "apple-music",
+      "appleId": "1591976610",
+      "title": "Beast Mode (feat. Aerozen)",
+      "artist": "Oscar",
+      "artistNames": [
+        "Oscar"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2021-11-02",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/90/b0/ee90b0ca-6469-cbcd-59c5-383fff05a04b/artwork.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/beast-mode-feat-aerozen/1591976609?i=1591976610",
+      "sourceUrl": "https://music.apple.com/ro/album/beast-mode-feat-aerozen/1591976609?i=1591976610",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music",
+        "Alternative"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 83,
+      "id": "apple:1713773641",
+      "provider": "apple-music",
+      "appleId": "1713773641",
+      "title": "BUGATTI",
+      "artist": "Aerozen",
+      "artistNames": [
+        "Aerozen"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2022-11-18",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/92/ad/b092adf3-2710-2ec0-ad66-a2fe1394c504/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/bugatti/1713773630?i=1713773641",
+      "sourceUrl": "https://music.apple.com/ro/album/bugatti/1713773630?i=1713773641",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 84,
+      "id": "apple:1656661346",
+      "provider": "apple-music",
+      "appleId": "1656661346",
+      "title": "Ebal (From “Romina VTM” The Movie)",
+      "artist": "Bogdan DLP & Alex Velea",
+      "artistNames": [
+        "Bogdan DLP & Alex Velea"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2022-11-26",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/9f/f5/699ff5af-9f01-c128-bd60-e8e8fb831428/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/ebal-from-romina-vtm-the-movie/1656661344?i=1656661346",
+      "sourceUrl": "https://music.apple.com/ro/album/ebal-from-romina-vtm-the-movie/1656661344?i=1656661346",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Worldwide"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 85,
+      "id": "apple:1814889962",
+      "provider": "apple-music",
+      "appleId": "1814889962",
+      "title": "Defectul tău sunt eu",
+      "artist": "Alex Velea",
+      "artistNames": [
+        "Alex Velea"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2014-12-10",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/e1/b4/36e1b46e-383c-b930-b32d-483fe53e64d1/25UMGIM71065.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/defectul-t%C4%83u-sunt-eu/1814889958?i=1814889962",
+      "sourceUrl": "https://music.apple.com/ro/album/defectul-t%C4%83u-sunt-eu/1814889958?i=1814889962",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 86,
+      "id": "apple:6820017628",
+      "provider": "apple-music",
+      "appleId": "6820017628",
+      "title": "SUPERSTAR",
+      "artist": "Marrio Nadal & Vanilla",
+      "artistNames": [
+        "Marrio Nadal & Vanilla"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-10-06",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/af/17/25af17a9-16d4-9506-772a-18f8fda039a1/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/superstar/6820017489?i=6820017628",
+      "sourceUrl": "https://music.apple.com/ro/album/superstar/6820017489?i=6820017628",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 87,
+      "id": "apple:6769744518",
+      "provider": "apple-music",
+      "appleId": "6769744518",
+      "title": "Doar Pentru Tine Amore (feat. Antonia Cercel)",
+      "artist": "Florin Cercel",
+      "artistNames": [
+        "Florin Cercel"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-05-15",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/f8/93/3ef893d5-09eb-8fe9-54b3-ea0482fc54f3/859738159692_cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/doar-pentru-tine-amore-feat-antonia-cercel/6769744513?i=6769744518",
+      "sourceUrl": "https://music.apple.com/ro/album/doar-pentru-tine-amore-feat-antonia-cercel/6769744513?i=6769744518",
+      "explicit": false,
+      "genres": [
+        "Worldwide",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 88,
+      "id": "apple:1768635695",
+      "provider": "apple-music",
+      "appleId": "1768635695",
+      "title": "Dancing In The Flames",
+      "artist": "The Weeknd",
+      "artistNames": [
+        "The Weeknd"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2024-09-13",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/ae/7c/26ae7c91-3ea9-a3d4-444b-93fb563b3d48/24UM1IM01029.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/dancing-in-the-flames/1768635694?i=1768635695",
+      "sourceUrl": "https://music.apple.com/ro/album/dancing-in-the-flames/1768635694?i=1768635695",
+      "explicit": false,
+      "genres": [
+        "R&B/Soul",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
       "position": 89,
+      "id": "apple:1883679876",
+      "provider": "apple-music",
+      "appleId": "1883679876",
+      "title": "Jamaican (Bam Bam)",
+      "artist": "HUGEL & SOLTO (FR)",
+      "artistNames": [
+        "HUGEL & SOLTO (FR)"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2025-11-07",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/f1/7c/edf17ca2-848a-c0e7-0772-4abf9666d70f/26UMGIM27048.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/jamaican-bam-bam/1883679875?i=1883679876",
+      "sourceUrl": "https://music.apple.com/ro/album/jamaican-bam-bam/1883679875?i=1883679876",
+      "explicit": false,
+      "genres": [
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 90,
+      "id": "apple:1481874619",
+      "provider": "apple-music",
+      "appleId": "1481874619",
+      "title": "HIGHEST IN THE ROOM",
+      "artist": "Travis Scott",
+      "artistNames": [
+        "Travis Scott"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2019-10-04",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/30/5f/c4/305fc4b4-155d-8e67-7c7a-8eb35032fbcb/886448042792.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/highest-in-the-room/1481874613?i=1481874619",
+      "sourceUrl": "https://music.apple.com/ro/album/highest-in-the-room/1481874613?i=1481874619",
+      "explicit": false,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 91,
+      "id": "apple:1632615907",
+      "provider": "apple-music",
+      "appleId": "1632615907",
+      "title": "De Ce Sa Ne Certam Iubi",
+      "artist": "Dani Mocanu",
+      "artistNames": [
+        "Dani Mocanu"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2015-05-21",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/19/cc/c7/19ccc72c-c015-be5f-9da7-89d6d79d6644/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/de-ce-sa-ne-certam-iubi/1632615889?i=1632615907",
+      "sourceUrl": "https://music.apple.com/ro/album/de-ce-sa-ne-certam-iubi/1632615889?i=1632615907",
+      "explicit": false,
+      "genres": [
+        "Worldwide",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 92,
+      "id": "apple:1612930047",
+      "provider": "apple-music",
+      "appleId": "1612930047",
+      "title": "M-as Certa Iar Cu Tine",
+      "artist": "Florin Salam",
+      "artistNames": [
+        "Florin Salam"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2020-01-19",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fa/aa/71/faaa71ba-7c99-a3f4-62c1-a7c11b3406c4/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/m-as-certa-iar-cu-tine/1612930043?i=1612930047",
+      "sourceUrl": "https://music.apple.com/ro/album/m-as-certa-iar-cu-tine/1612930043?i=1612930047",
+      "explicit": false,
+      "genres": [
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 93,
+      "id": "apple:6795697687",
+      "provider": "apple-music",
+      "appleId": "6795697687",
+      "title": "Stop The Wedding!",
+      "artist": "Ashe",
+      "artistNames": [
+        "Ashe"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-08-07",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/stop-the-wedding/6795697684?i=6795697687",
+      "sourceUrl": "https://music.apple.com/ro/album/stop-the-wedding/6795697684?i=6795697687",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 94,
+      "id": "apple:1632606301",
+      "provider": "apple-music",
+      "appleId": "1632606301",
+      "title": "Saint Tropez",
+      "artist": "Florin Salam",
+      "artistNames": [
+        "Florin Salam"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2013-02-10",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/de/4e/72/de4e7252-649a-2f2e-d90d-ed54ff7c7ad6/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/saint-tropez/1632606289?i=1632606301",
+      "sourceUrl": "https://music.apple.com/ro/album/saint-tropez/1632606289?i=1632606301",
+      "explicit": false,
+      "genres": [
+        "Dance",
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 95,
       "id": "apple:1637170530",
       "provider": "apple-music",
       "appleId": "1637170530",
@@ -2244,7 +2394,31 @@
       ]
     },
     {
-      "position": 90,
+      "position": 96,
+      "id": "apple:1612821391",
+      "provider": "apple-music",
+      "appleId": "1612821391",
+      "title": "Fac Deranj",
+      "artist": "Tzanca Uraganu",
+      "artistNames": [
+        "Tzanca Uraganu"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2021-11-05",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/c1/66/5ec16642-2a61-1778-d13b-e76186c4bd65/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/fac-deranj/1612821385?i=1612821391",
+      "sourceUrl": "https://music.apple.com/ro/album/fac-deranj/1612821385?i=1612821391",
+      "explicit": false,
+      "genres": [
+        "Music"
+      ],
+      "country": "RO",
+      "regions": [
+        "RO"
+      ]
+    },
+    {
+      "position": 97,
       "id": "apple:1733506650",
       "provider": "apple-music",
       "appleId": "1733506650",
@@ -2269,197 +2443,23 @@
       ]
     },
     {
-      "position": 91,
-      "id": "apple:6792884088",
-      "provider": "apple-music",
-      "appleId": "6792884088",
-      "title": "Nicole Kidman",
-      "artist": "ADÉLA",
-      "artistNames": [
-        "ADÉLA"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-09-04",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/nicole-kidman/6792883860?i=6792884088",
-      "sourceUrl": "https://music.apple.com/ro/album/nicole-kidman/6792883860?i=6792884088",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 92,
-      "id": "apple:1573313863",
-      "provider": "apple-music",
-      "appleId": "1573313863",
-      "title": "Ciresica",
-      "artist": "Dani Mocanu & Costi",
-      "artistNames": [
-        "Dani Mocanu & Costi"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2020-09-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/00/ce/6100ce60-1953-4ce3-79f3-b8ebbf0fa6e0/6420565468192.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/ciresica/1573313860?i=1573313863",
-      "sourceUrl": "https://music.apple.com/ro/album/ciresica/1573313860?i=1573313863",
-      "explicit": false,
-      "genres": [
-        "Worldwide",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 93,
-      "id": "apple:1638344612",
-      "provider": "apple-music",
-      "appleId": "1638344612",
-      "title": "Femeie razbunatoare",
-      "artist": "Lele",
-      "artistNames": [
-        "Lele"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2022-08-05",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/24/6a/69/246a6963-f4bf-490a-2b14-2926e039aff2/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/femeie-razbunatoare/1638344600?i=1638344612",
-      "sourceUrl": "https://music.apple.com/ro/album/femeie-razbunatoare/1638344600?i=1638344612",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 94,
-      "id": "apple:1690597497",
-      "provider": "apple-music",
-      "appleId": "1690597497",
-      "title": "Ups, ce eroare",
-      "artist": "Costel Biju",
-      "artistNames": [
-        "Costel Biju"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2023-06-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5d/74/34/5d743433-1109-0df9-4357-96b9fe38faf5/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/ups-ce-eroare/1690597490?i=1690597497",
-      "sourceUrl": "https://music.apple.com/ro/album/ups-ce-eroare/1690597490?i=1690597497",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Worldwide"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 95,
-      "id": "apple:1888081301",
-      "provider": "apple-music",
-      "appleId": "1888081301",
-      "title": "Iar te suna fraierul (feat. Costel Biju)",
-      "artist": "Mariano",
-      "artistNames": [
-        "Mariano"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2022-03-19",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/4c/55/1c4c5500-ead9-1b82-e531-0b8440629664/artwork.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/iar-te-suna-fraierul-feat-costel-biju/1888081300?i=1888081301",
-      "sourceUrl": "https://music.apple.com/ro/album/iar-te-suna-fraierul-feat-costel-biju/1888081300?i=1888081301",
-      "explicit": false,
-      "genres": [
-        "Worldwide",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 96,
-      "id": "apple:6824982042",
-      "provider": "apple-music",
-      "appleId": "6824982042",
-      "title": "Suparat",
-      "artist": "Bote",
-      "artistNames": [
-        "Bote"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-10-23",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/3b/39/023b3955-3aef-b250-198a-6f4d5381ab7f/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/suparat/6824981902?i=6824982042",
-      "sourceUrl": "https://music.apple.com/ro/album/suparat/6824981902?i=6824982042",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Latin"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
-      "position": 97,
-      "id": "apple:6830690533",
-      "provider": "apple-music",
-      "appleId": "6830690533",
-      "title": "4 străzi",
-      "artist": "Erika Isac",
-      "artistNames": [
-        "Erika Isac"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-11-10",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/b9/3c/89b93c32-284c-3053-5e3e-7e492f8fc51c/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/4-str%C4%83zi/6830690527?i=6830690533",
-      "sourceUrl": "https://music.apple.com/ro/album/4-str%C4%83zi/6830690527?i=6830690533",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "RO",
-      "regions": [
-        "RO"
-      ]
-    },
-    {
       "position": 98,
-      "id": "apple:1612913273",
+      "id": "apple:1583572064",
       "provider": "apple-music",
-      "appleId": "1612913273",
-      "title": "Noaptea Golanii",
-      "artist": "Tzanca Uraganu",
+      "appleId": "1583572064",
+      "title": "Sigur Dar Incet",
+      "artist": "Ian & Azteca",
       "artistNames": [
-        "Tzanca Uraganu"
+        "Ian & Azteca"
       ],
       "albumTitle": "",
-      "releaseDate": "2020-09-25",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/18/1e/b7/181eb7c5-0810-532e-082d-6cfcfcc9d794/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/noaptea-golanii/1612913269?i=1612913273",
-      "sourceUrl": "https://music.apple.com/ro/album/noaptea-golanii/1612913269?i=1612913273",
+      "releaseDate": "2020-05-05",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/af/e8/d3afe80f-794f-ca47-1f23-d06eb7c03849/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/sigur-dar-incet/1583572062?i=1583572064",
+      "sourceUrl": "https://music.apple.com/ro/album/sigur-dar-incet/1583572062?i=1583572064",
       "explicit": false,
       "genres": [
+        "Hip-Hop/Rap",
         "Music"
       ],
       "country": "RO",
@@ -2469,21 +2469,22 @@
     },
     {
       "position": 99,
-      "id": "apple:1883679876",
+      "id": "apple:6814090680",
       "provider": "apple-music",
-      "appleId": "1883679876",
-      "title": "Jamaican (Bam Bam)",
-      "artist": "HUGEL & SOLTO (FR)",
+      "appleId": "6814090680",
+      "title": "MIA (feat. Drake)",
+      "artist": "Bad Bunny",
       "artistNames": [
-        "HUGEL & SOLTO (FR)"
+        "Bad Bunny"
       ],
       "albumTitle": "",
-      "releaseDate": "2025-11-07",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/f1/7c/edf17ca2-848a-c0e7-0772-4abf9666d70f/26UMGIM27048.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/jamaican-bam-bam/1883679875?i=1883679876",
-      "sourceUrl": "https://music.apple.com/ro/album/jamaican-bam-bam/1883679875?i=1883679876",
+      "releaseDate": "2018-10-11",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/7a/e0/5b7ae0d7-9d4c-99cf-90ef-ca8ea086eb11/54391947369.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/mia-feat-drake/6814090666?i=6814090680",
+      "sourceUrl": "https://music.apple.com/ro/album/mia-feat-drake/6814090666?i=6814090680",
       "explicit": false,
       "genres": [
+        "Latin",
         "Music"
       ],
       "country": "RO",
@@ -2493,23 +2494,23 @@
     },
     {
       "position": 100,
-      "id": "apple:1668144583",
+      "id": "apple:6769568596",
       "provider": "apple-music",
-      "appleId": "1668144583",
-      "title": "Skinny",
-      "artist": "Jador & Manele Mentolate",
+      "appleId": "6769568596",
+      "title": "Janice STFU",
+      "artist": "Drake",
       "artistNames": [
-        "Jador & Manele Mentolate"
+        "Drake"
       ],
       "albumTitle": "",
-      "releaseDate": "2023-01-27",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/eb/d3/ff/ebd3ffde-3cb4-2e73-a4cc-07f1d128ec0e/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ro/album/skinny/1668144561?i=1668144583",
-      "sourceUrl": "https://music.apple.com/ro/album/skinny/1668144561?i=1668144583",
+      "releaseDate": "2026-05-15",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/ro/album/janice-stfu/6769568449?i=6769568596",
+      "sourceUrl": "https://music.apple.com/ro/album/janice-stfu/6769568449?i=6769568596",
       "explicit": false,
       "genres": [
-        "Music",
-        "Worldwide"
+        "Hip-Hop/Rap",
+        "Music"
       ],
       "country": "RO",
       "regions": [
