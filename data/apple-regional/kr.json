@@ -4,7 +4,7 @@
   "region": "KR",
   "regionName": "South Korea",
   "sourceUrl": "https://rss.marketingtools.apple.com/api/v2/kr/music/most-played/50/playlists.json",
-  "updatedAt": "2026-12-08T18:35:49.000Z",
+  "updatedAt": "2026-12-09T21:07:41.000Z",
   "stale": false,
   "playlistCount": 50,
   "playlists": [
@@ -194,21 +194,6 @@
     },
     {
       "position": 13,
-      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "provider": "apple-music",
-      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "title": "오늘의 히트곡",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/48/c1/7f/48c17f27-4c53-1a88-af72-0bc49761963f/b45f5566-7a9c-4570-ab83-35b36de619de.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EC%98%A4%EB%8A%98%EC%9D%98-%ED%9E%88%ED%8A%B8%EA%B3%A1/pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "KR"
-      ]
-    },
-    {
-      "position": 14,
       "id": "apple:pl.6ea68024aeae49ca9e81eaac6ef929cf",
       "provider": "apple-music",
       "appleId": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
@@ -223,13 +208,28 @@
       ]
     },
     {
-      "position": 15,
-      "id": "apple:pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "position": 14,
+      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
       "provider": "apple-music",
-      "appleId": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "title": "A-List: 팝",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e8/cb/4f/e8cb4f9f-1f17-90c8-c3c9-8bd8afeea624/ada5d766-8a12-45c5-8fd2-baef70de29e3.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/a-list-%ED%8C%9D/pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "title": "오늘의 히트곡",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/48/c1/7f/48c17f27-4c53-1a88-af72-0bc49761963f/b45f5566-7a9c-4570-ab83-35b36de619de.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EC%98%A4%EB%8A%98%EC%9D%98-%ED%9E%88%ED%8A%B8%EA%B3%A1/pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "KR"
+      ]
+    },
+    {
+      "position": 15,
+      "id": "apple:pl.6089d82f985347c6ad34a0e3bf4c3bbc",
+      "provider": "apple-music",
+      "appleId": "pl.6089d82f985347c6ad34a0e3bf4c3bbc",
+      "title": "발라드",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/3e/5d/74/3e5d747e-4001-811a-e92d-d37609231161/d3deec32-f53a-41b2-b209-b314c029cd20.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EB%B0%9C%EB%9D%BC%EB%93%9C/pl.6089d82f985347c6ad34a0e3bf4c3bbc",
       "interests": [
         "popular"
       ],
@@ -254,12 +254,12 @@
     },
     {
       "position": 17,
-      "id": "apple:pl.6089d82f985347c6ad34a0e3bf4c3bbc",
+      "id": "apple:pl.5ee8333dbe944d9f9151e97d92d1ead9",
       "provider": "apple-music",
-      "appleId": "pl.6089d82f985347c6ad34a0e3bf4c3bbc",
-      "title": "발라드",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/3e/5d/74/3e5d747e-4001-811a-e92d-d37609231161/d3deec32-f53a-41b2-b209-b314c029cd20.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EB%B0%9C%EB%9D%BC%EB%93%9C/pl.6089d82f985347c6ad34a0e3bf4c3bbc",
+      "appleId": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "title": "A-List: 팝",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e8/cb/4f/e8cb4f9f-1f17-90c8-c3c9-8bd8afeea624/ada5d766-8a12-45c5-8fd2-baef70de29e3.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/a-list-%ED%8C%9D/pl.5ee8333dbe944d9f9151e97d92d1ead9",
       "interests": [
         "popular"
       ],
@@ -269,6 +269,22 @@
     },
     {
       "position": 18,
+      "id": "apple:pl.c43266de1cc742f39c91d6b1f7c9fd88",
+      "provider": "apple-music",
+      "appleId": "pl.c43266de1cc742f39c91d6b1f7c9fd88",
+      "title": "다시 듣는 K-Pop",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/65/a7/ea/65a7ea35-4c90-389d-27d6-1b3f6937cee4/U0MtTVMtV1ctSy1Qb3BfVGhyb3diYWNrLUFEQU1fSUQ9MTM3MjQxMTUyNC5wbmc.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EB%8B%A4%EC%8B%9C-%EB%93%A3%EB%8A%94-k-pop/pl.c43266de1cc742f39c91d6b1f7c9fd88",
+      "interests": [
+        "pop",
+        "k-pop"
+      ],
+      "regions": [
+        "KR"
+      ]
+    },
+    {
+      "position": 19,
       "id": "apple:pl.63271312c084419891982eab46cc68ac",
       "provider": "apple-music",
       "appleId": "pl.63271312c084419891982eab46cc68ac",
@@ -283,7 +299,7 @@
       ]
     },
     {
-      "position": 19,
+      "position": 20,
       "id": "apple:pl.b7ae3e0a28e84c5c96c4284b6a6c70af",
       "provider": "apple-music",
       "appleId": "pl.b7ae3e0a28e84c5c96c4284b6a6c70af",
@@ -292,22 +308,6 @@
       "appleUrl": "https://music.apple.com/kr/playlist/r-b-now/pl.b7ae3e0a28e84c5c96c4284b6a6c70af",
       "interests": [
         "rnb"
-      ],
-      "regions": [
-        "KR"
-      ]
-    },
-    {
-      "position": 20,
-      "id": "apple:pl.c43266de1cc742f39c91d6b1f7c9fd88",
-      "provider": "apple-music",
-      "appleId": "pl.c43266de1cc742f39c91d6b1f7c9fd88",
-      "title": "다시 듣는 K-Pop",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/65/a7/ea/65a7ea35-4c90-389d-27d6-1b3f6937cee4/U0MtTVMtV1ctSy1Qb3BfVGhyb3diYWNrLUFEQU1fSUQ9MTM3MjQxMTUyNC5wbmc.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EB%8B%A4%EC%8B%9C-%EB%93%A3%EB%8A%94-k-pop/pl.c43266de1cc742f39c91d6b1f7c9fd88",
-      "interests": [
-        "pop",
-        "k-pop"
       ],
       "regions": [
         "KR"
@@ -346,12 +346,12 @@
     },
     {
       "position": 23,
-      "id": "apple:pl.aafb3954f05a4d9283477ee19d53af4d",
+      "id": "apple:pl.e12faae7841049e5a5443c34f6178d41",
       "provider": "apple-music",
-      "appleId": "pl.aafb3954f05a4d9283477ee19d53af4d",
-      "title": "비가 내리면",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ee/57/00/ee5700bb-84a7-aa25-16ea-6ef09dab92a3/c02be898-71b2-4f2d-92be-6240bef83afb.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EB%B9%84%EA%B0%80-%EB%82%B4%EB%A6%AC%EB%A9%B4/pl.aafb3954f05a4d9283477ee19d53af4d",
+      "appleId": "pl.e12faae7841049e5a5443c34f6178d41",
+      "title": "악뮤 대표곡",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/8c/5f/23/8c5f235c-316d-01dc-a512-4a718e1324e2/ami-identity-916ee748a30b670e208b3ebe82f88291-2026-04-06T17-05-29.189Z_cropped.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EC%95%85%EB%AE%A4-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.e12faae7841049e5a5443c34f6178d41",
       "interests": [
         "popular"
       ],
@@ -376,21 +376,6 @@
     },
     {
       "position": 25,
-      "id": "apple:pl.e12faae7841049e5a5443c34f6178d41",
-      "provider": "apple-music",
-      "appleId": "pl.e12faae7841049e5a5443c34f6178d41",
-      "title": "악뮤 대표곡",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/8c/5f/23/8c5f235c-316d-01dc-a512-4a718e1324e2/ami-identity-916ee748a30b670e208b3ebe82f88291-2026-04-06T17-05-29.189Z_cropped.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EC%95%85%EB%AE%A4-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.e12faae7841049e5a5443c34f6178d41",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "KR"
-      ]
-    },
-    {
-      "position": 26,
       "id": "apple:pl.66c17ed5cc754856b944a9150483e375",
       "provider": "apple-music",
       "appleId": "pl.66c17ed5cc754856b944a9150483e375",
@@ -405,13 +390,28 @@
       ]
     },
     {
-      "position": 27,
+      "position": 26,
       "id": "apple:pl.099d868325394f949586d8a071a084f1",
       "provider": "apple-music",
       "appleId": "pl.099d868325394f949586d8a071a084f1",
       "title": "크리스마스에 듣는 팝",
       "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/65/ee/fc/65eefc86-3472-5d7d-1259-0db01263e636/e38bda93-fc02-44c8-9c89-1b0f712b85af.png/1200x1200bb.jpg?l=ko-KR",
       "appleUrl": "https://music.apple.com/kr/playlist/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%97%90-%EB%93%A3%EB%8A%94-%ED%8C%9D/pl.099d868325394f949586d8a071a084f1",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "KR"
+      ]
+    },
+    {
+      "position": 27,
+      "id": "apple:pl.9bd1ebf3dc9149dd8a3fe41b2ff22a16",
+      "provider": "apple-music",
+      "appleId": "pl.9bd1ebf3dc9149dd8a3fe41b2ff22a16",
+      "title": "포근한 크리스마스",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/8c/45/07/8c4507aa-84b7-664b-3b39-b725e0ee2141/077aafb4-d7e4-4545-9f13-7b0b3981b23c.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%ED%8F%AC%EA%B7%BC%ED%95%9C-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4/pl.9bd1ebf3dc9149dd8a3fe41b2ff22a16",
       "interests": [
         "popular"
       ],
@@ -451,12 +451,12 @@
     },
     {
       "position": 30,
-      "id": "apple:pl.9bd1ebf3dc9149dd8a3fe41b2ff22a16",
+      "id": "apple:pl.e0c081843cfa4bf88da477cb338568f6",
       "provider": "apple-music",
-      "appleId": "pl.9bd1ebf3dc9149dd8a3fe41b2ff22a16",
-      "title": "포근한 크리스마스",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/8c/45/07/8c4507aa-84b7-664b-3b39-b725e0ee2141/077aafb4-d7e4-4545-9f13-7b0b3981b23c.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%ED%8F%AC%EA%B7%BC%ED%95%9C-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4/pl.9bd1ebf3dc9149dd8a3fe41b2ff22a16",
+      "appleId": "pl.e0c081843cfa4bf88da477cb338568f6",
+      "title": "뉴진스 대표곡",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/0f/a0/9b/0fa09bb2-fef4-e0ea-796a-fd70aaaefd7e/ami-identity-10ffb209545338d630cc58ea79bf639b-2026-08-13T07-11-26.358Z_cropped.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EB%89%B4%EC%A7%84%EC%8A%A4-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.e0c081843cfa4bf88da477cb338568f6",
       "interests": [
         "popular"
       ],
@@ -466,14 +466,15 @@
     },
     {
       "position": 31,
-      "id": "apple:pl.22413bac0e3c42d8941c32fbb1996a3c",
+      "id": "apple:pl.aa223e8b7d274f6d81b31806d7653b72",
       "provider": "apple-music",
-      "appleId": "pl.22413bac0e3c42d8941c32fbb1996a3c",
-      "title": "크리스마스에 듣는 피아노 음악",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/90/b9/5f/90b95f16-0981-452c-6e7a-f365c78508eb/9a1a0daf-5e7f-47e7-bc1a-6584e5fd1ef2.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%97%90-%EB%93%A3%EB%8A%94-%ED%94%BC%EC%95%84%EB%85%B8-%EC%9D%8C%EC%95%85/pl.22413bac0e3c42d8941c32fbb1996a3c",
+      "appleId": "pl.aa223e8b7d274f6d81b31806d7653b72",
+      "title": "2010년대 K-Pop 대표곡",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/38/d6/1b/38d61bb6-6e77-9107-74c5-f243f3cc642b/746eede6-45e4-450e-98cf-4d7c7c614564.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/2010%EB%85%84%EB%8C%80-k-pop-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.aa223e8b7d274f6d81b31806d7653b72",
       "interests": [
-        "popular"
+        "pop",
+        "k-pop"
       ],
       "regions": [
         "KR"
@@ -481,21 +482,6 @@
     },
     {
       "position": 32,
-      "id": "apple:pl.2a0b1ea7704842f4b956e959067b8389",
-      "provider": "apple-music",
-      "appleId": "pl.2a0b1ea7704842f4b956e959067b8389",
-      "title": "나만의 공간에서",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/0a/9a/e1/0a9ae10b-c36d-0ec8-e12b-a5453e457f2b/U0MtTVMtV1ctSW5fTXlfUm9vbS1BREFNX0lEPTExNDQ1NzA1MjkucG5n.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EB%82%98%EB%A7%8C%EC%9D%98-%EA%B3%B5%EA%B0%84%EC%97%90%EC%84%9C/pl.2a0b1ea7704842f4b956e959067b8389",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "KR"
-      ]
-    },
-    {
-      "position": 33,
       "id": "apple:pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
       "provider": "apple-music",
       "appleId": "pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
@@ -510,13 +496,28 @@
       ]
     },
     {
-      "position": 34,
-      "id": "apple:pl.fc5b0e4d433f4ba98a42c98aaa8bb58a",
+      "position": 33,
+      "id": "apple:pl.22413bac0e3c42d8941c32fbb1996a3c",
       "provider": "apple-music",
-      "appleId": "pl.fc5b0e4d433f4ba98a42c98aaa8bb58a",
-      "title": "검정치마 대표곡",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d0/6c/0f/d06c0f13-9c5d-f8a9-5c30-03f6ecd8f59c/pr_source.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EA%B2%80%EC%A0%95%EC%B9%98%EB%A7%88-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.fc5b0e4d433f4ba98a42c98aaa8bb58a",
+      "appleId": "pl.22413bac0e3c42d8941c32fbb1996a3c",
+      "title": "크리스마스에 듣는 피아노 음악",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/90/b9/5f/90b95f16-0981-452c-6e7a-f365c78508eb/9a1a0daf-5e7f-47e7-bc1a-6584e5fd1ef2.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%97%90-%EB%93%A3%EB%8A%94-%ED%94%BC%EC%95%84%EB%85%B8-%EC%9D%8C%EC%95%85/pl.22413bac0e3c42d8941c32fbb1996a3c",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "KR"
+      ]
+    },
+    {
+      "position": 34,
+      "id": "apple:pl.2a0b1ea7704842f4b956e959067b8389",
+      "provider": "apple-music",
+      "appleId": "pl.2a0b1ea7704842f4b956e959067b8389",
+      "title": "나만의 공간에서",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/0a/9a/e1/0a9ae10b-c36d-0ec8-e12b-a5453e457f2b/U0MtTVMtV1ctSW5fTXlfUm9vbS1BREFNX0lEPTExNDQ1NzA1MjkucG5n.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EB%82%98%EB%A7%8C%EC%9D%98-%EA%B3%B5%EA%B0%84%EC%97%90%EC%84%9C/pl.2a0b1ea7704842f4b956e959067b8389",
       "interests": [
         "popular"
       ],
@@ -526,12 +527,12 @@
     },
     {
       "position": 35,
-      "id": "apple:pl.dbd712beded846dca273d5d3259d28aa",
+      "id": "apple:pl.5e279cbb888c4de5b446460fa09fce08",
       "provider": "apple-music",
-      "appleId": "pl.dbd712beded846dca273d5d3259d28aa",
-      "title": "퓨어 포커스",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/57/3e/bd/573ebdf3-c986-17e6-4bff-95bd340d4fb6/U0MtTVMtV1ctUHVyZV9Gb2N1cy1BREFNX0lEPTExMjQ1Njc1NDEucG5n.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%ED%93%A8%EC%96%B4-%ED%8F%AC%EC%BB%A4%EC%8A%A4/pl.dbd712beded846dca273d5d3259d28aa",
+      "appleId": "pl.5e279cbb888c4de5b446460fa09fce08",
+      "title": "떠오르는 팝",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/66/5c/b9/665cb9d8-9255-3722-b090-10e94ae31afc/U0MtTVMtV1ctQnJlYWtpbmdfUG9wLUFEQU1fSUQ9MTA0NTQ2MzI4OC5wbmc.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EB%96%A0%EC%98%A4%EB%A5%B4%EB%8A%94-%ED%8C%9D/pl.5e279cbb888c4de5b446460fa09fce08",
       "interests": [
         "popular"
       ],
@@ -556,12 +557,12 @@
     },
     {
       "position": 37,
-      "id": "apple:pl.e0c081843cfa4bf88da477cb338568f6",
+      "id": "apple:pl.fc5b0e4d433f4ba98a42c98aaa8bb58a",
       "provider": "apple-music",
-      "appleId": "pl.e0c081843cfa4bf88da477cb338568f6",
-      "title": "뉴진스 대표곡",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/0f/a0/9b/0fa09bb2-fef4-e0ea-796a-fd70aaaefd7e/ami-identity-10ffb209545338d630cc58ea79bf639b-2026-08-13T07-11-26.358Z_cropped.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EB%89%B4%EC%A7%84%EC%8A%A4-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.e0c081843cfa4bf88da477cb338568f6",
+      "appleId": "pl.fc5b0e4d433f4ba98a42c98aaa8bb58a",
+      "title": "검정치마 대표곡",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d0/6c/0f/d06c0f13-9c5d-f8a9-5c30-03f6ecd8f59c/pr_source.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EA%B2%80%EC%A0%95%EC%B9%98%EB%A7%88-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.fc5b0e4d433f4ba98a42c98aaa8bb58a",
       "interests": [
         "popular"
       ],
@@ -571,15 +572,14 @@
     },
     {
       "position": 38,
-      "id": "apple:pl.aa223e8b7d274f6d81b31806d7653b72",
+      "id": "apple:pl.dbd712beded846dca273d5d3259d28aa",
       "provider": "apple-music",
-      "appleId": "pl.aa223e8b7d274f6d81b31806d7653b72",
-      "title": "2010년대 K-Pop 대표곡",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/38/d6/1b/38d61bb6-6e77-9107-74c5-f243f3cc642b/746eede6-45e4-450e-98cf-4d7c7c614564.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/2010%EB%85%84%EB%8C%80-k-pop-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.aa223e8b7d274f6d81b31806d7653b72",
+      "appleId": "pl.dbd712beded846dca273d5d3259d28aa",
+      "title": "퓨어 포커스",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/57/3e/bd/573ebdf3-c986-17e6-4bff-95bd340d4fb6/U0MtTVMtV1ctUHVyZV9Gb2N1cy1BREFNX0lEPTExMjQ1Njc1NDEucG5n.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%ED%93%A8%EC%96%B4-%ED%8F%AC%EC%BB%A4%EC%8A%A4/pl.dbd712beded846dca273d5d3259d28aa",
       "interests": [
-        "pop",
-        "k-pop"
+        "popular"
       ],
       "regions": [
         "KR"
@@ -587,51 +587,6 @@
     },
     {
       "position": 39,
-      "id": "apple:pl.6b498dbf3aed441dac75bd335e1d3dd5",
-      "provider": "apple-music",
-      "appleId": "pl.6b498dbf3aed441dac75bd335e1d3dd5",
-      "title": "크리스마스에 듣는 클래식",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/45/e4/6c/45e46cbb-ce68-532c-861d-24944825cd1a/6ae6f3e1-fed6-4539-a859-ccf4b84cc5e9.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%97%90-%EB%93%A3%EB%8A%94-%ED%81%B4%EB%9E%98%EC%8B%9D/pl.6b498dbf3aed441dac75bd335e1d3dd5",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "KR"
-      ]
-    },
-    {
-      "position": 40,
-      "id": "apple:pl.0d5df437d4b649e7b174807edd5e1b73",
-      "provider": "apple-music",
-      "appleId": "pl.0d5df437d4b649e7b174807edd5e1b73",
-      "title": "아이유 대표곡",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/c9/ec/1d/c9ec1d3f-4b75-469b-da2b-5b8acce66f4e/ami-identity-33541f0e634229db48e2878920a94545-2026-09-10T03-16-42.511Z_cropped.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EC%95%84%EC%9D%B4%EC%9C%A0-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.0d5df437d4b649e7b174807edd5e1b73",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "KR"
-      ]
-    },
-    {
-      "position": 41,
-      "id": "apple:pl.6aa75ab6e7ed4dd4a659abb687584d2e",
-      "provider": "apple-music",
-      "appleId": "pl.6aa75ab6e7ed4dd4a659abb687584d2e",
-      "title": "한국 드라마 히트곡",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/98/f7/a8/98f7a885-af8d-1e4f-af9a-3bda53198b54/8331e54c-7c27-446a-923c-6d2c6812d543.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88-%ED%9E%88%ED%8A%B8%EA%B3%A1/pl.6aa75ab6e7ed4dd4a659abb687584d2e",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "KR"
-      ]
-    },
-    {
-      "position": 42,
       "id": "apple:pl.1a459f3576c646fca7d9e1d112ae4450",
       "provider": "apple-music",
       "appleId": "pl.1a459f3576c646fca7d9e1d112ae4450",
@@ -646,13 +601,13 @@
       ]
     },
     {
-      "position": 43,
-      "id": "apple:pl.5e279cbb888c4de5b446460fa09fce08",
+      "position": 40,
+      "id": "apple:pl.aafb3954f05a4d9283477ee19d53af4d",
       "provider": "apple-music",
-      "appleId": "pl.5e279cbb888c4de5b446460fa09fce08",
-      "title": "떠오르는 팝",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/66/5c/b9/665cb9d8-9255-3722-b090-10e94ae31afc/U0MtTVMtV1ctQnJlYWtpbmdfUG9wLUFEQU1fSUQ9MTA0NTQ2MzI4OC5wbmc.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EB%96%A0%EC%98%A4%EB%A5%B4%EB%8A%94-%ED%8C%9D/pl.5e279cbb888c4de5b446460fa09fce08",
+      "appleId": "pl.aafb3954f05a4d9283477ee19d53af4d",
+      "title": "비가 내리면",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ee/57/00/ee5700bb-84a7-aa25-16ea-6ef09dab92a3/c02be898-71b2-4f2d-92be-6240bef83afb.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EB%B9%84%EA%B0%80-%EB%82%B4%EB%A6%AC%EB%A9%B4/pl.aafb3954f05a4d9283477ee19d53af4d",
       "interests": [
         "popular"
       ],
@@ -661,7 +616,22 @@
       ]
     },
     {
-      "position": 44,
+      "position": 41,
+      "id": "apple:pl.0d5df437d4b649e7b174807edd5e1b73",
+      "provider": "apple-music",
+      "appleId": "pl.0d5df437d4b649e7b174807edd5e1b73",
+      "title": "아이유 대표곡",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/c9/ec/1d/c9ec1d3f-4b75-469b-da2b-5b8acce66f4e/ami-identity-33541f0e634229db48e2878920a94545-2026-09-10T03-16-42.511Z_cropped.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EC%95%84%EC%9D%B4%EC%9C%A0-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.0d5df437d4b649e7b174807edd5e1b73",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "KR"
+      ]
+    },
+    {
+      "position": 42,
       "id": "apple:pl.7bbc04417c3e4876a9a260e81f9a2c6c",
       "provider": "apple-music",
       "appleId": "pl.7bbc04417c3e4876a9a260e81f9a2c6c",
@@ -676,13 +646,13 @@
       ]
     },
     {
-      "position": 45,
-      "id": "apple:pl.4bf2f48ec4504e32a85fc0380f73c638",
+      "position": 43,
+      "id": "apple:pl.6b498dbf3aed441dac75bd335e1d3dd5",
       "provider": "apple-music",
-      "appleId": "pl.4bf2f48ec4504e32a85fc0380f73c638",
-      "title": "진격의 거인 대표곡",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/c3/3d/e2/c33de272-cc65-92fe-de02-63b8e47d70b3/99910f01-53e7-4a76-a4ae-2c58a8063850.png/100x25cc.jpg",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EC%A7%84%EA%B2%A9%EC%9D%98-%EA%B1%B0%EC%9D%B8-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.4bf2f48ec4504e32a85fc0380f73c638",
+      "appleId": "pl.6b498dbf3aed441dac75bd335e1d3dd5",
+      "title": "크리스마스에 듣는 클래식",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/45/e4/6c/45e46cbb-ce68-532c-861d-24944825cd1a/6ae6f3e1-fed6-4539-a859-ccf4b84cc5e9.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%97%90-%EB%93%A3%EB%8A%94-%ED%81%B4%EB%9E%98%EC%8B%9D/pl.6b498dbf3aed441dac75bd335e1d3dd5",
       "interests": [
         "popular"
       ],
@@ -691,7 +661,22 @@
       ]
     },
     {
-      "position": 46,
+      "position": 44,
+      "id": "apple:pl.6aa75ab6e7ed4dd4a659abb687584d2e",
+      "provider": "apple-music",
+      "appleId": "pl.6aa75ab6e7ed4dd4a659abb687584d2e",
+      "title": "한국 드라마 히트곡",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/98/f7/a8/98f7a885-af8d-1e4f-af9a-3bda53198b54/8331e54c-7c27-446a-923c-6d2c6812d543.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%ED%95%9C%EA%B5%AD-%EB%93%9C%EB%9D%BC%EB%A7%88-%ED%9E%88%ED%8A%B8%EA%B3%A1/pl.6aa75ab6e7ed4dd4a659abb687584d2e",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "KR"
+      ]
+    },
+    {
+      "position": 45,
       "id": "apple:pl.7525e7e5e04f44269ce48ae05d39d209",
       "provider": "apple-music",
       "appleId": "pl.7525e7e5e04f44269ce48ae05d39d209",
@@ -706,13 +691,28 @@
       ]
     },
     {
-      "position": 47,
-      "id": "apple:pl.51abcc1adb164991acbaacfc11c0d5ea",
+      "position": 46,
+      "id": "apple:pl.dcc30348803d4d2ab81642c87d933e90",
       "provider": "apple-music",
-      "appleId": "pl.51abcc1adb164991acbaacfc11c0d5ea",
-      "title": "카페 음악",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/0b/80/03/0b8003d3-a37f-51aa-647b-ececcbe30de5/U0MtTVMtV1ctQ2FmZV9NdXNpYy1BREFNX0lEPTEyNDIxNzIzNjYucG5n.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EC%B9%B4%ED%8E%98-%EC%9D%8C%EC%95%85/pl.51abcc1adb164991acbaacfc11c0d5ea",
+      "appleId": "pl.dcc30348803d4d2ab81642c87d933e90",
+      "title": "재즈 소울 카페",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/cb/61/17/cb61171b-d0da-46ca-1a19-9616a661859d/U0MtTVMtV1ctSmF6el9Tb3VsX0NhZmVfLUFEQU1fSUQ9OTkxNDExMTM2LnBuZw.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EC%86%8C%EC%9A%B8-%EC%B9%B4%ED%8E%98/pl.dcc30348803d4d2ab81642c87d933e90",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "KR"
+      ]
+    },
+    {
+      "position": 47,
+      "id": "apple:pl.9a964a33c1484aec8fdb0cac3e7771ed",
+      "provider": "apple-music",
+      "appleId": "pl.9a964a33c1484aec8fdb0cac3e7771ed",
+      "title": "편안한 팝",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features122/v4/b4/e4/3e/b4e43e28-d2cb-2169-0106-6b9c80163b34/e581e29d-a3f4-40c5-9ec4-8c747b5fc7dc.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/%ED%8E%B8%EC%95%88%ED%95%9C-%ED%8C%9D/pl.9a964a33c1484aec8fdb0cac3e7771ed",
       "interests": [
         "popular"
       ],
@@ -722,12 +722,12 @@
     },
     {
       "position": 48,
-      "id": "apple:pl.9a964a33c1484aec8fdb0cac3e7771ed",
+      "id": "apple:pl.4bf2f48ec4504e32a85fc0380f73c638",
       "provider": "apple-music",
-      "appleId": "pl.9a964a33c1484aec8fdb0cac3e7771ed",
-      "title": "편안한 팝",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features122/v4/b4/e4/3e/b4e43e28-d2cb-2169-0106-6b9c80163b34/e581e29d-a3f4-40c5-9ec4-8c747b5fc7dc.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%ED%8E%B8%EC%95%88%ED%95%9C-%ED%8C%9D/pl.9a964a33c1484aec8fdb0cac3e7771ed",
+      "appleId": "pl.4bf2f48ec4504e32a85fc0380f73c638",
+      "title": "진격의 거인 대표곡",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/c3/3d/e2/c33de272-cc65-92fe-de02-63b8e47d70b3/99910f01-53e7-4a76-a4ae-2c58a8063850.png/100x25cc.jpg",
+      "appleUrl": "https://music.apple.com/kr/playlist/%EC%A7%84%EA%B2%A9%EC%9D%98-%EA%B1%B0%EC%9D%B8-%EB%8C%80%ED%91%9C%EA%B3%A1/pl.4bf2f48ec4504e32a85fc0380f73c638",
       "interests": [
         "popular"
       ],
@@ -753,14 +753,15 @@
     },
     {
       "position": 50,
-      "id": "apple:pl.dcc30348803d4d2ab81642c87d933e90",
+      "id": "apple:pl.db349869c368476bb18bf4e0489bf0f5",
       "provider": "apple-music",
-      "appleId": "pl.dcc30348803d4d2ab81642c87d933e90",
-      "title": "재즈 소울 카페",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/cb/61/17/cb61171b-d0da-46ca-1a19-9616a661859d/U0MtTVMtV1ctSmF6el9Tb3VsX0NhZmVfLUFEQU1fSUQ9OTkxNDExMTM2LnBuZw.png/1200x1200bb.jpg?l=ko-KR",
-      "appleUrl": "https://music.apple.com/kr/playlist/%EC%9E%AC%EC%A6%88-%EC%86%8C%EC%9A%B8-%EC%B9%B4%ED%8E%98/pl.dcc30348803d4d2ab81642c87d933e90",
+      "appleId": "pl.db349869c368476bb18bf4e0489bf0f5",
+      "title": "K-Pop: 2017년 히트곡",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features122/v4/7d/13/fd/7d13fdf2-c314-be5f-d03e-f1a088911a42/afc7caa0-6c6c-4b1b-9df6-a3350744882c.png/1200x1200bb.jpg?l=ko-KR",
+      "appleUrl": "https://music.apple.com/kr/playlist/k-pop-2017%EB%85%84-%ED%9E%88%ED%8A%B8%EA%B3%A1/pl.db349869c368476bb18bf4e0489bf0f5",
       "interests": [
-        "popular"
+        "pop",
+        "k-pop"
       ],
       "regions": [
         "KR"
