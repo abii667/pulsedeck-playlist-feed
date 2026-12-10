@@ -4,7 +4,7 @@
   "region": "US",
   "regionName": "United States",
   "sourceUrl": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/50/playlists.json",
-  "updatedAt": "2026-12-09T21:03:26.000Z",
+  "updatedAt": "2026-12-10T22:49:03.000Z",
   "stale": false,
   "playlistCount": 50,
   "playlists": [
@@ -205,6 +205,21 @@
     },
     {
       "position": 14,
+      "id": "apple:pl.f32b7801fbf24595b89a0c25d9c826b9",
+      "provider": "apple-music",
+      "appleId": "pl.f32b7801fbf24595b89a0c25d9c826b9",
+      "title": "R&B for the Holidays",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/57/cd/6a/57cd6aa7-24b0-960c-d768-86e15c41f82e/27ada6cb-75b4-481e-8908-37ea9cf82267.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/r-b-for-the-holidays/pl.f32b7801fbf24595b89a0c25d9c826b9",
+      "interests": [
+        "rnb"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 15,
       "id": "apple:pl.cf63bc19b06b486084b15e03293441ee",
       "provider": "apple-music",
       "appleId": "pl.cf63bc19b06b486084b15e03293441ee",
@@ -219,7 +234,7 @@
       ]
     },
     {
-      "position": 15,
+      "position": 16,
       "id": "apple:pl.e25dfca3a05347f9bbaeb2691793ebb6",
       "provider": "apple-music",
       "appleId": "pl.e25dfca3a05347f9bbaeb2691793ebb6",
@@ -235,28 +250,13 @@
       ]
     },
     {
-      "position": 16,
-      "id": "apple:pl.f32b7801fbf24595b89a0c25d9c826b9",
-      "provider": "apple-music",
-      "appleId": "pl.f32b7801fbf24595b89a0c25d9c826b9",
-      "title": "R&B for the Holidays",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/57/cd/6a/57cd6aa7-24b0-960c-d768-86e15c41f82e/27ada6cb-75b4-481e-8908-37ea9cf82267.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/r-b-for-the-holidays/pl.f32b7801fbf24595b89a0c25d9c826b9",
-      "interests": [
-        "rnb"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
       "position": 17,
-      "id": "apple:pl.c28445da3d2a4ea194494aa2c940b096",
+      "id": "apple:pl.64fe56c91f1644fd818c3f361828ccd7",
       "provider": "apple-music",
-      "appleId": "pl.c28445da3d2a4ea194494aa2c940b096",
-      "title": "Morgan Wallen Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/7f/c7/73/7fc773e4-e0b4-205a-5fc3-e4b88e57a6ed/ami-identity-9e8a6aedf0dca3c60ecb0d44b67ae82b-2026-07-18T07-17-32.334Z_cropped.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/morgan-wallen-essentials/pl.c28445da3d2a4ea194494aa2c940b096",
+      "appleId": "pl.64fe56c91f1644fd818c3f361828ccd7",
+      "title": "Classic Christmas Music",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/1pjTYwG18xMQ2Eh5qSnYQQ/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/us/playlist/classic-christmas-music/pl.64fe56c91f1644fd818c3f361828ccd7",
       "interests": [
         "popular"
       ],
@@ -266,12 +266,12 @@
     },
     {
       "position": 18,
-      "id": "apple:pl.64fe56c91f1644fd818c3f361828ccd7",
+      "id": "apple:pl.c28445da3d2a4ea194494aa2c940b096",
       "provider": "apple-music",
-      "appleId": "pl.64fe56c91f1644fd818c3f361828ccd7",
-      "title": "Classic Christmas Music",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/1pjTYwG18xMQ2Eh5qSnYQQ/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/us/playlist/classic-christmas-music/pl.64fe56c91f1644fd818c3f361828ccd7",
+      "appleId": "pl.c28445da3d2a4ea194494aa2c940b096",
+      "title": "Morgan Wallen Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/7f/c7/73/7fc773e4-e0b4-205a-5fc3-e4b88e57a6ed/ami-identity-9e8a6aedf0dca3c60ecb0d44b67ae82b-2026-07-18T07-17-32.334Z_cropped.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/morgan-wallen-essentials/pl.c28445da3d2a4ea194494aa2c940b096",
       "interests": [
         "popular"
       ],
@@ -296,21 +296,6 @@
     },
     {
       "position": 20,
-      "id": "apple:pl.fecfa8a26ea44ad581d4fe501892c8ff",
-      "provider": "apple-music",
-      "appleId": "pl.fecfa8a26ea44ad581d4fe501892c8ff",
-      "title": "Today’s Christian",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/74/65/d3/7465d3fe-abd1-7594-69d2-75eeba47fba0/U0MtTVMtV1ctVG9kYXlfc19DaHJpc3RpYW4tQURBTV9JRD0xMDA0Nzk2NzA3LnBuZw.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/todays-christian/pl.fecfa8a26ea44ad581d4fe501892c8ff",
-      "interests": [
-        "gospel"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 21,
       "id": "apple:pl.3bf312fc0f144045bcdf41351fa6c1bf",
       "provider": "apple-music",
       "appleId": "pl.3bf312fc0f144045bcdf41351fa6c1bf",
@@ -319,6 +304,21 @@
       "appleUrl": "https://music.apple.com/us/playlist/jazz-christmas/pl.3bf312fc0f144045bcdf41351fa6c1bf",
       "interests": [
         "jazz"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 21,
+      "id": "apple:pl.fecfa8a26ea44ad581d4fe501892c8ff",
+      "provider": "apple-music",
+      "appleId": "pl.fecfa8a26ea44ad581d4fe501892c8ff",
+      "title": "Today’s Christian",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/74/65/d3/7465d3fe-abd1-7594-69d2-75eeba47fba0/U0MtTVMtV1ctVG9kYXlfc19DaHJpc3RpYW4tQURBTV9JRD0xMDA0Nzk2NzA3LnBuZw.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/todays-christian/pl.fecfa8a26ea44ad581d4fe501892c8ff",
+      "interests": [
+        "gospel"
       ],
       "regions": [
         "US"
@@ -356,21 +356,6 @@
     },
     {
       "position": 24,
-      "id": "apple:pl.ea28d88865b84b13bf3dafaec5d7a44d",
-      "provider": "apple-music",
-      "appleId": "pl.ea28d88865b84b13bf3dafaec5d7a44d",
-      "title": "Children’s Christmas",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c8/34/11/c834113f-d82a-f830-db73-b173fb0a84da/8d593a4b-4d6c-419f-9b41-08d83014a3a9.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/childrens-christmas/pl.ea28d88865b84b13bf3dafaec5d7a44d",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 25,
       "id": "apple:pl.22413bac0e3c42d8941c32fbb1996a3c",
       "provider": "apple-music",
       "appleId": "pl.22413bac0e3c42d8941c32fbb1996a3c",
@@ -385,15 +370,30 @@
       ]
     },
     {
-      "position": 26,
-      "id": "apple:pl.8871cc6715e14ab8a2a4348e0852b867",
+      "position": 25,
+      "id": "apple:pl.ea28d88865b84b13bf3dafaec5d7a44d",
       "provider": "apple-music",
-      "appleId": "pl.8871cc6715e14ab8a2a4348e0852b867",
-      "title": "Noah Kahan Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/93/98/8e/93988e9d-500b-86ca-fb9c-37e3b68b527b/ami-identity-53683028c282d1f8bde3035e973dd23d-2026-01-28T14-26-17.824Z_cropped.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/noah-kahan-essentials/pl.8871cc6715e14ab8a2a4348e0852b867",
+      "appleId": "pl.ea28d88865b84b13bf3dafaec5d7a44d",
+      "title": "Children’s Christmas",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c8/34/11/c834113f-d82a-f830-db73-b173fb0a84da/8d593a4b-4d6c-419f-9b41-08d83014a3a9.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/childrens-christmas/pl.ea28d88865b84b13bf3dafaec5d7a44d",
       "interests": [
         "popular"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 26,
+      "id": "apple:pl.ae29c27edccf49a98db25a0212522db0",
+      "provider": "apple-music",
+      "appleId": "pl.ae29c27edccf49a98db25a0212522db0",
+      "title": "Christmas Chill",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1d/da/f4/1ddaf467-4c9b-cf7f-5b1e-ba7cabb2750a/e6f42d15-4c6c-400d-8226-3f1197f4a27d.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/christmas-chill/pl.ae29c27edccf49a98db25a0212522db0",
+      "interests": [
+        "chill"
       ],
       "regions": [
         "US"
@@ -416,14 +416,14 @@
     },
     {
       "position": 28,
-      "id": "apple:pl.1d5ead185d8a4a9089f3b952770b762c",
+      "id": "apple:pl.8871cc6715e14ab8a2a4348e0852b867",
       "provider": "apple-music",
-      "appleId": "pl.1d5ead185d8a4a9089f3b952770b762c",
-      "title": "Lo-Fi Chill",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/3e/2a/09/3e2a0903-d0b5-d43a-9d00-c94ea1767579/61088f1a-08a9-4717-9909-3838749b2d01.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/lo-fi-chill/pl.1d5ead185d8a4a9089f3b952770b762c",
+      "appleId": "pl.8871cc6715e14ab8a2a4348e0852b867",
+      "title": "Noah Kahan Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/93/98/8e/93988e9d-500b-86ca-fb9c-37e3b68b527b/ami-identity-53683028c282d1f8bde3035e973dd23d-2026-01-28T14-26-17.824Z_cropped.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/noah-kahan-essentials/pl.8871cc6715e14ab8a2a4348e0852b867",
       "interests": [
-        "chill"
+        "popular"
       ],
       "regions": [
         "US"
@@ -431,96 +431,6 @@
     },
     {
       "position": 29,
-      "id": "apple:pl.49658063d9864698982303234e1cad22",
-      "provider": "apple-music",
-      "appleId": "pl.49658063d9864698982303234e1cad22",
-      "title": "Ella Langley Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/7d/f9/5b/7df95b8e-26fb-5e14-f35d-f603abc52dc8/ami-identity-6b9f829473ca41446a842ac18b0e65ee-2026-01-27T17-02-20.725Z_cropped.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/ella-langley-essentials/pl.49658063d9864698982303234e1cad22",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 30,
-      "id": "apple:pl.17a41e613df44c0ab2c0fcb49bda1e5f",
-      "provider": "apple-music",
-      "appleId": "pl.17a41e613df44c0ab2c0fcb49bda1e5f",
-      "title": "Disney Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/54/c8/fa/54c8fa18-c6c1-dad7-b9e0-e91958561390/2e2e487a-1f96-47bd-9b92-1920ef30e3de.png/100x25cc.jpg",
-      "appleUrl": "https://music.apple.com/us/playlist/disney-hits/pl.17a41e613df44c0ab2c0fcb49bda1e5f",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 31,
-      "id": "apple:pl.5c7a6dfe62c647849e9679dae0b6b560",
-      "provider": "apple-music",
-      "appleId": "pl.5c7a6dfe62c647849e9679dae0b6b560",
-      "title": "’90s R&B Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/9e/fc/4e/9efc4e2b-dbe8-31d8-7784-473893ddfd15/d32d72a5-f31a-4d1b-afe6-69910564424e.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/90s-r-b-essentials/pl.5c7a6dfe62c647849e9679dae0b6b560",
-      "interests": [
-        "rnb"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 32,
-      "id": "apple:pl.b8afd0ec852542f785a5f7a4a9a80d6a",
-      "provider": "apple-music",
-      "appleId": "pl.b8afd0ec852542f785a5f7a4a9a80d6a",
-      "title": "Drake Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/1b/71/65/1b716513-b0c1-9c6b-45aa-cbb9198248cc/01607cf1-1d52-43d2-84ce-d6fc1f4a3475_ami-identity-7665599cc626d803af7956b3691905e7-2022-11-30T21-07-19.526Z_cropped.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/drake-essentials/pl.b8afd0ec852542f785a5f7a4a9a80d6a",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 33,
-      "id": "apple:pl.2d4d74790f074233b82d07bfae5c219c",
-      "provider": "apple-music",
-      "appleId": "pl.2d4d74790f074233b82d07bfae5c219c",
-      "title": "It's Lit!",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f9/b0/f2/f9b0f282-14e0-e8a4-364b-8c98652ae906/U0MtTVMtV1ctSXRfc19MaXRfLUFEQU1fSUQ9MTEyNDU2MDIyOC5wbmc.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/its-lit/pl.2d4d74790f074233b82d07bfae5c219c",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 34,
-      "id": "apple:pl.63fffdb2f5f948c2b32300d98b1a8c16",
-      "provider": "apple-music",
-      "appleId": "pl.63fffdb2f5f948c2b32300d98b1a8c16",
-      "title": "Sentimental Christmas ",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/71/f0/be/71f0be3a-ed06-8a5c-2861-ea493298e705/200c08bb-515b-47de-b5f8-71d572e58c3f.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/sentimental-christmas/pl.63fffdb2f5f948c2b32300d98b1a8c16",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 35,
       "id": "apple:pl.04257c01bd1a4657a9532082a3288d93",
       "provider": "apple-music",
       "appleId": "pl.04257c01bd1a4657a9532082a3288d93",
@@ -535,7 +445,202 @@
       ]
     },
     {
+      "position": 30,
+      "id": "apple:pl.9d6778c5f68c4900b52bf9bda9cebf32",
+      "provider": "apple-music",
+      "appleId": "pl.9d6778c5f68c4900b52bf9bda9cebf32",
+      "title": "Classical Christmas Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6a/53/46/6a5346ca-2b65-874d-fb30-bf57f8f96966/18268f0d-3099-4b63-b7fd-145cdbf5e4f7.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/classical-christmas-hits/pl.9d6778c5f68c4900b52bf9bda9cebf32",
+      "interests": [
+        "classical"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 31,
+      "id": "apple:pl.17a41e613df44c0ab2c0fcb49bda1e5f",
+      "provider": "apple-music",
+      "appleId": "pl.17a41e613df44c0ab2c0fcb49bda1e5f",
+      "title": "Disney Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/54/c8/fa/54c8fa18-c6c1-dad7-b9e0-e91958561390/2e2e487a-1f96-47bd-9b92-1920ef30e3de.png/100x25cc.jpg",
+      "appleUrl": "https://music.apple.com/us/playlist/disney-hits/pl.17a41e613df44c0ab2c0fcb49bda1e5f",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 32,
+      "id": "apple:pl.1d5ead185d8a4a9089f3b952770b762c",
+      "provider": "apple-music",
+      "appleId": "pl.1d5ead185d8a4a9089f3b952770b762c",
+      "title": "Lo-Fi Chill",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/3e/2a/09/3e2a0903-d0b5-d43a-9d00-c94ea1767579/61088f1a-08a9-4717-9909-3838749b2d01.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/lo-fi-chill/pl.1d5ead185d8a4a9089f3b952770b762c",
+      "interests": [
+        "chill"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 33,
+      "id": "apple:pl.5c7a6dfe62c647849e9679dae0b6b560",
+      "provider": "apple-music",
+      "appleId": "pl.5c7a6dfe62c647849e9679dae0b6b560",
+      "title": "’90s R&B Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/9e/fc/4e/9efc4e2b-dbe8-31d8-7784-473893ddfd15/d32d72a5-f31a-4d1b-afe6-69910564424e.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/90s-r-b-essentials/pl.5c7a6dfe62c647849e9679dae0b6b560",
+      "interests": [
+        "rnb"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 34,
+      "id": "apple:pl.49658063d9864698982303234e1cad22",
+      "provider": "apple-music",
+      "appleId": "pl.49658063d9864698982303234e1cad22",
+      "title": "Ella Langley Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/7d/f9/5b/7df95b8e-26fb-5e14-f35d-f603abc52dc8/ami-identity-6b9f829473ca41446a842ac18b0e65ee-2026-01-27T17-02-20.725Z_cropped.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/ella-langley-essentials/pl.49658063d9864698982303234e1cad22",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 35,
+      "id": "apple:pl.b8afd0ec852542f785a5f7a4a9a80d6a",
+      "provider": "apple-music",
+      "appleId": "pl.b8afd0ec852542f785a5f7a4a9a80d6a",
+      "title": "Drake Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/1b/71/65/1b716513-b0c1-9c6b-45aa-cbb9198248cc/01607cf1-1d52-43d2-84ce-d6fc1f4a3475_ami-identity-7665599cc626d803af7956b3691905e7-2022-11-30T21-07-19.526Z_cropped.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/drake-essentials/pl.b8afd0ec852542f785a5f7a4a9a80d6a",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
       "position": 36,
+      "id": "apple:pl.2d4d74790f074233b82d07bfae5c219c",
+      "provider": "apple-music",
+      "appleId": "pl.2d4d74790f074233b82d07bfae5c219c",
+      "title": "It's Lit!",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f9/b0/f2/f9b0f282-14e0-e8a4-364b-8c98652ae906/U0MtTVMtV1ctSXRfc19MaXRfLUFEQU1fSUQ9MTEyNDU2MDIyOC5wbmc.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/its-lit/pl.2d4d74790f074233b82d07bfae5c219c",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 37,
+      "id": "apple:pl.9725d69a7e1249b382a92b0cef3b885d",
+      "provider": "apple-music",
+      "appleId": "pl.9725d69a7e1249b382a92b0cef3b885d",
+      "title": "Traditional Christmas Music",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/gXvsTNYwOLWAUEElZYUUIQ/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/us/playlist/traditional-christmas-music/pl.9725d69a7e1249b382a92b0cef3b885d",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 38,
+      "id": "apple:pl.1a73c8cf72b7472cb0723f83f66434a9",
+      "provider": "apple-music",
+      "appleId": "pl.1a73c8cf72b7472cb0723f83f66434a9",
+      "title": "A Lo-Fi Holiday",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/90/94/71/90947183-7e0c-6b3a-acd4-0727db083143/793d1322-9556-469b-8a8c-a719c7000e8c.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/a-lo-fi-holiday/pl.1a73c8cf72b7472cb0723f83f66434a9",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 39,
+      "id": "apple:pl.05c1414b29c94fd4880158931437bf12",
+      "provider": "apple-music",
+      "appleId": "pl.05c1414b29c94fd4880158931437bf12",
+      "title": "A Very Gospel Christmas",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/7f/22/91/7f229148-56a4-7f2e-3d93-c1b66cd50e76/86021b28-825a-4ced-931b-4daa6fbfc213.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/a-very-gospel-christmas/pl.05c1414b29c94fd4880158931437bf12",
+      "interests": [
+        "gospel"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 40,
+      "id": "apple:pl.d7eb204cc2034c94886ddd9877f372cf",
+      "provider": "apple-music",
+      "appleId": "pl.d7eb204cc2034c94886ddd9877f372cf",
+      "title": "Hope Was Born This Night",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/54/84/8e/54848eae-39eb-0ed0-c4bf-1d3ac6545324/f0686693-28a0-49ad-a1b8-ef6801c0f994.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/hope-was-born-this-night/pl.d7eb204cc2034c94886ddd9877f372cf",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 41,
+      "id": "apple:pl.cb4d1c09a2df4230a78d0395fe1f8fde",
+      "provider": "apple-music",
+      "appleId": "pl.cb4d1c09a2df4230a78d0395fe1f8fde",
+      "title": "Piano Chill",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dc/47/7c/dc477c6f-9029-bd1c-8e89-87b04042a55b/U0MtTVMtV1ctUGlhbm9fQ2hpbGwtQURBTV9JRD0xMDcyODMxMzA0LnBuZw.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/piano-chill/pl.cb4d1c09a2df4230a78d0395fe1f8fde",
+      "interests": [
+        "chill"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 42,
+      "id": "apple:pl.ffa2178ab08f4080bcf4075e14a1c3fe",
+      "provider": "apple-music",
+      "appleId": "pl.ffa2178ab08f4080bcf4075e14a1c3fe",
+      "title": "R&B Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/63/d9/e7/63d9e746-0e0c-8a74-725d-46d126ba7077/U0MtTVMtV1ctUl9CX0hpdHMtQURBTV9JRD0xNDY1OTg4MTQ4LnBuZw.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/r-b-hits/pl.ffa2178ab08f4080bcf4075e14a1c3fe",
+      "interests": [
+        "rnb"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 43,
       "id": "apple:pl.4c62f568a0d64293a9c362037175c09b",
       "provider": "apple-music",
       "appleId": "pl.4c62f568a0d64293a9c362037175c09b",
@@ -551,7 +656,7 @@
       ]
     },
     {
-      "position": 37,
+      "position": 44,
       "id": "apple:pl.4351dd7e1f2744fe808b0245fc45ad30",
       "provider": "apple-music",
       "appleId": "pl.4351dd7e1f2744fe808b0245fc45ad30",
@@ -566,112 +671,37 @@
       ]
     },
     {
-      "position": 38,
-      "id": "apple:pl.9d6778c5f68c4900b52bf9bda9cebf32",
-      "provider": "apple-music",
-      "appleId": "pl.9d6778c5f68c4900b52bf9bda9cebf32",
-      "title": "Classical Christmas Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6a/53/46/6a5346ca-2b65-874d-fb30-bf57f8f96966/18268f0d-3099-4b63-b7fd-145cdbf5e4f7.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/classical-christmas-hits/pl.9d6778c5f68c4900b52bf9bda9cebf32",
-      "interests": [
-        "classical"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 39,
-      "id": "apple:pl.9725d69a7e1249b382a92b0cef3b885d",
-      "provider": "apple-music",
-      "appleId": "pl.9725d69a7e1249b382a92b0cef3b885d",
-      "title": "Traditional Christmas Music",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/gXvsTNYwOLWAUEElZYUUIQ/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/us/playlist/traditional-christmas-music/pl.9725d69a7e1249b382a92b0cef3b885d",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 40,
-      "id": "apple:pl.cb4d1c09a2df4230a78d0395fe1f8fde",
-      "provider": "apple-music",
-      "appleId": "pl.cb4d1c09a2df4230a78d0395fe1f8fde",
-      "title": "Piano Chill",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dc/47/7c/dc477c6f-9029-bd1c-8e89-87b04042a55b/U0MtTVMtV1ctUGlhbm9fQ2hpbGwtQURBTV9JRD0xMDcyODMxMzA0LnBuZw.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/piano-chill/pl.cb4d1c09a2df4230a78d0395fe1f8fde",
-      "interests": [
-        "chill"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 41,
-      "id": "apple:pl.ffa2178ab08f4080bcf4075e14a1c3fe",
-      "provider": "apple-music",
-      "appleId": "pl.ffa2178ab08f4080bcf4075e14a1c3fe",
-      "title": "R&B Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/63/d9/e7/63d9e746-0e0c-8a74-725d-46d126ba7077/U0MtTVMtV1ctUl9CX0hpdHMtQURBTV9JRD0xNDY1OTg4MTQ4LnBuZw.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/r-b-hits/pl.ffa2178ab08f4080bcf4075e14a1c3fe",
-      "interests": [
-        "rnb"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 42,
-      "id": "apple:pl.d7eb204cc2034c94886ddd9877f372cf",
-      "provider": "apple-music",
-      "appleId": "pl.d7eb204cc2034c94886ddd9877f372cf",
-      "title": "Hope Was Born This Night",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/54/84/8e/54848eae-39eb-0ed0-c4bf-1d3ac6545324/f0686693-28a0-49ad-a1b8-ef6801c0f994.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/hope-was-born-this-night/pl.d7eb204cc2034c94886ddd9877f372cf",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 43,
-      "id": "apple:pl.ae29c27edccf49a98db25a0212522db0",
-      "provider": "apple-music",
-      "appleId": "pl.ae29c27edccf49a98db25a0212522db0",
-      "title": "Christmas Chill",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1d/da/f4/1ddaf467-4c9b-cf7f-5b1e-ba7cabb2750a/e6f42d15-4c6c-400d-8226-3f1197f4a27d.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/christmas-chill/pl.ae29c27edccf49a98db25a0212522db0",
-      "interests": [
-        "chill"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 44,
-      "id": "apple:pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
-      "provider": "apple-music",
-      "appleId": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
-      "title": "Grand Theft Auto VI: The Album | GTA 6 Soundtrack Playlist 2026",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/K30pg97azRMlbIdgrwXQdA/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/us/playlist/grand-theft-auto-vi-the-album-gta-6-soundtrack-playlist-2026/pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
       "position": 45,
+      "id": "apple:pl.63fffdb2f5f948c2b32300d98b1a8c16",
+      "provider": "apple-music",
+      "appleId": "pl.63fffdb2f5f948c2b32300d98b1a8c16",
+      "title": "Sentimental Christmas ",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/71/f0/be/71f0be3a-ed06-8a5c-2861-ea493298e705/200c08bb-515b-47de-b5f8-71d572e58c3f.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/sentimental-christmas/pl.63fffdb2f5f948c2b32300d98b1a8c16",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 46,
+      "id": "apple:pl.0f28c7e423884554bb1e2e74e2145d30",
+      "provider": "apple-music",
+      "appleId": "pl.0f28c7e423884554bb1e2e74e2145d30",
+      "title": "Alternative Holiday",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/0b/e7/1a/0be71a09-7960-8f09-1805-4518b2914879/c522ae3b-d026-427c-bf67-66410ec8d59d.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/alternative-holiday/pl.0f28c7e423884554bb1e2e74e2145d30",
+      "interests": [
+        "indie"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 47,
       "id": "apple:pl.c21e1cd068b54c3581f4c92d9e1545b5",
       "provider": "apple-music",
       "appleId": "pl.c21e1cd068b54c3581f4c92d9e1545b5",
@@ -686,67 +716,7 @@
       ]
     },
     {
-      "position": 46,
-      "id": "apple:pl.05c1414b29c94fd4880158931437bf12",
-      "provider": "apple-music",
-      "appleId": "pl.05c1414b29c94fd4880158931437bf12",
-      "title": "A Very Gospel Christmas",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/7f/22/91/7f229148-56a4-7f2e-3d93-c1b66cd50e76/86021b28-825a-4ced-931b-4daa6fbfc213.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/a-very-gospel-christmas/pl.05c1414b29c94fd4880158931437bf12",
-      "interests": [
-        "gospel"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 47,
-      "id": "apple:pl.1a7fd42205674dd282d106f533f4bea6",
-      "provider": "apple-music",
-      "appleId": "pl.1a7fd42205674dd282d106f533f4bea6",
-      "title": "Classic Rock Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/0b/ca/8a/0bca8aff-bb5a-5845-040b-b274a09e2516/eb19a238-36fe-4f02-bbcb-2652b59e752e.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/classic-rock-essentials/pl.1a7fd42205674dd282d106f533f4bea6",
-      "interests": [
-        "rock"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
       "position": 48,
-      "id": "apple:pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
-      "provider": "apple-music",
-      "appleId": "pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
-      "title": "Rap Life: Best of 2026",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/3d/19/15/3d191528-b023-c8c5-aa58-ffb85311c716/44a1519f-7ef9-4449-bb36-3bc6a176c9b8.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/rap-life-best-of-2026/pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
-      "interests": [
-        "hip-hop"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 49,
-      "id": "apple:pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "provider": "apple-music",
-      "appleId": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "title": "A-List Pop",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e8/cb/4f/e8cb4f9f-1f17-90c8-c3c9-8bd8afeea624/ada5d766-8a12-45c5-8fd2-baef70de29e3.png/1200x1200bb.jpg?l=en-US",
-      "appleUrl": "https://music.apple.com/us/playlist/a-list-pop/pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "interests": [
-        "pop"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "position": 50,
       "id": "apple:pl.6b498dbf3aed441dac75bd335e1d3dd5",
       "provider": "apple-music",
       "appleId": "pl.6b498dbf3aed441dac75bd335e1d3dd5",
@@ -755,6 +725,36 @@
       "appleUrl": "https://music.apple.com/us/playlist/classical-christmas/pl.6b498dbf3aed441dac75bd335e1d3dd5",
       "interests": [
         "classical"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 49,
+      "id": "apple:pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
+      "provider": "apple-music",
+      "appleId": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
+      "title": "Grand Theft Auto VI: The Album | GTA 6 Soundtrack Playlist 2026",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/K30pg97azRMlbIdgrwXQdA/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/us/playlist/grand-theft-auto-vi-the-album-gta-6-soundtrack-playlist-2026/pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "position": 50,
+      "id": "apple:pl.1a7fd42205674dd282d106f533f4bea6",
+      "provider": "apple-music",
+      "appleId": "pl.1a7fd42205674dd282d106f533f4bea6",
+      "title": "Classic Rock Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/0b/ca/8a/0bca8aff-bb5a-5845-040b-b274a09e2516/eb19a238-36fe-4f02-bbcb-2652b59e752e.png/1200x1200bb.jpg?l=en-US",
+      "appleUrl": "https://music.apple.com/us/playlist/classic-rock-essentials/pl.1a7fd42205674dd282d106f533f4bea6",
+      "interests": [
+        "rock"
       ],
       "regions": [
         "US"
