@@ -4,7 +4,7 @@
   "region": "JP",
   "regionName": "Japan",
   "sourceUrl": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/50/playlists.json",
-  "updatedAt": "2026-12-11T23:35:51.000Z",
+  "updatedAt": "2026-12-12T22:16:40.000Z",
   "stale": false,
   "playlistCount": 50,
   "playlists": [
@@ -103,6 +103,21 @@
     },
     {
       "position": 7,
+      "id": "apple:pl.3bdab808928043298b6d670b5f6c6356",
+      "provider": "apple-music",
+      "appleId": "pl.3bdab808928043298b6d670b5f6c6356",
+      "title": "はじめての『アンパンマン』",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/fb/31/00/fb310055-0935-6ede-3e77-33ff0806564e/41f71389-dfd2-4c21-ab3a-5a99dda84ab7.png/100x25cc.jpg",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3/pl.3bdab808928043298b6d670b5f6c6356",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 8,
       "id": "apple:pl.dc16cb58902342cba9711cbcd9bf2840",
       "provider": "apple-music",
       "appleId": "pl.dc16cb58902342cba9711cbcd9bf2840",
@@ -112,21 +127,6 @@
       "interests": [
         "pop",
         "j-pop"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 8,
-      "id": "apple:pl.3bdab808928043298b6d670b5f6c6356",
-      "provider": "apple-music",
-      "appleId": "pl.3bdab808928043298b6d670b5f6c6356",
-      "title": "はじめての『アンパンマン』",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/fb/31/00/fb310055-0935-6ede-3e77-33ff0806564e/41f71389-dfd2-4c21-ab3a-5a99dda84ab7.png/100x25cc.jpg",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3/pl.3bdab808928043298b6d670b5f6c6356",
-      "interests": [
-        "popular"
       ],
       "regions": [
         "JP"
@@ -149,21 +149,6 @@
     },
     {
       "position": 10,
-      "id": "apple:pl.a40818571db34670a49596bcc92224e4",
-      "provider": "apple-music",
-      "appleId": "pl.a40818571db34670a49596bcc92224e4",
-      "title": "はじめての 藤井 風",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/80/9c/37/809c3710-7420-fead-1907-9df640e124e4/ami-identity-3535bf7389b1a8b65d0e43bf0a1142a5-2025-06-13T17-00-20.799Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E8%97%A4%E4%BA%95-%E9%A2%A8/pl.a40818571db34670a49596bcc92224e4",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 11,
       "id": "apple:pl.ad831dcfc24f456987b4011c1ddfdd39",
       "provider": "apple-music",
       "appleId": "pl.ad831dcfc24f456987b4011c1ddfdd39",
@@ -178,13 +163,28 @@
       ]
     },
     {
-      "position": 12,
+      "position": 11,
       "id": "apple:pl.65e39e4f20164839b84cbf3e7f96b554",
       "provider": "apple-music",
       "appleId": "pl.65e39e4f20164839b84cbf3e7f96b554",
       "title": "はじめての Mrs. GREEN APPLE",
       "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/ea/51/ac/ea51ac3b-2ef3-4873-0851-15df672ca014/mzl.klkhgdjh.jpg/1200x1200bb.jpg?l=ja-JP",
       "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-mrs-green-apple/pl.65e39e4f20164839b84cbf3e7f96b554",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 12,
+      "id": "apple:pl.a40818571db34670a49596bcc92224e4",
+      "provider": "apple-music",
+      "appleId": "pl.a40818571db34670a49596bcc92224e4",
+      "title": "はじめての 藤井 風",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/80/9c/37/809c3710-7420-fead-1907-9df640e124e4/ami-identity-3535bf7389b1a8b65d0e43bf0a1142a5-2025-06-13T17-00-20.799Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E8%97%A4%E4%BA%95-%E9%A2%A8/pl.a40818571db34670a49596bcc92224e4",
       "interests": [
         "popular"
       ],
@@ -209,6 +209,21 @@
     },
     {
       "position": 14,
+      "id": "apple:pl.ea28d88865b84b13bf3dafaec5d7a44d",
+      "provider": "apple-music",
+      "appleId": "pl.ea28d88865b84b13bf3dafaec5d7a44d",
+      "title": "家族で楽しむクリスマスソング",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c8/34/11/c834113f-d82a-f830-db73-b173fb0a84da/8d593a4b-4d6c-419f-9b41-08d83014a3a9.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E5%AE%B6%E6%97%8F%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%BD%E3%83%B3%E3%82%B0/pl.ea28d88865b84b13bf3dafaec5d7a44d",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 15,
       "id": "apple:pl.7d657a836db14d768accd2e6ffd1b0ad",
       "provider": "apple-music",
       "appleId": "pl.7d657a836db14d768accd2e6ffd1b0ad",
@@ -223,28 +238,13 @@
       ]
     },
     {
-      "position": 15,
+      "position": 16,
       "id": "apple:pl.2dc9165a063842d4abc29ef2105fca34",
       "provider": "apple-music",
       "appleId": "pl.2dc9165a063842d4abc29ef2105fca34",
       "title": "はじめての back number",
       "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/82/37/dd/8237dd35-0bd1-c319-1bf6-9b00de5a3045/mzl.aszantwd.jpg/1200x1200bb.jpg?l=ja-JP",
       "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-back-number/pl.2dc9165a063842d4abc29ef2105fca34",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 16,
-      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "provider": "apple-music",
-      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "title": "トゥデイズ ヒッツ",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1b/15/17/1b15176b-4d31-e67a-f1db-70e8deedee22/186b4547-f81e-4294-acfe-b1dbae768c88.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4%E3%82%BA-%E3%83%92%E3%83%83%E3%83%84/pl.f4d106fed2bd41149aaacabb233eb5eb",
       "interests": [
         "popular"
       ],
@@ -301,12 +301,12 @@
     },
     {
       "position": 20,
-      "id": "apple:pl.ea28d88865b84b13bf3dafaec5d7a44d",
+      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
       "provider": "apple-music",
-      "appleId": "pl.ea28d88865b84b13bf3dafaec5d7a44d",
-      "title": "家族で楽しむクリスマスソング",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c8/34/11/c834113f-d82a-f830-db73-b173fb0a84da/8d593a4b-4d6c-419f-9b41-08d83014a3a9.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E5%AE%B6%E6%97%8F%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%BD%E3%83%B3%E3%82%B0/pl.ea28d88865b84b13bf3dafaec5d7a44d",
+      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "title": "トゥデイズ ヒッツ",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1b/15/17/1b15176b-4d31-e67a-f1db-70e8deedee22/186b4547-f81e-4294-acfe-b1dbae768c88.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4%E3%82%BA-%E3%83%92%E3%83%83%E3%83%84/pl.f4d106fed2bd41149aaacabb233eb5eb",
       "interests": [
         "popular"
       ],
@@ -316,21 +316,6 @@
     },
     {
       "position": 21,
-      "id": "apple:pl.df64d6dd79a842aebabdd2d20ec85b9e",
-      "provider": "apple-music",
-      "appleId": "pl.df64d6dd79a842aebabdd2d20ec85b9e",
-      "title": "KPOPWRLD：2026年",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a7/e4/7a/a7e47ad7-5703-7144-3149-0dc5c667f6fe/81857f77-b0f6-48f8-a932-422f2384c671.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/kpopwrld-2026%E5%B9%B4/pl.df64d6dd79a842aebabdd2d20ec85b9e",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 22,
       "id": "apple:pl.1bef9a17db784cc9be3a642fda0c6fcb",
       "provider": "apple-music",
       "appleId": "pl.1bef9a17db784cc9be3a642fda0c6fcb",
@@ -345,7 +330,7 @@
       ]
     },
     {
-      "position": 23,
+      "position": 22,
       "id": "apple:pl.433c8f0315104be1b2c102be93046715",
       "provider": "apple-music",
       "appleId": "pl.433c8f0315104be1b2c102be93046715",
@@ -360,7 +345,7 @@
       ]
     },
     {
-      "position": 24,
+      "position": 23,
       "id": "apple:pl.bf978d2a2be54842a241d8dc5b0332fe",
       "provider": "apple-music",
       "appleId": "pl.bf978d2a2be54842a241d8dc5b0332fe",
@@ -375,13 +360,13 @@
       ]
     },
     {
-      "position": 25,
-      "id": "apple:pl.9f07c98e778c482eadb312d87d018b06",
+      "position": 24,
+      "id": "apple:pl.df64d6dd79a842aebabdd2d20ec85b9e",
       "provider": "apple-music",
-      "appleId": "pl.9f07c98e778c482eadb312d87d018b06",
-      "title": "はじめての 米津玄師",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/d7/b9/fa/d7b9fa07-6211-4fab-2b7f-28b8a2f52d37/mzl.shrmtcrh.jpg/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB/pl.9f07c98e778c482eadb312d87d018b06",
+      "appleId": "pl.df64d6dd79a842aebabdd2d20ec85b9e",
+      "title": "KPOPWRLD：2026年",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a7/e4/7a/a7e47ad7-5703-7144-3149-0dc5c667f6fe/81857f77-b0f6-48f8-a932-422f2384c671.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/kpopwrld-2026%E5%B9%B4/pl.df64d6dd79a842aebabdd2d20ec85b9e",
       "interests": [
         "popular"
       ],
@@ -390,7 +375,7 @@
       ]
     },
     {
-      "position": 26,
+      "position": 25,
       "id": "apple:pl.9d3bf8fc22084492b275f59db97e9817",
       "provider": "apple-music",
       "appleId": "pl.9d3bf8fc22084492b275f59db97e9817",
@@ -405,7 +390,7 @@
       ]
     },
     {
-      "position": 27,
+      "position": 26,
       "id": "apple:pl.c35335bcefc149a286c49880ab809424",
       "provider": "apple-music",
       "appleId": "pl.c35335bcefc149a286c49880ab809424",
@@ -420,37 +405,7 @@
       ]
     },
     {
-      "position": 28,
-      "id": "apple:pl.cd4ca70a55a24f5ba8cb15165fdc20c6",
-      "provider": "apple-music",
-      "appleId": "pl.cd4ca70a55a24f5ba8cb15165fdc20c6",
-      "title": "はじめての Official髭男dism",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/81/9f/f8/819ff897-8735-a310-0603-e6920d44167b/ami-identity-5dd7e8ab9c68d25738a5acba342f25a5-2025-07-18T02-38-32.939Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-official%E9%AB%AD%E7%94%B7dism/pl.cd4ca70a55a24f5ba8cb15165fdc20c6",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 29,
-      "id": "apple:pl.3bf312fc0f144045bcdf41351fa6c1bf",
-      "provider": "apple-music",
-      "appleId": "pl.3bf312fc0f144045bcdf41351fa6c1bf",
-      "title": "クリスマス・ジャズ",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/cc/ed/3d/cced3d2f-4e2b-eb8c-2097-ca291ba217e0/c4c7d290-c3d6-4bbc-b3b1-5cf6359bf792.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9-%E3%82%B8%E3%83%A3%E3%82%BA/pl.3bf312fc0f144045bcdf41351fa6c1bf",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 30,
+      "position": 27,
       "id": "apple:pl.da3e2ffe598a4324aa7825f9a128daf0",
       "provider": "apple-music",
       "appleId": "pl.da3e2ffe598a4324aa7825f9a128daf0",
@@ -465,13 +420,13 @@
       ]
     },
     {
-      "position": 31,
-      "id": "apple:pl.9b3a2f920cd24b518f9f2f517f7e56b7",
+      "position": 28,
+      "id": "apple:pl.9f07c98e778c482eadb312d87d018b06",
       "provider": "apple-music",
-      "appleId": "pl.9b3a2f920cd24b518f9f2f517f7e56b7",
-      "title": "はじめての M!LK",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/5c/28/f3/5c28f385-c894-77e6-523b-e6169e061d4d/ami-identity-941a72fbe0f5959d8c61a0df0fb7cdb1-2026-09-08T09-01-36.344Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-m-lk/pl.9b3a2f920cd24b518f9f2f517f7e56b7",
+      "appleId": "pl.9f07c98e778c482eadb312d87d018b06",
+      "title": "はじめての 米津玄師",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/d7/b9/fa/d7b9fa07-6211-4fab-2b7f-28b8a2f52d37/mzl.shrmtcrh.jpg/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB/pl.9f07c98e778c482eadb312d87d018b06",
       "interests": [
         "popular"
       ],
@@ -480,22 +435,7 @@
       ]
     },
     {
-      "position": 32,
-      "id": "apple:pl.a190adb2d44e463785b8ad99ac7cbbe0",
-      "provider": "apple-music",
-      "appleId": "pl.a190adb2d44e463785b8ad99ac7cbbe0",
-      "title": "はじめての スピッツ",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/10/a6/a0/10a6a0d6-9df0-99ef-290a-68334fe92b1a/ami_U003aidentity_U003a6bfd825a4017564a2e060fb879817c7e-2026-09-11T03-11-54.132Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84/pl.a190adb2d44e463785b8ad99ac7cbbe0",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 33,
+      "position": 29,
       "id": "apple:pl.a26fd7e4f4754667be0328706fd53762",
       "provider": "apple-music",
       "appleId": "pl.a26fd7e4f4754667be0328706fd53762",
@@ -510,7 +450,52 @@
       ]
     },
     {
-      "position": 34,
+      "position": 30,
+      "id": "apple:pl.cd4ca70a55a24f5ba8cb15165fdc20c6",
+      "provider": "apple-music",
+      "appleId": "pl.cd4ca70a55a24f5ba8cb15165fdc20c6",
+      "title": "はじめての Official髭男dism",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/81/9f/f8/819ff897-8735-a310-0603-e6920d44167b/ami-identity-5dd7e8ab9c68d25738a5acba342f25a5-2025-07-18T02-38-32.939Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-official%E9%AB%AD%E7%94%B7dism/pl.cd4ca70a55a24f5ba8cb15165fdc20c6",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 31,
+      "id": "apple:pl.3bf312fc0f144045bcdf41351fa6c1bf",
+      "provider": "apple-music",
+      "appleId": "pl.3bf312fc0f144045bcdf41351fa6c1bf",
+      "title": "クリスマス・ジャズ",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/cc/ed/3d/cced3d2f-4e2b-eb8c-2097-ca291ba217e0/c4c7d290-c3d6-4bbc-b3b1-5cf6359bf792.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9-%E3%82%B8%E3%83%A3%E3%82%BA/pl.3bf312fc0f144045bcdf41351fa6c1bf",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 32,
+      "id": "apple:pl.9b3a2f920cd24b518f9f2f517f7e56b7",
+      "provider": "apple-music",
+      "appleId": "pl.9b3a2f920cd24b518f9f2f517f7e56b7",
+      "title": "はじめての M!LK",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/5c/28/f3/5c28f385-c894-77e6-523b-e6169e061d4d/ami-identity-941a72fbe0f5959d8c61a0df0fb7cdb1-2026-09-08T09-01-36.344Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-m-lk/pl.9b3a2f920cd24b518f9f2f517f7e56b7",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 33,
       "id": "apple:pl.89549c3c9d7c4ee794f4cf6f732c2fa1",
       "provider": "apple-music",
       "appleId": "pl.89549c3c9d7c4ee794f4cf6f732c2fa1",
@@ -525,7 +510,7 @@
       ]
     },
     {
-      "position": 35,
+      "position": 34,
       "id": "apple:pl.b7ae3e0a28e84c5c96c4284b6a6c70af",
       "provider": "apple-music",
       "appleId": "pl.b7ae3e0a28e84c5c96c4284b6a6c70af",
@@ -540,13 +525,28 @@
       ]
     },
     {
-      "position": 36,
-      "id": "apple:pl.32958a1d520f41ddb6154235d9530154",
+      "position": 35,
+      "id": "apple:pl.a190adb2d44e463785b8ad99ac7cbbe0",
       "provider": "apple-music",
-      "appleId": "pl.32958a1d520f41ddb6154235d9530154",
-      "title": "はじめての King Gnu",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/c0/37/31/c037317d-4110-aa1e-01cd-7652839779f2/ami-identity-ba2916044fd3b488994b028ed5ed2b8e-2025-12-20T05-05-24.194Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-king-gnu/pl.32958a1d520f41ddb6154235d9530154",
+      "appleId": "pl.a190adb2d44e463785b8ad99ac7cbbe0",
+      "title": "はじめての スピッツ",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/10/a6/a0/10a6a0d6-9df0-99ef-290a-68334fe92b1a/ami_U003aidentity_U003a6bfd825a4017564a2e060fb879817c7e-2026-09-11T03-11-54.132Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E3%82%B9%E3%83%94%E3%83%83%E3%83%84/pl.a190adb2d44e463785b8ad99ac7cbbe0",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 36,
+      "id": "apple:pl.cd1c5acfdb8440f593734ff0f9d17bfd",
+      "provider": "apple-music",
+      "appleId": "pl.cd1c5acfdb8440f593734ff0f9d17bfd",
+      "title": "2010年代 邦楽 ベスト",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/63/7e/ac/637eac74-5775-73e6-bb0a-89b023db08f6/c5a83181-e10b-4f02-a982-b4aea085b41f.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/2010%E5%B9%B4%E4%BB%A3-%E9%82%A6%E6%A5%BD-%E3%83%99%E3%82%B9%E3%83%88/pl.cd1c5acfdb8440f593734ff0f9d17bfd",
       "interests": [
         "popular"
       ],
@@ -556,51 +556,6 @@
     },
     {
       "position": 37,
-      "id": "apple:pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "provider": "apple-music",
-      "appleId": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "title": "Ａリスト：ポップ",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b8/83/c4/b883c4ec-2404-49b0-c438-3ad47c842bae/75ddf9fc-1401-4e2c-a1ba-61dc1b29684c.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%EF%BD%81%E3%83%AA%E3%82%B9%E3%83%88-%E3%83%9D%E3%83%83%E3%83%97/pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 38,
-      "id": "apple:pl.772af72de61341c48449cb21c00dc9ea",
-      "provider": "apple-music",
-      "appleId": "pl.772af72de61341c48449cb21c00dc9ea",
-      "title": "はじめての Mr.Children",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/bf/2b/38/bf2b385b-d6ec-8f54-2e36-23b15c724d87/ami-identity-8c0a812130dec34e4a3c8a2579cd1177-2025-12-19T10-04-00.063Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-mr-children/pl.772af72de61341c48449cb21c00dc9ea",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 39,
-      "id": "apple:pl.1274dfb78d3b421c9e28d865eb4d0419",
-      "provider": "apple-music",
-      "appleId": "pl.1274dfb78d3b421c9e28d865eb4d0419",
-      "title": "ヒップホップ ジャパン",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/d8/e8/54/d8e854c5-c422-1a98-decf-e7e97e08194a/U0MtTVMtSlBOLUhpcC1Ib3BfSmFwYW4tQURBTV9JRD0xMjI1ODU1NjkyLnBuZw.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%83%92%E3%83%83%E3%83%97%E3%83%9B%E3%83%83%E3%83%97-%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3/pl.1274dfb78d3b421c9e28d865eb4d0419",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 40,
       "id": "apple:pl.35d3f5a2b7d04296b1defd1cf42c9823",
       "provider": "apple-music",
       "appleId": "pl.35d3f5a2b7d04296b1defd1cf42c9823",
@@ -615,13 +570,13 @@
       ]
     },
     {
-      "position": 41,
-      "id": "apple:pl.295be32ba47b44c0bdfddae49ff263b5",
+      "position": 38,
+      "id": "apple:pl.32958a1d520f41ddb6154235d9530154",
       "provider": "apple-music",
-      "appleId": "pl.295be32ba47b44c0bdfddae49ff263b5",
-      "title": "はじめての YOASOBI",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/36/61/28/366128da-852f-a13e-6ce6-72c95d2379d2/ami-identity-7a3111cd73233592a654e69a49e76f75-2026-07-15T09-36-28.404Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-yoasobi/pl.295be32ba47b44c0bdfddae49ff263b5",
+      "appleId": "pl.32958a1d520f41ddb6154235d9530154",
+      "title": "はじめての King Gnu",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/c0/37/31/c037317d-4110-aa1e-01cd-7652839779f2/ami-identity-ba2916044fd3b488994b028ed5ed2b8e-2025-12-20T05-05-24.194Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-king-gnu/pl.32958a1d520f41ddb6154235d9530154",
       "interests": [
         "popular"
       ],
@@ -630,7 +585,37 @@
       ]
     },
     {
-      "position": 42,
+      "position": 39,
+      "id": "apple:pl.772af72de61341c48449cb21c00dc9ea",
+      "provider": "apple-music",
+      "appleId": "pl.772af72de61341c48449cb21c00dc9ea",
+      "title": "はじめての Mr.Children",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/bf/2b/38/bf2b385b-d6ec-8f54-2e36-23b15c724d87/ami-identity-8c0a812130dec34e4a3c8a2579cd1177-2025-12-19T10-04-00.063Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-mr-children/pl.772af72de61341c48449cb21c00dc9ea",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 40,
+      "id": "apple:pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "provider": "apple-music",
+      "appleId": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "title": "Ａリスト：ポップ",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b8/83/c4/b883c4ec-2404-49b0-c438-3ad47c842bae/75ddf9fc-1401-4e2c-a1ba-61dc1b29684c.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%EF%BD%81%E3%83%AA%E3%82%B9%E3%83%88-%E3%83%9D%E3%83%83%E3%83%97/pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 41,
       "id": "apple:pl.d1a95981f2824a7f950838e0f7a4f82d",
       "provider": "apple-music",
       "appleId": "pl.d1a95981f2824a7f950838e0f7a4f82d",
@@ -645,13 +630,28 @@
       ]
     },
     {
-      "position": 43,
-      "id": "apple:pl.fc2f59c513644e81b8c40ffd3e339134",
+      "position": 42,
+      "id": "apple:pl.1274dfb78d3b421c9e28d865eb4d0419",
       "provider": "apple-music",
-      "appleId": "pl.fc2f59c513644e81b8c40ffd3e339134",
-      "title": "はじめての 宇多田ヒカル",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/cf/55/43/cf554320-e033-532e-879d-894c8d6260e5/ami_U003aidentity_U003ae515d0261ef40f57193a77881b22b13f-2026-11-24T17-23-11.519Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB/pl.fc2f59c513644e81b8c40ffd3e339134",
+      "appleId": "pl.1274dfb78d3b421c9e28d865eb4d0419",
+      "title": "ヒップホップ ジャパン",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/d8/e8/54/d8e854c5-c422-1a98-decf-e7e97e08194a/U0MtTVMtSlBOLUhpcC1Ib3BfSmFwYW4tQURBTV9JRD0xMjI1ODU1NjkyLnBuZw.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%83%92%E3%83%83%E3%83%97%E3%83%9B%E3%83%83%E3%83%97-%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3/pl.1274dfb78d3b421c9e28d865eb4d0419",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 43,
+      "id": "apple:pl.e3a8bdb5d06246e7a409787f4a4b7264",
+      "provider": "apple-music",
+      "appleId": "pl.e3a8bdb5d06246e7a409787f4a4b7264",
+      "title": "はじめての Vaundy",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/fd/8d/87/fd8d87b6-094c-f377-a3a3-da8e25fd9a98/ami-identity-e49a18916cabcd58424be6c4be1f6de4-2026-02-15T12-13-55.951Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-vaundy/pl.e3a8bdb5d06246e7a409787f4a4b7264",
       "interests": [
         "popular"
       ],
@@ -661,12 +661,12 @@
     },
     {
       "position": 44,
-      "id": "apple:pl.e3a8bdb5d06246e7a409787f4a4b7264",
+      "id": "apple:pl.295be32ba47b44c0bdfddae49ff263b5",
       "provider": "apple-music",
-      "appleId": "pl.e3a8bdb5d06246e7a409787f4a4b7264",
-      "title": "はじめての Vaundy",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/fd/8d/87/fd8d87b6-094c-f377-a3a3-da8e25fd9a98/ami-identity-e49a18916cabcd58424be6c4be1f6de4-2026-02-15T12-13-55.951Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-vaundy/pl.e3a8bdb5d06246e7a409787f4a4b7264",
+      "appleId": "pl.295be32ba47b44c0bdfddae49ff263b5",
+      "title": "はじめての YOASOBI",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/36/61/28/366128da-852f-a13e-6ce6-72c95d2379d2/ami-identity-7a3111cd73233592a654e69a49e76f75-2026-07-15T09-36-28.404Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-yoasobi/pl.295be32ba47b44c0bdfddae49ff263b5",
       "interests": [
         "popular"
       ],
@@ -691,12 +691,12 @@
     },
     {
       "position": 46,
-      "id": "apple:pl.cd1c5acfdb8440f593734ff0f9d17bfd",
+      "id": "apple:pl.fc2f59c513644e81b8c40ffd3e339134",
       "provider": "apple-music",
-      "appleId": "pl.cd1c5acfdb8440f593734ff0f9d17bfd",
-      "title": "2010年代 邦楽 ベスト",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/63/7e/ac/637eac74-5775-73e6-bb0a-89b023db08f6/c5a83181-e10b-4f02-a982-b4aea085b41f.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/2010%E5%B9%B4%E4%BB%A3-%E9%82%A6%E6%A5%BD-%E3%83%99%E3%82%B9%E3%83%88/pl.cd1c5acfdb8440f593734ff0f9d17bfd",
+      "appleId": "pl.fc2f59c513644e81b8c40ffd3e339134",
+      "title": "はじめての 宇多田ヒカル",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/cf/55/43/cf554320-e033-532e-879d-894c8d6260e5/ami_U003aidentity_U003ae515d0261ef40f57193a77881b22b13f-2026-11-24T17-23-11.519Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB/pl.fc2f59c513644e81b8c40ffd3e339134",
       "interests": [
         "popular"
       ],
@@ -706,36 +706,6 @@
     },
     {
       "position": 47,
-      "id": "apple:pl.e5a782b2b5424d1bbd6b5b9ac04d09a0",
-      "provider": "apple-music",
-      "appleId": "pl.e5a782b2b5424d1bbd6b5b9ac04d09a0",
-      "title": "はじめての BTS",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/3c/8d/87/3c8d8721-24fa-0250-7e00-3f1990ccc0c0/ami-identity-5644914dae79e9896405d9b5b7ac9e89-2026-03-20T04-09-55.932Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-bts/pl.e5a782b2b5424d1bbd6b5b9ac04d09a0",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 48,
-      "id": "apple:pl.b8b19fa98a994f89986a0330e722c9a8",
-      "provider": "apple-music",
-      "appleId": "pl.b8b19fa98a994f89986a0330e722c9a8",
-      "title": "はじめての サザンオールスターズ",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/2f/75/60/2f7560d5-9e7d-5948-168b-dcceb44404ff/ami-identity-3ab4aeced7153e4ed8fb783089fef69b-2025-01-07T08-57-45.176Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E3%82%B5%E3%82%B6%E3%83%B3%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA/pl.b8b19fa98a994f89986a0330e722c9a8",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "position": 49,
       "id": "apple:pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
       "provider": "apple-music",
       "appleId": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
@@ -750,13 +720,43 @@
       ]
     },
     {
-      "position": 50,
-      "id": "apple:pl.0e769c4d06214a72b09bb9119b0eb9db",
+      "position": 48,
+      "id": "apple:pl.e5a782b2b5424d1bbd6b5b9ac04d09a0",
       "provider": "apple-music",
-      "appleId": "pl.0e769c4d06214a72b09bb9119b0eb9db",
-      "title": "はじめての 嵐",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/fe/50/aa/fe50aa77-7053-c605-47af-b3a4afc3a549/ami-identity-952fef52201169f8f44722f863590661-2026-01-27T04-04-19.454Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
-      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E5%B5%90/pl.0e769c4d06214a72b09bb9119b0eb9db",
+      "appleId": "pl.e5a782b2b5424d1bbd6b5b9ac04d09a0",
+      "title": "はじめての BTS",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/3c/8d/87/3c8d8721-24fa-0250-7e00-3f1990ccc0c0/ami-identity-5644914dae79e9896405d9b5b7ac9e89-2026-03-20T04-09-55.932Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-bts/pl.e5a782b2b5424d1bbd6b5b9ac04d09a0",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 49,
+      "id": "apple:pl.b8b19fa98a994f89986a0330e722c9a8",
+      "provider": "apple-music",
+      "appleId": "pl.b8b19fa98a994f89986a0330e722c9a8",
+      "title": "はじめての サザンオールスターズ",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/2f/75/60/2f7560d5-9e7d-5948-168b-dcceb44404ff/ami-identity-3ab4aeced7153e4ed8fb783089fef69b-2025-01-07T08-57-45.176Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E3%82%B5%E3%82%B6%E3%83%B3%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA/pl.b8b19fa98a994f89986a0330e722c9a8",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "position": 50,
+      "id": "apple:pl.fdb2580447d8485a8a63f22b8d529bcc",
+      "provider": "apple-music",
+      "appleId": "pl.fdb2580447d8485a8a63f22b8d529bcc",
+      "title": "はじめての あいみょん",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/91/70/b0/9170b0ae-d8e1-7001-ba9d-a120f68066ee/ami_U003aidentity_U003af91319429fe1b75335802a50d69c444e-2026-10-04T14-08-51.677Z_cropped.png/1200x1200bb.jpg?l=ja-JP",
+      "appleUrl": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E3%81%82%E3%81%84%E3%81%BF%E3%82%87%E3%82%93/pl.fdb2580447d8485a8a63f22b8d529bcc",
       "interests": [
         "popular"
       ],
