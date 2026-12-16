@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:20:11.498Z",
+  "generatedAt": "2026-12-16T17:14:45.288Z",
   "ok": false,
   "playlists": [
     {
@@ -190,7 +190,7 @@
       "fetchMode": "public",
       "contentMode": "embed",
       "tracksAvailable": true,
-      "snapshotId": "public:6d951df7bb095bb5e90492cce6fcc2397b8a4e92",
+      "snapshotId": "public:328d914209f7067e122214850c558d64402d3b99",
       "trackCount": 100
     },
     {
@@ -250,7 +250,7 @@
       "fetchMode": "public",
       "contentMode": "embed",
       "tracksAvailable": true,
-      "snapshotId": "public:2ad3912a71b25087732c6322b57a622c827e45c9",
+      "snapshotId": "public:1a6329cf1baef3ed5df28b36dce9f0264cc90570",
       "trackCount": 50
     },
     {
@@ -270,7 +270,7 @@
       "fetchMode": "public",
       "contentMode": "embed",
       "tracksAvailable": true,
-      "snapshotId": "public:886f6a61d9ad99cef1c6d9e6f750c1908137c4a4",
+      "snapshotId": "public:742977d27a8e6f2d1acd5f1084a270c1c3a09dc8",
       "trackCount": 100
     },
     {
@@ -300,7 +300,7 @@
       "fetchMode": "public",
       "contentMode": "embed",
       "tracksAvailable": true,
-      "snapshotId": "public:22b68786ba3b498433f56f624098cf9f04b8197d",
+      "snapshotId": "public:6277f0f52817094f2d0df602075cef5592bf6707",
       "trackCount": 40
     },
     {
@@ -325,9 +325,13 @@
     },
     {
       "slug": "hot-hits-hindi",
-      "ok": false,
-      "stale": true,
-      "error": "hot-hits-hindi returned no tracks"
+      "ok": true,
+      "stale": false,
+      "fetchMode": "public",
+      "contentMode": "embed",
+      "tracksAvailable": true,
+      "snapshotId": "public:b162b4664fa2cf0a13b6c67c979c0a3e60d3caa3",
+      "trackCount": 50
     },
     {
       "slug": "indie-india",
@@ -356,7 +360,7 @@
       "fetchMode": "public",
       "contentMode": "embed",
       "tracksAvailable": true,
-      "snapshotId": "public:2aa64ddebc78a91ed17e95b5dce8094387008e22",
+      "snapshotId": "public:69ddd93e35f169742c791bdf1f107816857ce746",
       "trackCount": 100
     },
     {
@@ -396,7 +400,7 @@
       "fetchMode": "public",
       "contentMode": "embed",
       "tracksAvailable": true,
-      "snapshotId": "public:510105217312491b3f1d078b10cc72143c1308bf",
+      "snapshotId": "public:ab77e3b2bfed3904e9b7a82dc5aab81de905b28a",
       "trackCount": 100
     },
     {
@@ -416,7 +420,7 @@
       "fetchMode": "public",
       "contentMode": "embed",
       "tracksAvailable": true,
-      "snapshotId": "public:853b867cf570c955998bd1bc1e513dac53358bd1",
+      "snapshotId": "public:0d237af8a4b88b5135a2728d8fc96f3f2e1be037",
       "trackCount": 51
     },
     {
@@ -426,7 +430,7 @@
       "fetchMode": "public",
       "contentMode": "embed",
       "tracksAvailable": true,
-      "snapshotId": "public:c830c7e00027df19fe785409143b994099f6c8e1",
+      "snapshotId": "public:7a52428b41a77cee0bb89dac5a4f7544e416e8fb",
       "trackCount": 28
     },
     {
@@ -516,7 +520,7 @@
       "fetchMode": "public",
       "contentMode": "embed",
       "tracksAvailable": true,
-      "snapshotId": "public:f3f52600d95570a6de8967ae7b43f9a12b9f55d1",
+      "snapshotId": "public:4993309c361f5e0326ae37d58eb6eb00a5b91b5c",
       "trackCount": 100
     },
     {
@@ -526,7 +530,7 @@
       "fetchMode": "public",
       "contentMode": "embed",
       "tracksAvailable": true,
-      "snapshotId": "public:d21e841cc2a97117cbcad358032acaa77bd01e32",
+      "snapshotId": "public:0fc864c7183c83d30cf6df248f2b41f2ad292dd3",
       "trackCount": 59
     },
     {
@@ -565,9 +569,9 @@
     },
     {
       "slug": "hope-ethiopian-traditional-songs",
-      "ok": true,
-      "stale": false,
-      "fetchMode": "public",
+      "ok": false,
+      "stale": true,
+      "fetchMode": "public+retained",
       "contentComplete": false,
       "contentTruncated": true,
       "trackCount": 100,
@@ -1050,9 +1054,10 @@
     },
     {
       "region": "MX",
-      "ok": true,
-      "stale": false,
-      "playlistCount": 50
+      "ok": false,
+      "stale": true,
+      "playlistCount": 50,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "region": "DE",
@@ -1254,10 +1259,9 @@
     },
     {
       "region": "RW",
-      "ok": false,
-      "stale": true,
-      "playlistCount": 50,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "stale": false,
+      "playlistCount": 50
     },
     {
       "region": "SN",
@@ -1267,10 +1271,9 @@
     },
     {
       "region": "SC",
-      "ok": false,
-      "stale": true,
-      "playlistCount": 50,
-      "error": "JSON fetch failed: 500 <html>\r\n<head><title>500 Internal Server Error</title></head>\r\n<body>\r\n<center><h1>500 Internal Server Error</h1></center>\r\n<hr><center>Apple</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n"
+      "ok": true,
+      "stale": false,
+      "playlistCount": 50
     },
     {
       "region": "SL",
@@ -1400,9 +1403,10 @@
     },
     {
       "region": "VE",
-      "ok": true,
-      "stale": false,
-      "playlistCount": 50
+      "ok": false,
+      "stale": true,
+      "playlistCount": 50,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "region": "JM",
@@ -1418,10 +1422,9 @@
     },
     {
       "region": "BB",
-      "ok": false,
-      "stale": true,
-      "playlistCount": 50,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "stale": false,
+      "playlistCount": 50
     },
     {
       "region": "BS",
@@ -1473,10 +1476,9 @@
     },
     {
       "region": "LC",
-      "ok": false,
-      "stale": true,
-      "playlistCount": 50,
-      "error": "JSON fetch failed: 500 <html>\r\n<head><title>500 Internal Server Error</title></head>\r\n<body>\r\n<center><h1>500 Internal Server Error</h1></center>\r\n<hr><center>Apple</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n"
+      "ok": true,
+      "stale": false,
+      "playlistCount": 50
     },
     {
       "region": "VC",
@@ -2142,13 +2144,12 @@
     {
       "region": "DO",
       "ok": true,
-      "status": "stale",
+      "status": "fresh",
       "provider": "apple-music",
       "available": true,
       "official": true,
-      "stale": true,
-      "trackCount": 100,
-      "error": "The operation was aborted due to timeout"
+      "stale": false,
+      "trackCount": 100
     },
     {
       "region": "IE",
