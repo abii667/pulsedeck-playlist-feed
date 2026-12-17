@@ -4,8 +4,8 @@
   "region": "MX",
   "regionName": "Mexico",
   "sourceUrl": "https://rss.marketingtools.apple.com/api/v2/mx/music/most-played/50/playlists.json",
-  "updatedAt": "2026-12-16T02:26:25.000Z",
-  "stale": true,
+  "updatedAt": "2026-12-17T13:09:11.000Z",
+  "stale": false,
   "playlistCount": 50,
   "playlists": [
     {
@@ -85,14 +85,14 @@
     },
     {
       "position": 6,
-      "id": "apple:pl.f8f654e139bb48dd89fa8a4b425d8ad6",
+      "id": "apple:pl.301a2713fbb943a8ae870997c3568454",
       "provider": "apple-music",
-      "appleId": "pl.f8f654e139bb48dd89fa8a4b425d8ad6",
-      "title": "Rock en español: imprescindibles",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/27/5d/a1/275da15f-f1dc-f5ac-2356-1ce14979dc3a/bfeeb0af-b817-4221-af7e-1a79f6d203f5.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/rock-en-espa%C3%B1ol-imprescindibles/pl.f8f654e139bb48dd89fa8a4b425d8ad6",
+      "appleId": "pl.301a2713fbb943a8ae870997c3568454",
+      "title": "José José Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/4c/6a/03/4c6a03fe-5e01-6495-4393-dbac3239f767/mzl.jonuzzma.jpg/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/jos%C3%A9-jos%C3%A9-essentials/pl.301a2713fbb943a8ae870997c3568454",
       "interests": [
-        "rock"
+        "popular"
       ],
       "regions": [
         "MX"
@@ -115,6 +115,21 @@
     },
     {
       "position": 8,
+      "id": "apple:pl.f8f654e139bb48dd89fa8a4b425d8ad6",
+      "provider": "apple-music",
+      "appleId": "pl.f8f654e139bb48dd89fa8a4b425d8ad6",
+      "title": "Rock en español: imprescindibles",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/27/5d/a1/275da15f-f1dc-f5ac-2356-1ce14979dc3a/bfeeb0af-b817-4221-af7e-1a79f6d203f5.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/rock-en-espa%C3%B1ol-imprescindibles/pl.f8f654e139bb48dd89fa8a4b425d8ad6",
+      "interests": [
+        "rock"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 9,
       "id": "apple:pl.b0a1860f2ac24e83881dfeca2ceb554a",
       "provider": "apple-music",
       "appleId": "pl.b0a1860f2ac24e83881dfeca2ceb554a",
@@ -129,28 +144,13 @@
       ]
     },
     {
-      "position": 9,
-      "id": "apple:pl.864c41dd82dc4922b21e9718091e08c7",
-      "provider": "apple-music",
-      "appleId": "pl.864c41dd82dc4922b21e9718091e08c7",
-      "title": "Amor navideño",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/41/72/ba/4172ba6c-fe91-f853-fa8c-bcd6b315e1ff/000a8466-23bd-4084-90df-5c4134e288f0.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/amor-navide%C3%B1o/pl.864c41dd82dc4922b21e9718091e08c7",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
       "position": 10,
-      "id": "apple:pl.301a2713fbb943a8ae870997c3568454",
+      "id": "apple:pl.6ea68024aeae49ca9e81eaac6ef929cf",
       "provider": "apple-music",
-      "appleId": "pl.301a2713fbb943a8ae870997c3568454",
-      "title": "José José Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/4c/6a/03/4c6a03fe-5e01-6495-4393-dbac3239f767/mzl.jonuzzma.jpg/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/jos%C3%A9-jos%C3%A9-essentials/pl.301a2713fbb943a8ae870997c3568454",
+      "appleId": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
+      "title": "Éxitos navideños",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/ad/b1/f0adb14f-d581-6d95-62e6-0fd84a0c96b8/57a96970-255e-4ff3-be97-702d0a64dd05.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/%C3%A9xitos-navide%C3%B1os/pl.6ea68024aeae49ca9e81eaac6ef929cf",
       "interests": [
         "popular"
       ],
@@ -160,21 +160,6 @@
     },
     {
       "position": 11,
-      "id": "apple:pl.343b8e998a924d24985827b2db873c56",
-      "provider": "apple-music",
-      "appleId": "pl.343b8e998a924d24985827b2db873c56",
-      "title": "Regresa a la salsa romántica",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f8/45/6b/f8456b57-7429-ac57-54f8-8980ff17a140/contsched.xayoebwh.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/regresa-a-la-salsa-rom%C3%A1ntica/pl.343b8e998a924d24985827b2db873c56",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
-      "position": 12,
       "id": "apple:pl.1c35ac10cfe848aaa19f68ebe62ea46e",
       "provider": "apple-music",
       "appleId": "pl.1c35ac10cfe848aaa19f68ebe62ea46e",
@@ -189,15 +174,30 @@
       ]
     },
     {
-      "position": 13,
-      "id": "apple:pl.bb8772018c704792a91c0c176e57db55",
+      "position": 12,
+      "id": "apple:pl.864c41dd82dc4922b21e9718091e08c7",
       "provider": "apple-music",
-      "appleId": "pl.bb8772018c704792a91c0c176e57db55",
-      "title": "Pop en Español 90's y 2000's",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/1akOXKFBfoUB-5GCnRpA7Q/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/mx/playlist/pop-en-espa%C3%B1ol-90s-y-2000s/pl.bb8772018c704792a91c0c176e57db55",
+      "appleId": "pl.864c41dd82dc4922b21e9718091e08c7",
+      "title": "Amor navideño",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/41/72/ba/4172ba6c-fe91-f853-fa8c-bcd6b315e1ff/000a8466-23bd-4084-90df-5c4134e288f0.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/amor-navide%C3%B1o/pl.864c41dd82dc4922b21e9718091e08c7",
       "interests": [
-        "pop"
+        "popular"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 13,
+      "id": "apple:pl.aa8915d9821d4bb3bf3b07c8301955c6",
+      "provider": "apple-music",
+      "appleId": "pl.aa8915d9821d4bb3bf3b07c8301955c6",
+      "title": "Dale reggaetón",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/1a/b6/12/1ab6125e-37ec-40bd-5f9b-15a1cfb7c129/U0MtTVMtV1ctRGFsZV9SZWdnYWV0b19uLUFEQU1fSUQ9MTAxMDU4MTYzMC5wbmc.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/dale-reggaet%C3%B3n/pl.aa8915d9821d4bb3bf3b07c8301955c6",
+      "interests": [
+        "popular"
       ],
       "regions": [
         "MX"
@@ -205,14 +205,14 @@
     },
     {
       "position": 14,
-      "id": "apple:pl.2754a2d6e0084e2b8106fcd35fef6492",
+      "id": "apple:pl.343b8e998a924d24985827b2db873c56",
       "provider": "apple-music",
-      "appleId": "pl.2754a2d6e0084e2b8106fcd35fef6492",
-      "title": "Puro pop",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/38/26/5b/38265b91-bc25-2757-deb7-510b406cd63c/0105dba8-b3d8-42b0-87c1-8f244065ff82.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/puro-pop/pl.2754a2d6e0084e2b8106fcd35fef6492",
+      "appleId": "pl.343b8e998a924d24985827b2db873c56",
+      "title": "Regresa a la salsa romántica",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f8/45/6b/f8456b57-7429-ac57-54f8-8980ff17a140/contsched.xayoebwh.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/regresa-a-la-salsa-rom%C3%A1ntica/pl.343b8e998a924d24985827b2db873c56",
       "interests": [
-        "pop"
+        "popular"
       ],
       "regions": [
         "MX"
@@ -220,12 +220,12 @@
     },
     {
       "position": 15,
-      "id": "apple:pl.aa8915d9821d4bb3bf3b07c8301955c6",
+      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
       "provider": "apple-music",
-      "appleId": "pl.aa8915d9821d4bb3bf3b07c8301955c6",
-      "title": "Dale reggaetón",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/1a/b6/12/1ab6125e-37ec-40bd-5f9b-15a1cfb7c129/U0MtTVMtV1ctRGFsZV9SZWdnYWV0b19uLUFEQU1fSUQ9MTAxMDU4MTYzMC5wbmc.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/dale-reggaet%C3%B3n/pl.aa8915d9821d4bb3bf3b07c8301955c6",
+      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "title": "Éxitos de hoy",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6d/be/19/6dbe1914-f08f-642c-262c-54b470e548d8/6a9f1579-9fba-47e3-9d83-e0a6b3552f93.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/%C3%A9xitos-de-hoy/pl.f4d106fed2bd41149aaacabb233eb5eb",
       "interests": [
         "popular"
       ],
@@ -250,21 +250,6 @@
     },
     {
       "position": 17,
-      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "provider": "apple-music",
-      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "title": "Éxitos de hoy",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6d/be/19/6dbe1914-f08f-642c-262c-54b470e548d8/6a9f1579-9fba-47e3-9d83-e0a6b3552f93.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/%C3%A9xitos-de-hoy/pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
-      "position": 18,
       "id": "apple:pl.e72fb06389e444c6a2d6c6021d2108e7",
       "provider": "apple-music",
       "appleId": "pl.e72fb06389e444c6a2d6c6021d2108e7",
@@ -279,7 +264,37 @@
       ]
     },
     {
+      "position": 18,
+      "id": "apple:pl.bb8772018c704792a91c0c176e57db55",
+      "provider": "apple-music",
+      "appleId": "pl.bb8772018c704792a91c0c176e57db55",
+      "title": "Pop en Español 90's y 2000's",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/1akOXKFBfoUB-5GCnRpA7Q/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/mx/playlist/pop-en-espa%C3%B1ol-90s-y-2000s/pl.bb8772018c704792a91c0c176e57db55",
+      "interests": [
+        "pop"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
       "position": 19,
+      "id": "apple:pl.2754a2d6e0084e2b8106fcd35fef6492",
+      "provider": "apple-music",
+      "appleId": "pl.2754a2d6e0084e2b8106fcd35fef6492",
+      "title": "Puro pop",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/38/26/5b/38265b91-bc25-2757-deb7-510b406cd63c/0105dba8-b3d8-42b0-87c1-8f244065ff82.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/puro-pop/pl.2754a2d6e0084e2b8106fcd35fef6492",
+      "interests": [
+        "pop"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 20,
       "id": "apple:pl.4b364b8b182f4115acbf6deb83bd5222",
       "provider": "apple-music",
       "appleId": "pl.4b364b8b182f4115acbf6deb83bd5222",
@@ -294,7 +309,7 @@
       ]
     },
     {
-      "position": 20,
+      "position": 21,
       "id": "apple:pl.182f0d8374cf47dcb3711c667d35f967",
       "provider": "apple-music",
       "appleId": "pl.182f0d8374cf47dcb3711c667d35f967",
@@ -309,7 +324,7 @@
       ]
     },
     {
-      "position": 21,
+      "position": 22,
       "id": "apple:pl.352516bcf6674ef58482df80308ce0c4",
       "provider": "apple-music",
       "appleId": "pl.352516bcf6674ef58482df80308ce0c4",
@@ -324,37 +339,7 @@
       ]
     },
     {
-      "position": 22,
-      "id": "apple:pl.6ea68024aeae49ca9e81eaac6ef929cf",
-      "provider": "apple-music",
-      "appleId": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
-      "title": "Éxitos navideños",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/ad/b1/f0adb14f-d581-6d95-62e6-0fd84a0c96b8/57a96970-255e-4ff3-be97-702d0a64dd05.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/%C3%A9xitos-navide%C3%B1os/pl.6ea68024aeae49ca9e81eaac6ef929cf",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
       "position": 23,
-      "id": "apple:pl.bc556ab8077140d7a60b174146cb154d",
-      "provider": "apple-music",
-      "appleId": "pl.bc556ab8077140d7a60b174146cb154d",
-      "title": "Corridos al cien",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ef/c7/94/efc794e5-7588-a91f-a969-8a409ea008b3/U0MtTVMtV1ctQ29ycmlkb3NfYWxfQ2llbi1BREFNX0lEPTk5NzI3NTc5Mi5wbmc.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/corridos-al-cien/pl.bc556ab8077140d7a60b174146cb154d",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
-      "position": 24,
       "id": "apple:pl.3de89e62aa3340038e08fa325c3f3f01",
       "provider": "apple-music",
       "appleId": "pl.3de89e62aa3340038e08fa325c3f3f01",
@@ -369,15 +354,30 @@
       ]
     },
     {
-      "position": 25,
-      "id": "apple:pl.414ce30c2750499bba87f55b1d72896f",
+      "position": 24,
+      "id": "apple:pl.bc556ab8077140d7a60b174146cb154d",
       "provider": "apple-music",
-      "appleId": "pl.414ce30c2750499bba87f55b1d72896f",
-      "title": "Más pop",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/2b/ce/f1/2bcef1d0-3afd-59a4-a55d-681836464870/d454c763-c300-4721-af70-fd1b0ba48c87.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/m%C3%A1s-pop/pl.414ce30c2750499bba87f55b1d72896f",
+      "appleId": "pl.bc556ab8077140d7a60b174146cb154d",
+      "title": "Corridos al cien",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ef/c7/94/efc794e5-7588-a91f-a969-8a409ea008b3/U0MtTVMtV1ctQ29ycmlkb3NfYWxfQ2llbi1BREFNX0lEPTk5NzI3NTc5Mi5wbmc.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/corridos-al-cien/pl.bc556ab8077140d7a60b174146cb154d",
       "interests": [
-        "pop"
+        "popular"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 25,
+      "id": "apple:pl.27e8745ef0fb4ceabe5becb9e09cf575",
+      "provider": "apple-music",
+      "appleId": "pl.27e8745ef0fb4ceabe5becb9e09cf575",
+      "title": "Carin leon Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/aa/e8/96/aae896fe-4708-8a1d-2b16-12726096961f/file_cropped.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/carin-leon-essentials/pl.27e8745ef0fb4ceabe5becb9e09cf575",
+      "interests": [
+        "popular"
       ],
       "regions": [
         "MX"
@@ -385,6 +385,21 @@
     },
     {
       "position": 26,
+      "id": "apple:pl.1a278c08ffd64ee0a7ff7a1ce9803207",
+      "provider": "apple-music",
+      "appleId": "pl.1a278c08ffd64ee0a7ff7a1ce9803207",
+      "title": "Navidad mexicana",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/50/0c/16/500c1656-937b-b0a0-193a-d2151de709bf/107cc3f9-694e-4866-9265-8b21a3450669.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/navidad-mexicana/pl.1a278c08ffd64ee0a7ff7a1ce9803207",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 27,
       "id": "apple:pl.a5a5d0308b244dbd9afbfd264c9b5d7c",
       "provider": "apple-music",
       "appleId": "pl.a5a5d0308b244dbd9afbfd264c9b5d7c",
@@ -399,30 +414,15 @@
       ]
     },
     {
-      "position": 27,
-      "id": "apple:pl.288714d85fe74980a60cc7b9b01c44e9",
-      "provider": "apple-music",
-      "appleId": "pl.288714d85fe74980a60cc7b9b01c44e9",
-      "title": "Banda 2010: imprescindibles",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/d3/85/91/d3859171-4656-3fb9-ef61-7678051170ae/c8d9a440-8f65-4d19-be61-4c46461d3c78.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/banda-2010-imprescindibles/pl.288714d85fe74980a60cc7b9b01c44e9",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
       "position": 28,
-      "id": "apple:pl.9982313793754ae593492554d866d22a",
+      "id": "apple:pl.414ce30c2750499bba87f55b1d72896f",
       "provider": "apple-music",
-      "appleId": "pl.9982313793754ae593492554d866d22a",
-      "title": "EN EÑE: lo mejor de 2026",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/2c/5a/e9/2c5ae991-5b7e-7e7b-3693-ef2a4ea761ce/349fe9c0-901a-492b-9bc9-191975e4a48c.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/en-e%C3%B1e-lo-mejor-de-2026/pl.9982313793754ae593492554d866d22a",
+      "appleId": "pl.414ce30c2750499bba87f55b1d72896f",
+      "title": "Más pop",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/2b/ce/f1/2bcef1d0-3afd-59a4-a55d-681836464870/d454c763-c300-4721-af70-fd1b0ba48c87.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/m%C3%A1s-pop/pl.414ce30c2750499bba87f55b1d72896f",
       "interests": [
-        "popular"
+        "pop"
       ],
       "regions": [
         "MX"
@@ -430,12 +430,12 @@
     },
     {
       "position": 29,
-      "id": "apple:pl.27e8745ef0fb4ceabe5becb9e09cf575",
+      "id": "apple:pl.d97ee2012db84330af1372c194a6ac0d",
       "provider": "apple-music",
-      "appleId": "pl.27e8745ef0fb4ceabe5becb9e09cf575",
-      "title": "Carin leon Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/aa/e8/96/aae896fe-4708-8a1d-2b16-12726096961f/file_cropped.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/carin-leon-essentials/pl.27e8745ef0fb4ceabe5becb9e09cf575",
+      "appleId": "pl.d97ee2012db84330af1372c194a6ac0d",
+      "title": "Navidad instrumental",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e2/e9/fb/e2e9fb1e-5335-d102-9101-29f1d8fc6284/e0aaaba4-4607-428f-9f40-0a96003283c3.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/navidad-instrumental/pl.d97ee2012db84330af1372c194a6ac0d",
       "interests": [
         "popular"
       ],
@@ -460,6 +460,21 @@
     },
     {
       "position": 31,
+      "id": "apple:pl.288714d85fe74980a60cc7b9b01c44e9",
+      "provider": "apple-music",
+      "appleId": "pl.288714d85fe74980a60cc7b9b01c44e9",
+      "title": "Banda 2010: imprescindibles",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/d3/85/91/d3859171-4656-3fb9-ef61-7678051170ae/c8d9a440-8f65-4d19-be61-4c46461d3c78.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/banda-2010-imprescindibles/pl.288714d85fe74980a60cc7b9b01c44e9",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 32,
       "id": "apple:pl.a258ad8ac2f242a491b381a5e65cc9fb",
       "provider": "apple-music",
       "appleId": "pl.a258ad8ac2f242a491b381a5e65cc9fb",
@@ -474,7 +489,22 @@
       ]
     },
     {
-      "position": 32,
+      "position": 33,
+      "id": "apple:pl.9982313793754ae593492554d866d22a",
+      "provider": "apple-music",
+      "appleId": "pl.9982313793754ae593492554d866d22a",
+      "title": "EN EÑE: lo mejor de 2026",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/2c/5a/e9/2c5ae991-5b7e-7e7b-3693-ef2a4ea761ce/349fe9c0-901a-492b-9bc9-191975e4a48c.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/en-e%C3%B1e-lo-mejor-de-2026/pl.9982313793754ae593492554d866d22a",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 34,
       "id": "apple:pl.cb4d1c09a2df4230a78d0395fe1f8fde",
       "provider": "apple-music",
       "appleId": "pl.cb4d1c09a2df4230a78d0395fe1f8fde",
@@ -489,52 +519,7 @@
       ]
     },
     {
-      "position": 33,
-      "id": "apple:pl.7e0ddf90f0624e09980deeac0745aaf0",
-      "provider": "apple-music",
-      "appleId": "pl.7e0ddf90f0624e09980deeac0745aaf0",
-      "title": "Pop en Inglés - Éxitos en Inglés",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/SG-MQ-US-032-Image000001/v4/5b/80/70/5b8070a0-89cc-117c-d4c0-1d82abe8ce1a/image/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/mx/playlist/pop-en-ingl%C3%A9s-%C3%A9xitos-en-ingl%C3%A9s/pl.7e0ddf90f0624e09980deeac0745aaf0",
-      "interests": [
-        "pop"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
-      "position": 34,
-      "id": "apple:pl.d97ee2012db84330af1372c194a6ac0d",
-      "provider": "apple-music",
-      "appleId": "pl.d97ee2012db84330af1372c194a6ac0d",
-      "title": "Navidad instrumental",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e2/e9/fb/e2e9fb1e-5335-d102-9101-29f1d8fc6284/e0aaaba4-4607-428f-9f40-0a96003283c3.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/navidad-instrumental/pl.d97ee2012db84330af1372c194a6ac0d",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
       "position": 35,
-      "id": "apple:pl.1a278c08ffd64ee0a7ff7a1ce9803207",
-      "provider": "apple-music",
-      "appleId": "pl.1a278c08ffd64ee0a7ff7a1ce9803207",
-      "title": "Navidad mexicana",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/50/0c/16/500c1656-937b-b0a0-193a-d2151de709bf/107cc3f9-694e-4866-9265-8b21a3450669.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/navidad-mexicana/pl.1a278c08ffd64ee0a7ff7a1ce9803207",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
-      "position": 36,
       "id": "apple:pl.180c3e0c63ff4a72af2de891aa61f8a9",
       "provider": "apple-music",
       "appleId": "pl.180c3e0c63ff4a72af2de891aa61f8a9",
@@ -549,7 +534,7 @@
       ]
     },
     {
-      "position": 37,
+      "position": 36,
       "id": "apple:pl.6cfed0a93df843f9bb2b7c98a424bc52",
       "provider": "apple-music",
       "appleId": "pl.6cfed0a93df843f9bb2b7c98a424bc52",
@@ -564,7 +549,7 @@
       ]
     },
     {
-      "position": 38,
+      "position": 37,
       "id": "apple:pl.05be103c9206430b8acddf358007b7fe",
       "provider": "apple-music",
       "appleId": "pl.05be103c9206430b8acddf358007b7fe",
@@ -579,7 +564,7 @@
       ]
     },
     {
-      "position": 39,
+      "position": 38,
       "id": "apple:pl.28397407efb24386ad02df00ddc70700",
       "provider": "apple-music",
       "appleId": "pl.28397407efb24386ad02df00ddc70700",
@@ -594,37 +579,22 @@
       ]
     },
     {
+      "position": 39,
+      "id": "apple:pl.7e0ddf90f0624e09980deeac0745aaf0",
+      "provider": "apple-music",
+      "appleId": "pl.7e0ddf90f0624e09980deeac0745aaf0",
+      "title": "Pop en Inglés - Éxitos en Inglés",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/SG-MQ-US-032-Image000001/v4/5b/80/70/5b8070a0-89cc-117c-d4c0-1d82abe8ce1a/image/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/mx/playlist/pop-en-ingl%C3%A9s-%C3%A9xitos-en-ingl%C3%A9s/pl.7e0ddf90f0624e09980deeac0745aaf0",
+      "interests": [
+        "pop"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
       "position": 40,
-      "id": "apple:pl.64d873a892444607b3c140eb53a33a80",
-      "provider": "apple-music",
-      "appleId": "pl.64d873a892444607b3c140eb53a33a80",
-      "title": "Jenni Rivera Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/7f/03/1d/7f031d53-882e-f021-2992-5a4af7acff1a/file_cropped.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/jenni-rivera-essentials/pl.64d873a892444607b3c140eb53a33a80",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
-      "position": 41,
-      "id": "apple:pl.c4d15be379d343e0afe579a806e81407",
-      "provider": "apple-music",
-      "appleId": "pl.c4d15be379d343e0afe579a806e81407",
-      "title": "Grupo Firme Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/2b/2c/fc/2b2cfc4a-f940-b2f8-51e9-4ebfff336ede/23b70265-0335-48e1-bca3-9009a3a2a358_ami-identity-496834e0b29bc86f9444e385ee8996dc-2024-08-28T20-37-16.536Z_cropped.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/grupo-firme-essentials/pl.c4d15be379d343e0afe579a806e81407",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
-      "position": 42,
       "id": "apple:pl.38f3cbf3459c44d58ee0da878d8056e8",
       "provider": "apple-music",
       "appleId": "pl.38f3cbf3459c44d58ee0da878d8056e8",
@@ -639,7 +609,67 @@
       ]
     },
     {
+      "position": 41,
+      "id": "apple:pl.f9914ed5def442ebbb1710ef5a02bdcd",
+      "provider": "apple-music",
+      "appleId": "pl.f9914ed5def442ebbb1710ef5a02bdcd",
+      "title": "La Oficial: lo mejor de 2026",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/22/44/39/224439e5-5124-0027-b449-fd7ecdc39e31/1b04626e-d461-435d-bc10-2ff4e6af8f91.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/la-oficial-lo-mejor-de-2026/pl.f9914ed5def442ebbb1710ef5a02bdcd",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 42,
+      "id": "apple:pl.6f9c12f378fd4d09a6c54603ec1e1d75",
+      "provider": "apple-music",
+      "appleId": "pl.6f9c12f378fd4d09a6c54603ec1e1d75",
+      "title": "Maná Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/86/c3/8b/86c38bc4-f0dd-e4f0-a8f1-431b6cdff7a7/ami-identity-d32fa895b785ef2ce14b17e82565100c-2025-05-30T01-07-06.313Z_cropped.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/man%C3%A1-essentials/pl.6f9c12f378fd4d09a6c54603ec1e1d75",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
       "position": 43,
+      "id": "apple:pl.c4d15be379d343e0afe579a806e81407",
+      "provider": "apple-music",
+      "appleId": "pl.c4d15be379d343e0afe579a806e81407",
+      "title": "Grupo Firme Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/2b/2c/fc/2b2cfc4a-f940-b2f8-51e9-4ebfff336ede/23b70265-0335-48e1-bca3-9009a3a2a358_ami-identity-496834e0b29bc86f9444e385ee8996dc-2024-08-28T20-37-16.536Z_cropped.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/grupo-firme-essentials/pl.c4d15be379d343e0afe579a806e81407",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 44,
+      "id": "apple:pl.64d873a892444607b3c140eb53a33a80",
+      "provider": "apple-music",
+      "appleId": "pl.64d873a892444607b3c140eb53a33a80",
+      "title": "Jenni Rivera Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/7f/03/1d/7f031d53-882e-f021-2992-5a4af7acff1a/file_cropped.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/jenni-rivera-essentials/pl.64d873a892444607b3c140eb53a33a80",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 45,
       "id": "apple:pl.610efc1943f8481a907079764456751e",
       "provider": "apple-music",
       "appleId": "pl.610efc1943f8481a907079764456751e",
@@ -654,7 +684,37 @@
       ]
     },
     {
-      "position": 44,
+      "position": 46,
+      "id": "apple:pl.fcf8fe307e92480cb98598019fb38afe",
+      "provider": "apple-music",
+      "appleId": "pl.fcf8fe307e92480cb98598019fb38afe",
+      "title": "Cantante de regadera",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/2a/28/c3/2a28c36c-6284-623f-bcd1-b42d5176546a/U0MtTVMtUEFOTEFULVNpbmdpbmdpbnRoZVNob3dlci1BREFNX0lEPTE1NzU5NTcwOTYucG5n.png/1200x1200bb.jpg?l=es-MX",
+      "appleUrl": "https://music.apple.com/mx/playlist/cantante-de-regadera/pl.fcf8fe307e92480cb98598019fb38afe",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 47,
+      "id": "apple:pl.6c9e7858bd1f49738020a011486cf3d9",
+      "provider": "apple-music",
+      "appleId": "pl.6c9e7858bd1f49738020a011486cf3d9",
+      "title": "Navidad para niños",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features71/v4/67/d6/97/67d69721-9c09-1ef3-d786-de387896f889/mzm.vwdatspj.png/100x25cc.jpg",
+      "appleUrl": "https://music.apple.com/mx/playlist/navidad-para-ni%C3%B1os/pl.6c9e7858bd1f49738020a011486cf3d9",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "MX"
+      ]
+    },
+    {
+      "position": 48,
       "id": "apple:pl.bd55c25265aa4de8b3fc3e0960751846",
       "provider": "apple-music",
       "appleId": "pl.bd55c25265aa4de8b3fc3e0960751846",
@@ -670,37 +730,7 @@
       ]
     },
     {
-      "position": 45,
-      "id": "apple:pl.f9914ed5def442ebbb1710ef5a02bdcd",
-      "provider": "apple-music",
-      "appleId": "pl.f9914ed5def442ebbb1710ef5a02bdcd",
-      "title": "La Oficial: lo mejor de 2026",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/22/44/39/224439e5-5124-0027-b449-fd7ecdc39e31/1b04626e-d461-435d-bc10-2ff4e6af8f91.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/la-oficial-lo-mejor-de-2026/pl.f9914ed5def442ebbb1710ef5a02bdcd",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
-      "position": 46,
-      "id": "apple:pl.f4f2586a5c9c497bbae5b4993b4782be",
-      "provider": "apple-music",
-      "appleId": "pl.f4f2586a5c9c497bbae5b4993b4782be",
-      "title": "Por siempre hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/2b/8f/6e/2b8f6e04-a560-fbb0-0249-b61a5528af77/U0MtTVMtV1ctUG9yX1NpZW1wcmVfSGl0cy1BREFNX0lEPTE0OTgxMjE1NjIucG5n.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/por-siempre-hits/pl.f4f2586a5c9c497bbae5b4993b4782be",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
-      "position": 47,
+      "position": 49,
       "id": "apple:pl.df0db09eda864f199c74855b9b8e7d71",
       "provider": "apple-music",
       "appleId": "pl.df0db09eda864f199c74855b9b8e7d71",
@@ -715,7 +745,7 @@
       ]
     },
     {
-      "position": 48,
+      "position": 50,
       "id": "apple:pl.0e642f4371624b328185ad824e051eab",
       "provider": "apple-music",
       "appleId": "pl.0e642f4371624b328185ad824e051eab",
@@ -724,36 +754,6 @@
       "appleUrl": "https://music.apple.com/mx/playlist/cumbias-de-microbusero/pl.0e642f4371624b328185ad824e051eab",
       "interests": [
         "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
-      "position": 49,
-      "id": "apple:pl.6c9e7858bd1f49738020a011486cf3d9",
-      "provider": "apple-music",
-      "appleId": "pl.6c9e7858bd1f49738020a011486cf3d9",
-      "title": "Navidad para niños",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features71/v4/67/d6/97/67d69721-9c09-1ef3-d786-de387896f889/mzm.vwdatspj.png/100x25cc.jpg",
-      "appleUrl": "https://music.apple.com/mx/playlist/navidad-para-ni%C3%B1os/pl.6c9e7858bd1f49738020a011486cf3d9",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "MX"
-      ]
-    },
-    {
-      "position": 50,
-      "id": "apple:pl.de4bc2b287264b4db01dfa157207cb58",
-      "provider": "apple-music",
-      "appleId": "pl.de4bc2b287264b4db01dfa157207cb58",
-      "title": "LATIN MAFIA Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/31/81/c9/3181c907-26da-fdc5-d66a-7385b700d5aa/ami_U003aidentity_U003a6ed6c5899b92f9ab8a24b819712b4424-2026-11-10T22-49-37.392Z_cropped.png/1200x1200bb.jpg?l=es-MX",
-      "appleUrl": "https://music.apple.com/mx/playlist/latin-mafia-essentials/pl.de4bc2b287264b4db01dfa157207cb58",
-      "interests": [
-        "latin"
       ],
       "regions": [
         "MX"
