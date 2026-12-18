@@ -4,18 +4,18 @@
   "region": "LV",
   "regionName": "Latvia",
   "sourceUrl": "https://rss.marketingtools.apple.com/api/v2/lv/music/most-played/50/playlists.json",
-  "updatedAt": "2026-12-17T13:13:08.000Z",
+  "updatedAt": "2026-12-18T12:53:19.000Z",
   "stale": false,
   "playlistCount": 50,
   "playlists": [
     {
       "position": 1,
-      "id": "apple:pl.6ea68024aeae49ca9e81eaac6ef929cf",
+      "id": "apple:pl.b0e04e25887741ea845e1d5c88397fd4",
       "provider": "apple-music",
-      "appleId": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
-      "title": "Christmas Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/ad/b1/f0adb14f-d581-6d95-62e6-0fd84a0c96b8/57a96970-255e-4ff3-be97-702d0a64dd05.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/christmas-hits/pl.6ea68024aeae49ca9e81eaac6ef929cf",
+      "appleId": "pl.b0e04e25887741ea845e1d5c88397fd4",
+      "title": "Essential Christmas",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7c/51/2a/7c512a2c-85dc-0b31-7c65-9661a4b1cf36/dfba94c8-75c8-42d9-ae23-31ddd13573fe.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/essential-christmas/pl.b0e04e25887741ea845e1d5c88397fd4",
       "interests": [
         "popular"
       ],
@@ -25,12 +25,12 @@
     },
     {
       "position": 2,
-      "id": "apple:pl.b0e04e25887741ea845e1d5c88397fd4",
+      "id": "apple:pl.6ea68024aeae49ca9e81eaac6ef929cf",
       "provider": "apple-music",
-      "appleId": "pl.b0e04e25887741ea845e1d5c88397fd4",
-      "title": "Essential Christmas",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7c/51/2a/7c512a2c-85dc-0b31-7c65-9661a4b1cf36/dfba94c8-75c8-42d9-ae23-31ddd13573fe.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/essential-christmas/pl.b0e04e25887741ea845e1d5c88397fd4",
+      "appleId": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
+      "title": "Christmas Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/ad/b1/f0adb14f-d581-6d95-62e6-0fd84a0c96b8/57a96970-255e-4ff3-be97-702d0a64dd05.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/christmas-hits/pl.6ea68024aeae49ca9e81eaac6ef929cf",
       "interests": [
         "popular"
       ],
@@ -70,21 +70,6 @@
     },
     {
       "position": 5,
-      "id": "apple:pl.3bf312fc0f144045bcdf41351fa6c1bf",
-      "provider": "apple-music",
-      "appleId": "pl.3bf312fc0f144045bcdf41351fa6c1bf",
-      "title": "Jazz Christmas",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/cc/ed/3d/cced3d2f-4e2b-eb8c-2097-ca291ba217e0/c4c7d290-c3d6-4bbc-b3b1-5cf6359bf792.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/jazz-christmas/pl.3bf312fc0f144045bcdf41351fa6c1bf",
-      "interests": [
-        "jazz"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 6,
       "id": "apple:pl.2bb29727dbc34a63936787297305c37c",
       "provider": "apple-music",
       "appleId": "pl.2bb29727dbc34a63936787297305c37c",
@@ -99,7 +84,37 @@
       ]
     },
     {
+      "position": 6,
+      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "provider": "apple-music",
+      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "title": "Today’s Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/77/22/58/7722581b-7a2a-a7e8-a597-ae53774ede9c/7009f547-8d63-4230-bec4-2170955c148b.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
       "position": 7,
+      "id": "apple:pl.28397407efb24386ad02df00ddc70700",
+      "provider": "apple-music",
+      "appleId": "pl.28397407efb24386ad02df00ddc70700",
+      "title": "Deep House 2027",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/kAmJk0hGFV5FfgBQOxJRng/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/lv/playlist/deep-house-2027/pl.28397407efb24386ad02df00ddc70700",
+      "interests": [
+        "electronic"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 8,
       "id": "apple:pl.94ff1f9363b54443815d9a73844a8922",
       "provider": "apple-music",
       "appleId": "pl.94ff1f9363b54443815d9a73844a8922",
@@ -114,30 +129,15 @@
       ]
     },
     {
-      "position": 8,
-      "id": "apple:pl.3be25b81f0264d678c0b71631847e44c",
-      "provider": "apple-music",
-      "appleId": "pl.3be25b81f0264d678c0b71631847e44c",
-      "title": "sombr Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/99/22/28/99222875-ce76-c69f-4559-94a662daef31/ami-identity-cc24a6892d30a42b19a758eaf4ff84b2-2025-08-13T17-51-36.977Z_cropped.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/sombr-essentials/pl.3be25b81f0264d678c0b71631847e44c",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
       "position": 9,
-      "id": "apple:pl.c11cc10bbcad44a8842f7d9567634647",
+      "id": "apple:pl.dbd712beded846dca273d5d3259d28aa",
       "provider": "apple-music",
-      "appleId": "pl.c11cc10bbcad44a8842f7d9567634647",
-      "title": "ABBA Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/77/b2/e3/77b2e3f8-3af4-1928-f411-901705218d2d/mza_402627401905230864.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/abba-essentials/pl.c11cc10bbcad44a8842f7d9567634647",
+      "appleId": "pl.dbd712beded846dca273d5d3259d28aa",
+      "title": "Pure Focus",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/57/3e/bd/573ebdf3-c986-17e6-4bff-95bd340d4fb6/U0MtTVMtV1ctUHVyZV9Gb2N1cy1BREFNX0lEPTExMjQ1Njc1NDEucG5n.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/pure-focus/pl.dbd712beded846dca273d5d3259d28aa",
       "interests": [
-        "popular"
+        "focus"
       ],
       "regions": [
         "LV"
@@ -145,6 +145,51 @@
     },
     {
       "position": 10,
+      "id": "apple:pl.3bf312fc0f144045bcdf41351fa6c1bf",
+      "provider": "apple-music",
+      "appleId": "pl.3bf312fc0f144045bcdf41351fa6c1bf",
+      "title": "Jazz Christmas",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/cc/ed/3d/cced3d2f-4e2b-eb8c-2097-ca291ba217e0/c4c7d290-c3d6-4bbc-b3b1-5cf6359bf792.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/jazz-christmas/pl.3bf312fc0f144045bcdf41351fa6c1bf",
+      "interests": [
+        "jazz"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 11,
+      "id": "apple:pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "provider": "apple-music",
+      "appleId": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "title": "A-List Pop",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/aa/2d/14/aa2d140d-202f-ae95-4eb9-863bfb33a2e3/038fa767-586c-43cb-80dd-77eeb04aa117.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/a-list-pop/pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "interests": [
+        "pop"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 12,
+      "id": "apple:pl.3de89e62aa3340038e08fa325c3f3f01",
+      "provider": "apple-music",
+      "appleId": "pl.3de89e62aa3340038e08fa325c3f3f01",
+      "title": "Viral Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/73/b4/6b/73b46b4d-1eda-2e71-2f06-5c037cd5d552/7d6bd1a6-01d0-4b4e-8142-be16e1b1e7ce.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/viral-hits/pl.3de89e62aa3340038e08fa325c3f3f01",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 13,
       "id": "apple:pl.bd55c25265aa4de8b3fc3e0960751846",
       "provider": "apple-music",
       "appleId": "pl.bd55c25265aa4de8b3fc3e0960751846",
@@ -160,60 +205,15 @@
       ]
     },
     {
-      "position": 11,
-      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "position": 14,
+      "id": "apple:pl.3be25b81f0264d678c0b71631847e44c",
       "provider": "apple-music",
-      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "title": "Today’s Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1b/15/17/1b15176b-4d31-e67a-f1db-70e8deedee22/186b4547-f81e-4294-acfe-b1dbae768c88.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "appleId": "pl.3be25b81f0264d678c0b71631847e44c",
+      "title": "sombr Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/99/22/28/99222875-ce76-c69f-4559-94a662daef31/ami-identity-cc24a6892d30a42b19a758eaf4ff84b2-2025-08-13T17-51-36.977Z_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/sombr-essentials/pl.3be25b81f0264d678c0b71631847e44c",
       "interests": [
         "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 12,
-      "id": "apple:pl.28397407efb24386ad02df00ddc70700",
-      "provider": "apple-music",
-      "appleId": "pl.28397407efb24386ad02df00ddc70700",
-      "title": "Deep House 2027",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/kAmJk0hGFV5FfgBQOxJRng/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/lv/playlist/deep-house-2027/pl.28397407efb24386ad02df00ddc70700",
-      "interests": [
-        "electronic"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 13,
-      "id": "apple:pl.dbd712beded846dca273d5d3259d28aa",
-      "provider": "apple-music",
-      "appleId": "pl.dbd712beded846dca273d5d3259d28aa",
-      "title": "Pure Focus",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/57/3e/bd/573ebdf3-c986-17e6-4bff-95bd340d4fb6/U0MtTVMtV1ctUHVyZV9Gb2N1cy1BREFNX0lEPTExMjQ1Njc1NDEucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/pure-focus/pl.dbd712beded846dca273d5d3259d28aa",
-      "interests": [
-        "focus"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 14,
-      "id": "apple:pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "provider": "apple-music",
-      "appleId": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "title": "A-List Pop",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b8/83/c4/b883c4ec-2404-49b0-c438-3ad47c842bae/75ddf9fc-1401-4e2c-a1ba-61dc1b29684c.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/a-list-pop/pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "interests": [
-        "pop"
       ],
       "regions": [
         "LV"
@@ -221,14 +221,14 @@
     },
     {
       "position": 15,
-      "id": "apple:pl.6bf4415b83ce4f3789614ac4c3675740",
+      "id": "apple:pl.ad0ee1557e3e4feba314fd70f7982766",
       "provider": "apple-music",
-      "appleId": "pl.6bf4415b83ce4f3789614ac4c3675740",
-      "title": "danceXL",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/be/51/1a/be511a3b-2245-96e0-b412-7ed4a9c654e1/2f1188b1-c131-4fcd-ad91-08a250754011.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/dancexl/pl.6bf4415b83ce4f3789614ac4c3675740",
+      "appleId": "pl.ad0ee1557e3e4feba314fd70f7982766",
+      "title": "Pure Workout",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/6d/56/85/6d5685d4-d8bd-d19a-5f8b-8226c1b384dd/f9dedde7-b559-40e4-b8fb-64ca89e2cbbd.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/pure-workout/pl.ad0ee1557e3e4feba314fd70f7982766",
       "interests": [
-        "popular"
+        "workout"
       ],
       "regions": [
         "LV"
@@ -236,36 +236,6 @@
     },
     {
       "position": 16,
-      "id": "apple:pl.f30c526dddef46678f94d99ce5c16688",
-      "provider": "apple-music",
-      "appleId": "pl.f30c526dddef46678f94d99ce5c16688",
-      "title": "Teddy Swims Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/04/1a/1f/041a1fc5-c514-e18b-8cb0-6cd5b2e82fcd/ami-identity-6acfba2c102ce0d21662c3346bcf6aa8-2026-04-09T16-56-36.154Z_cropped.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/teddy-swims-essentials/pl.f30c526dddef46678f94d99ce5c16688",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 17,
-      "id": "apple:pl.6e1153880b76490d82d77072cdf41725",
-      "provider": "apple-music",
-      "appleId": "pl.6e1153880b76490d82d77072cdf41725",
-      "title": "MobLand | Official Playlist",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/ytJnrDeq3jTUGXxRGDLRwA/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/lv/playlist/mobland-official-playlist/pl.6e1153880b76490d82d77072cdf41725",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 18,
       "id": "apple:pl.fdcc04f304204b3fab907378882186b1",
       "provider": "apple-music",
       "appleId": "pl.fdcc04f304204b3fab907378882186b1",
@@ -280,157 +250,7 @@
       ]
     },
     {
-      "position": 19,
-      "id": "apple:pl.725376c1e6b14915b7e27a919db39c52",
-      "provider": "apple-music",
-      "appleId": "pl.725376c1e6b14915b7e27a919db39c52",
-      "title": "Easy Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/df/5d/9f/df5d9fa9-6bfb-3206-e684-4d74fb0afe49/U0MtTVMtV1ctRWFzeV9IaXRzLUFEQU1fSUQ9MTIwOTgzMTMzNC5wbmc.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/easy-hits/pl.725376c1e6b14915b7e27a919db39c52",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 20,
-      "id": "apple:pl.e50ccee7318043eaaf8e8e28a2a55114",
-      "provider": "apple-music",
-      "appleId": "pl.e50ccee7318043eaaf8e8e28a2a55114",
-      "title": "2000s Hits Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/1c/3b/cd/1c3bcdcf-a42c-f453-8f46-634ea85d6457/4a1b0fae-64f7-4d30-8764-e1e1325ed079.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/2000s-hits-essentials/pl.e50ccee7318043eaaf8e8e28a2a55114",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 21,
-      "id": "apple:pl.3de89e62aa3340038e08fa325c3f3f01",
-      "provider": "apple-music",
-      "appleId": "pl.3de89e62aa3340038e08fa325c3f3f01",
-      "title": "Viral Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/47/d8/96/47d8964a-5963-11b4-add0-a55a5c5186b3/315a6bf0-d26d-48aa-9a27-ba7ae692aa6f.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/viral-hits/pl.3de89e62aa3340038e08fa325c3f3f01",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 22,
-      "id": "apple:pl.46bf6d7a51aa48b6a27b37267d293f7f",
-      "provider": "apple-music",
-      "appleId": "pl.46bf6d7a51aa48b6a27b37267d293f7f",
-      "title": "The Lounge",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/eb/4e/80/eb4e80d2-ee5d-211b-2663-c00243b1e149/U0MtTVMtV1ctVGhlX0xvdW5nZS1BREFNX0lEPTExMjQyMTIyODAucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/the-lounge/pl.46bf6d7a51aa48b6a27b37267d293f7f",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 23,
-      "id": "apple:pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
-      "provider": "apple-music",
-      "appleId": "pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
-      "title": "Rap Life",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/10/1e/55/101e55a4-4224-afbf-e5bd-37bc97f0d0aa/c004b54c-c6ce-4e6f-8b4e-e4024fbf7dd3.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/rap-life/pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
-      "interests": [
-        "hip-hop"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 24,
-      "id": "apple:pl.6e7eb6c06bcd40ec982e24d6af0cd59a",
-      "provider": "apple-music",
-      "appleId": "pl.6e7eb6c06bcd40ec982e24d6af0cd59a",
-      "title": "Pure Yoga",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/08/6f/f5/086ff5ab-301d-965a-d277-ae09099b3f94/aeec5988-99f2-4a56-a6be-33ee88ba2915.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/pure-yoga/pl.6e7eb6c06bcd40ec982e24d6af0cd59a",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 25,
-      "id": "apple:pl.ae29c27edccf49a98db25a0212522db0",
-      "provider": "apple-music",
-      "appleId": "pl.ae29c27edccf49a98db25a0212522db0",
-      "title": "Christmas Chill",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1d/da/f4/1ddaf467-4c9b-cf7f-5b1e-ba7cabb2750a/e6f42d15-4c6c-400d-8226-3f1197f4a27d.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/christmas-chill/pl.ae29c27edccf49a98db25a0212522db0",
-      "interests": [
-        "chill"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 26,
-      "id": "apple:pl.1a73c8cf72b7472cb0723f83f66434a9",
-      "provider": "apple-music",
-      "appleId": "pl.1a73c8cf72b7472cb0723f83f66434a9",
-      "title": "A Lo-Fi Christmas",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/90/94/71/90947183-7e0c-6b3a-acd4-0727db083143/793d1322-9556-469b-8a8c-a719c7000e8c.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/a-lo-fi-christmas/pl.1a73c8cf72b7472cb0723f83f66434a9",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 27,
-      "id": "apple:pl.99e8d19470de40d98e226ec241d6afc9",
-      "provider": "apple-music",
-      "appleId": "pl.99e8d19470de40d98e226ec241d6afc9",
-      "title": "Deep House Haven",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dd/72/b3/dd72b312-7483-7060-7675-6de8c0b510ef/U0MtTVMtV1ctRGVlcF9Ib3VzZV9IYXZlbi1BZGFtX0lEPTE1MjMyNTA5MjYucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/deep-house-haven/pl.99e8d19470de40d98e226ec241d6afc9",
-      "interests": [
-        "electronic"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 28,
-      "id": "apple:pl.5c123668e1c24706b9d5968537901269",
-      "provider": "apple-music",
-      "appleId": "pl.5c123668e1c24706b9d5968537901269",
-      "title": "2010s Dance Party Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/74/dc/77/74dc777e-7f13-b270-33d2-da29bfbefa68/343ddfa0-e6e8-43ef-99a1-6ef84c870275.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/2010s-dance-party-essentials/pl.5c123668e1c24706b9d5968537901269",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 29,
+      "position": 17,
       "id": "apple:pl.2af2eb86663c449c9432816ddb273ba0",
       "provider": "apple-music",
       "appleId": "pl.2af2eb86663c449c9432816ddb273ba0",
@@ -445,112 +265,22 @@
       ]
     },
     {
-      "position": 30,
-      "id": "apple:pl.7a75d4e444fb4b3583ec9d48a2b0eef6",
+      "position": 18,
+      "id": "apple:pl.ae29c27edccf49a98db25a0212522db0",
       "provider": "apple-music",
-      "appleId": "pl.7a75d4e444fb4b3583ec9d48a2b0eef6",
-      "title": "Drum ’n’ Bass",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a8/f4/0f/a8f40fc5-3f8f-068a-ede7-a6e71482886d/U0MtTVMtV1ctRHJ1bV9fX0Jhc3NfMjAyMC1BREFNX0lEPTExMDMzMTc1NzUucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/drum-n-bass/pl.7a75d4e444fb4b3583ec9d48a2b0eef6",
+      "appleId": "pl.ae29c27edccf49a98db25a0212522db0",
+      "title": "Christmas Chill",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1d/da/f4/1ddaf467-4c9b-cf7f-5b1e-ba7cabb2750a/e6f42d15-4c6c-400d-8226-3f1197f4a27d.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/christmas-chill/pl.ae29c27edccf49a98db25a0212522db0",
       "interests": [
-        "popular"
+        "chill"
       ],
       "regions": [
         "LV"
       ]
     },
     {
-      "position": 31,
-      "id": "apple:pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
-      "provider": "apple-music",
-      "appleId": "pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
-      "title": "Rap Life: Best of 2026",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/3d/19/15/3d191528-b023-c8c5-aa58-ffb85311c716/44a1519f-7ef9-4449-bb36-3bc6a176c9b8.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/rap-life-best-of-2026/pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
-      "interests": [
-        "hip-hop"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 32,
-      "id": "apple:pl.6b1b5dfda067443481265436811002f1",
-      "provider": "apple-music",
-      "appleId": "pl.6b1b5dfda067443481265436811002f1",
-      "title": "2010s Hits Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/c3/e9/2a/c3e92a70-e987-00e0-4577-d2e8fc10fdae/571b185f-751e-4050-879b-c2bcb459af6e.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/2010s-hits-essentials/pl.6b1b5dfda067443481265436811002f1",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 33,
-      "id": "apple:pl.bed81f7df90041ab9f9aaaeb7ca55a8c",
-      "provider": "apple-music",
-      "appleId": "pl.bed81f7df90041ab9f9aaaeb7ca55a8c",
-      "title": "Rammstein: Deep Cuts",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/da/35/f1/da35f1b7-0963-0af5-b021-8669f62ca1cc/pr_source.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/rammstein-deep-cuts/pl.bed81f7df90041ab9f9aaaeb7ca55a8c",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 34,
-      "id": "apple:pl.099d868325394f949586d8a071a084f1",
-      "provider": "apple-music",
-      "appleId": "pl.099d868325394f949586d8a071a084f1",
-      "title": "All I Want for Christmas Is Pop",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/65/ee/fc/65eefc86-3472-5d7d-1259-0db01263e636/e38bda93-fc02-44c8-9c89-1b0f712b85af.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/all-i-want-for-christmas-is-pop/pl.099d868325394f949586d8a071a084f1",
-      "interests": [
-        "pop"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 35,
-      "id": "apple:pl.ec8f57f4a2a54f7a8c839a9125aed789",
-      "provider": "apple-music",
-      "appleId": "pl.ec8f57f4a2a54f7a8c839a9125aed789",
-      "title": "danceXL: Best of 2026",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/46/17/66/461766f7-9198-8d0e-cb80-d582b2e1cf82/f1bbc0b3-32b6-40be-a37b-34bc3f6edaa3.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/dancexl-best-of-2026/pl.ec8f57f4a2a54f7a8c839a9125aed789",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 36,
-      "id": "apple:pl.d22181e257e24494a825937b745531fd",
-      "provider": "apple-music",
-      "appleId": "pl.d22181e257e24494a825937b745531fd",
-      "title": "Ace of Base Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/11/f9/9e/11f99e33-1a5d-d82a-87ce-a20a8dc04bab/mzl.ovqlbprd.jpg/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/ace-of-base-essentials/pl.d22181e257e24494a825937b745531fd",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 37,
+      "position": 19,
       "id": "apple:pl.522581bf8c264bafa742e75df9772078",
       "provider": "apple-music",
       "appleId": "pl.522581bf8c264bafa742e75df9772078",
@@ -565,15 +295,225 @@
       ]
     },
     {
-      "position": 38,
-      "id": "apple:pl.8d242be9aec24ae191687f05251d2001",
+      "position": 20,
+      "id": "apple:pl.725376c1e6b14915b7e27a919db39c52",
       "provider": "apple-music",
-      "appleId": "pl.8d242be9aec24ae191687f05251d2001",
-      "title": "Rock Workout",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/de/6b/71/de6b71cb-64cc-840f-e8ff-324cb7c95310/U0MtTVMtV1ctUm9ja19Xb3Jrb3V0LUFEQU1fSUQ9MTAwNDc4OTEyMC5wbmc.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/rock-workout/pl.8d242be9aec24ae191687f05251d2001",
+      "appleId": "pl.725376c1e6b14915b7e27a919db39c52",
+      "title": "Easy Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/df/5d/9f/df5d9fa9-6bfb-3206-e684-4d74fb0afe49/U0MtTVMtV1ctRWFzeV9IaXRzLUFEQU1fSUQ9MTIwOTgzMTMzNC5wbmc.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/easy-hits/pl.725376c1e6b14915b7e27a919db39c52",
       "interests": [
-        "rock",
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 21,
+      "id": "apple:pl.94aeee85f6bd48058d1a53873db1e66d",
+      "provider": "apple-music",
+      "appleId": "pl.94aeee85f6bd48058d1a53873db1e66d",
+      "title": "’90s Rock Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/70/73/5a/70735ae4-5ab8-38b6-a83b-66041e6f8f9e/1c804ce9-0546-4231-ad49-bca88a57a895.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/90s-rock-essentials/pl.94aeee85f6bd48058d1a53873db1e66d",
+      "interests": [
+        "rock"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 22,
+      "id": "apple:pl.f30c526dddef46678f94d99ce5c16688",
+      "provider": "apple-music",
+      "appleId": "pl.f30c526dddef46678f94d99ce5c16688",
+      "title": "Teddy Swims Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/04/1a/1f/041a1fc5-c514-e18b-8cb0-6cd5b2e82fcd/ami-identity-6acfba2c102ce0d21662c3346bcf6aa8-2026-04-09T16-56-36.154Z_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/teddy-swims-essentials/pl.f30c526dddef46678f94d99ce5c16688",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 23,
+      "id": "apple:pl.6b1b5dfda067443481265436811002f1",
+      "provider": "apple-music",
+      "appleId": "pl.6b1b5dfda067443481265436811002f1",
+      "title": "2010s Hits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/c3/e9/2a/c3e92a70-e987-00e0-4577-d2e8fc10fdae/571b185f-751e-4050-879b-c2bcb459af6e.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/2010s-hits-essentials/pl.6b1b5dfda067443481265436811002f1",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 24,
+      "id": "apple:pl.6b498dbf3aed441dac75bd335e1d3dd5",
+      "provider": "apple-music",
+      "appleId": "pl.6b498dbf3aed441dac75bd335e1d3dd5",
+      "title": "Classical Christmas",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/45/e4/6c/45e46cbb-ce68-532c-861d-24944825cd1a/6ae6f3e1-fed6-4539-a859-ccf4b84cc5e9.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/classical-christmas/pl.6b498dbf3aed441dac75bd335e1d3dd5",
+      "interests": [
+        "classical"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 25,
+      "id": "apple:pl.4fe671d3bd994738ace5ae974daebc10",
+      "provider": "apple-music",
+      "appleId": "pl.4fe671d3bd994738ace5ae974daebc10",
+      "title": "Happy Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bc/44/c0/bc44c09a-3239-a82a-4d82-9b9cf7947bcb/U0MtTVMtV1ctSGFwcHlfSGl0cy1BREFNX0lEPTExMjQ1ODEzMTAucG5n.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/happy-hits/pl.4fe671d3bd994738ace5ae974daebc10",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 26,
+      "id": "apple:pl.4fddda73d87b418287ab7c04b7b42f75",
+      "provider": "apple-music",
+      "appleId": "pl.4fddda73d87b418287ab7c04b7b42f75",
+      "title": "Christmas Crooners",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e9/71/ef/e971efba-c310-7bc5-d420-2e785046caf2/49d99c48-2d4f-4445-9f96-37937847dd81.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/christmas-crooners/pl.4fddda73d87b418287ab7c04b7b42f75",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 27,
+      "id": "apple:pl.0ba2b2f245a8436dba7b8120d8ade8c5",
+      "provider": "apple-music",
+      "appleId": "pl.0ba2b2f245a8436dba7b8120d8ade8c5",
+      "title": "Bossa Nova Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/f9/ac/c7/f9acc7bc-6564-2429-5ff3-512a1628c262/f7fb4721-c244-4581-b01d-4ba583ac03d8.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/bossa-nova-essentials/pl.0ba2b2f245a8436dba7b8120d8ade8c5",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 28,
+      "id": "apple:pl.e50ccee7318043eaaf8e8e28a2a55114",
+      "provider": "apple-music",
+      "appleId": "pl.e50ccee7318043eaaf8e8e28a2a55114",
+      "title": "2000s Hits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/1c/3b/cd/1c3bcdcf-a42c-f453-8f46-634ea85d6457/4a1b0fae-64f7-4d30-8764-e1e1325ed079.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/2000s-hits-essentials/pl.e50ccee7318043eaaf8e8e28a2a55114",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 29,
+      "id": "apple:pl.a3f7a612412545759582b0c9ac082a0d",
+      "provider": "apple-music",
+      "appleId": "pl.a3f7a612412545759582b0c9ac082a0d",
+      "title": "Children’s Music in Russian Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/2f/3d/78/2f3d78a9-3ed7-79e9-db73-530f00bba2c6/e0db73a8-3239-4741-adb4-d9734b26bd0a.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/childrens-music-in-russian-essentials/pl.a3f7a612412545759582b0c9ac082a0d",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 30,
+      "id": "apple:pl.9200aa618dc24867b2aa7f00466fd404",
+      "provider": "apple-music",
+      "appleId": "pl.9200aa618dc24867b2aa7f00466fd404",
+      "title": "Eminem Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/53/6b/bf/536bbff9-a99a-992b-b89e-ee17c34300ea/mzl.qtabxeoc.jpg/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/eminem-essentials/pl.9200aa618dc24867b2aa7f00466fd404",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 31,
+      "id": "apple:pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
+      "provider": "apple-music",
+      "appleId": "pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
+      "title": "’90s Hits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/04/15/5a/04155ad9-1d3e-de9d-dc93-e0a48b147d8a/0c57ac7b-73c4-4c07-a2ea-3e7eff58f4d5.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/90s-hits-essentials/pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 32,
+      "id": "apple:pl.b5e8dbe8a706496496e1292466839207",
+      "provider": "apple-music",
+      "appleId": "pl.b5e8dbe8a706496496e1292466839207",
+      "title": "Acoustic Chill",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/c5/51/38/c5513893-6092-3ab0-9a1d-e8e8001feeef/119b050f-feb9-472f-81ee-96fd6643fe9e.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/acoustic-chill/pl.b5e8dbe8a706496496e1292466839207",
+      "interests": [
+        "chill"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 33,
+      "id": "apple:pl.f54198ad42404535be13eabf3835fb22",
+      "provider": "apple-music",
+      "appleId": "pl.f54198ad42404535be13eabf3835fb22",
+      "title": "BEATstrumentals",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/9f/84/eb/9f84eb27-41eb-87e2-72fa-4cce2381884d/U0MtTVMtV1ctQkVBVHN0cnVtZW50YWxzLnBuZw.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/beatstrumentals/pl.f54198ad42404535be13eabf3835fb22",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 34,
+      "id": "apple:pl.4c62f568a0d64293a9c362037175c09b",
+      "provider": "apple-music",
+      "appleId": "pl.4c62f568a0d64293a9c362037175c09b",
+      "title": "Hip-Hop Workout",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b9/18/02/b9180250-a496-520c-70eb-6f01710b083d/U0MtTVMtV1ctSGlwLUhvcF9Xb3Jrb3V0LUFEQU1fSUQ9MTAwNDc4MTM5Ni5wbmc.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/hip-hop-workout/pl.4c62f568a0d64293a9c362037175c09b",
+      "interests": [
+        "hip-hop",
         "workout"
       ],
       "regions": [
@@ -581,13 +521,13 @@
       ]
     },
     {
-      "position": 39,
-      "id": "apple:pl.af4d982795c6472ea48579eb147cd726",
+      "position": 35,
+      "id": "apple:pl.1a73c8cf72b7472cb0723f83f66434a9",
       "provider": "apple-music",
-      "appleId": "pl.af4d982795c6472ea48579eb147cd726",
-      "title": "’80s Hits Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/17/10/9c/17109c78-a9f2-05bf-662d-3cd126e47458/82ff49a3-d0ce-497d-bd29-1be6b257f000.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/80s-hits-essentials/pl.af4d982795c6472ea48579eb147cd726",
+      "appleId": "pl.1a73c8cf72b7472cb0723f83f66434a9",
+      "title": "A Lo-Fi Christmas",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/90/94/71/90947183-7e0c-6b3a-acd4-0727db083143/793d1322-9556-469b-8a8c-a719c7000e8c.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/a-lo-fi-christmas/pl.1a73c8cf72b7472cb0723f83f66434a9",
       "interests": [
         "popular"
       ],
@@ -596,13 +536,13 @@
       ]
     },
     {
-      "position": 40,
-      "id": "apple:pl.7d5e4029dd9140ffbb5da5fda64b3f02",
+      "position": 36,
+      "id": "apple:pl.cc0486f6236d482da2362e5dcd6d9b3e",
       "provider": "apple-music",
-      "appleId": "pl.7d5e4029dd9140ffbb5da5fda64b3f02",
-      "title": "Evergreen",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/f0/44/89/f044891c-74f3-4a66-9751-3a74f78c62f6/67271c5b-6ae7-421a-878b-053572fcffa1.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/evergreen/pl.7d5e4029dd9140ffbb5da5fda64b3f02",
+      "appleId": "pl.cc0486f6236d482da2362e5dcd6d9b3e",
+      "title": "Pure Throwback",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/74/8f/36/748f36e4-0cd4-8ead-05c3-1374cdebe1ff/U0MtTVMtV1ctUHVyZV9UaHJvd2JhY2stQURBTV9JRD0xMzI3Nzk3NTcwLnBuZw.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/pure-throwback/pl.cc0486f6236d482da2362e5dcd6d9b3e",
       "interests": [
         "popular"
       ],
@@ -611,7 +551,7 @@
       ]
     },
     {
-      "position": 41,
+      "position": 37,
       "id": "apple:pl.53653ccd9e3e441e9b24d0c830e2c93d",
       "provider": "apple-music",
       "appleId": "pl.53653ccd9e3e441e9b24d0c830e2c93d",
@@ -626,13 +566,73 @@
       ]
     },
     {
-      "position": 42,
-      "id": "apple:pl.4705ab1ed97c4f4bb54f48940faf5623",
+      "position": 38,
+      "id": "apple:pl.a1ca2d1f2c9d4fd9aa6220b22b9967f8",
       "provider": "apple-music",
-      "appleId": "pl.4705ab1ed97c4f4bb54f48940faf5623",
-      "title": "Loops",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/8d/d9/88/8dd98848-e1e0-0f65-d8d3-82ce9b3fab38/U0MtTVMtV1ctTG9vcHMucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/loops/pl.4705ab1ed97c4f4bb54f48940faf5623",
+      "appleId": "pl.a1ca2d1f2c9d4fd9aa6220b22b9967f8",
+      "title": "LINKIN PARK Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/ba/91/04/ba91045f-f613-c7a2-e1da-3195779b40a0/ami-identity-640bb7a837fee9170cc487c37709e42e-2026-03-08T16-34-26.425Z_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/linkin-park-essentials/pl.a1ca2d1f2c9d4fd9aa6220b22b9967f8",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 39,
+      "id": "apple:pl.6e1153880b76490d82d77072cdf41725",
+      "provider": "apple-music",
+      "appleId": "pl.6e1153880b76490d82d77072cdf41725",
+      "title": "MobLand | Official Playlist",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/ytJnrDeq3jTUGXxRGDLRwA/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/lv/playlist/mobland-official-playlist/pl.6e1153880b76490d82d77072cdf41725",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 40,
+      "id": "apple:pl.d8848ee60b8b4b1680fcf3645242691c",
+      "provider": "apple-music",
+      "appleId": "pl.d8848ee60b8b4b1680fcf3645242691c",
+      "title": "Morning Coffee",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/b0/97/1c/b0971cd1-6116-d321-8005-c13eced5cc6b/71fe5893-c365-4fc6-ad54-bb3e1e67a066.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/morning-coffee/pl.d8848ee60b8b4b1680fcf3645242691c",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 41,
+      "id": "apple:pl.5c123668e1c24706b9d5968537901269",
+      "provider": "apple-music",
+      "appleId": "pl.5c123668e1c24706b9d5968537901269",
+      "title": "2010s Dance Party Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/74/dc/77/74dc777e-7f13-b270-33d2-da29bfbefa68/343ddfa0-e6e8-43ef-99a1-6ef84c870275.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/2010s-dance-party-essentials/pl.5c123668e1c24706b9d5968537901269",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 42,
+      "id": "apple:pl.6db5f7b47286460e9928d09d9ac0be69",
+      "provider": "apple-music",
+      "appleId": "pl.6db5f7b47286460e9928d09d9ac0be69",
+      "title": "Top Hits Run",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a2/fd/7b/a2fd7bc6-05ef-47f9-7c29-81244c68881a/contsched.gaoyqjgq.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/top-hits-run/pl.6db5f7b47286460e9928d09d9ac0be69",
       "interests": [
         "popular"
       ],
@@ -642,27 +642,12 @@
     },
     {
       "position": 43,
-      "id": "apple:pl.76d32f712e4a4bd28b15b6622b939553",
+      "id": "apple:pl.46bf6d7a51aa48b6a27b37267d293f7f",
       "provider": "apple-music",
-      "appleId": "pl.76d32f712e4a4bd28b15b6622b939553",
-      "title": "Afro House 2027",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/_G95yWcpPVsIFbrbQDXp1A/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/lv/playlist/afro-house-2027/pl.76d32f712e4a4bd28b15b6622b939553",
-      "interests": [
-        "electronic"
-      ],
-      "regions": [
-        "LV"
-      ]
-    },
-    {
-      "position": 44,
-      "id": "apple:pl.1c35ac10cfe848aaa19f68ebe62ea46e",
-      "provider": "apple-music",
-      "appleId": "pl.1c35ac10cfe848aaa19f68ebe62ea46e",
-      "title": "Bad Bunny Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/6c/92/d4/6c92d475-7be5-8b7a-a7d8-fdc3d937629e/mza_9478576998108878943.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/bad-bunny-essentials/pl.1c35ac10cfe848aaa19f68ebe62ea46e",
+      "appleId": "pl.46bf6d7a51aa48b6a27b37267d293f7f",
+      "title": "The Lounge",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/eb/4e/80/eb4e80d2-ee5d-211b-2663-c00243b1e149/U0MtTVMtV1ctVGhlX0xvdW5nZS1BREFNX0lEPTExMjQyMTIyODAucG5n.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/the-lounge/pl.46bf6d7a51aa48b6a27b37267d293f7f",
       "interests": [
         "popular"
       ],
@@ -671,15 +656,30 @@
       ]
     },
     {
-      "position": 45,
-      "id": "apple:pl.3583ac20e5a6495389ab147b5850d05e",
+      "position": 44,
+      "id": "apple:pl.1a7fd42205674dd282d106f533f4bea6",
       "provider": "apple-music",
-      "appleId": "pl.3583ac20e5a6495389ab147b5850d05e",
-      "title": "2010s Russian Pop Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/bb/96/4b/bb964bdd-88f2-9572-d9f3-c7ec34808c08/9263ba1a-26cf-48e2-89ea-cff633b15c20.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/2010s-russian-pop-essentials/pl.3583ac20e5a6495389ab147b5850d05e",
+      "appleId": "pl.1a7fd42205674dd282d106f533f4bea6",
+      "title": "Classic Rock Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/0b/ca/8a/0bca8aff-bb5a-5845-040b-b274a09e2516/eb19a238-36fe-4f02-bbcb-2652b59e752e.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/classic-rock-essentials/pl.1a7fd42205674dd282d106f533f4bea6",
       "interests": [
-        "pop"
+        "rock"
+      ],
+      "regions": [
+        "LV"
+      ]
+    },
+    {
+      "position": 45,
+      "id": "apple:pl.6e7eb6c06bcd40ec982e24d6af0cd59a",
+      "provider": "apple-music",
+      "appleId": "pl.6e7eb6c06bcd40ec982e24d6af0cd59a",
+      "title": "Pure Yoga",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/08/6f/f5/086ff5ab-301d-965a-d277-ae09099b3f94/aeec5988-99f2-4a56-a6be-33ee88ba2915.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/pure-yoga/pl.6e7eb6c06bcd40ec982e24d6af0cd59a",
+      "interests": [
+        "popular"
       ],
       "regions": [
         "LV"
@@ -687,12 +687,12 @@
     },
     {
       "position": 46,
-      "id": "apple:pl.f7cab3abb2bd4beb86a2d5523aa3dd03",
+      "id": "apple:pl.7a75d4e444fb4b3583ec9d48a2b0eef6",
       "provider": "apple-music",
-      "appleId": "pl.f7cab3abb2bd4beb86a2d5523aa3dd03",
-      "title": "Good Vibes Ride",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/47/5e/8c/475e8c09-7d75-d786-840e-9ffe04ad6cff/contsched.ukjxadnp.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/good-vibes-ride/pl.f7cab3abb2bd4beb86a2d5523aa3dd03",
+      "appleId": "pl.7a75d4e444fb4b3583ec9d48a2b0eef6",
+      "title": "Drum ’n’ Bass",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a8/f4/0f/a8f40fc5-3f8f-068a-ede7-a6e71482886d/U0MtTVMtV1ctRHJ1bV9fX0Jhc3NfMjAyMC1BREFNX0lEPTExMDMzMTc1NzUucG5n.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/drum-n-bass/pl.7a75d4e444fb4b3583ec9d48a2b0eef6",
       "interests": [
         "popular"
       ],
@@ -702,14 +702,15 @@
     },
     {
       "position": 47,
-      "id": "apple:pl.22b3308452924e7aa49f3e9e9c2b732e",
+      "id": "apple:pl.2e69eda9c8af461e8924dfebbcdf9794",
       "provider": "apple-music",
-      "appleId": "pl.22b3308452924e7aa49f3e9e9c2b732e",
-      "title": "Billie Eilish: Chill",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/e1/f3/6a/e1f36a60-9897-162d-3697-7501eeafbc3b/a1d41336-49bd-4212-8787-57547ca3f87e_ami-identity-ef10a72d4764d04743b17fa13520b756-2024-04-08T15-24-54.609Z_cropped.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/billie-eilish-chill/pl.22b3308452924e7aa49f3e9e9c2b732e",
+      "appleId": "pl.2e69eda9c8af461e8924dfebbcdf9794",
+      "title": "Jazz House",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/54/38/04/543804ee-a0d4-fa98-ff0b-1d2ca79daa4c/86c52429-5bfb-437f-9c86-e5df59fba985.png/100x25cc.jpg",
+      "appleUrl": "https://music.apple.com/lv/playlist/jazz-house/pl.2e69eda9c8af461e8924dfebbcdf9794",
       "interests": [
-        "chill"
+        "jazz",
+        "electronic"
       ],
       "regions": [
         "LV"
@@ -717,12 +718,12 @@
     },
     {
       "position": 48,
-      "id": "apple:pl.41871eaa3ab940cc8c0c60a3f70cde98",
+      "id": "apple:pl.d7eb204cc2034c94886ddd9877f372cf",
       "provider": "apple-music",
-      "appleId": "pl.41871eaa3ab940cc8c0c60a3f70cde98",
-      "title": "Chilltronics",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/b2/08/0a/b2080a3e-3b0c-31e2-cfef-337c228a4ce6/U0MtTVMtV1ctQ2hpbGx0cm9uaWNzLnBuZw.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/chilltronics/pl.41871eaa3ab940cc8c0c60a3f70cde98",
+      "appleId": "pl.d7eb204cc2034c94886ddd9877f372cf",
+      "title": "Hope Was Born This Night",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/54/84/8e/54848eae-39eb-0ed0-c4bf-1d3ac6545324/f0686693-28a0-49ad-a1b8-ef6801c0f994.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/hope-was-born-this-night/pl.d7eb204cc2034c94886ddd9877f372cf",
       "interests": [
         "popular"
       ],
@@ -732,12 +733,12 @@
     },
     {
       "position": 49,
-      "id": "apple:pl.e4d0cb54b9dd46648a06290ff1a90045",
+      "id": "apple:pl.c11cc10bbcad44a8842f7d9567634647",
       "provider": "apple-music",
-      "appleId": "pl.e4d0cb54b9dd46648a06290ff1a90045",
-      "title": "Sunkissed",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/82/f6/b3/82f6b39e-695f-4c67-4e21-5eb4c92d7b9e/U0MtTVMtV1ctU3Vua2lzc2VkLUFEQU1fSUQ9MTQ1NjY3MTAyMS5wbmc.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lv/playlist/sunkissed/pl.e4d0cb54b9dd46648a06290ff1a90045",
+      "appleId": "pl.c11cc10bbcad44a8842f7d9567634647",
+      "title": "ABBA Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/77/b2/e3/77b2e3f8-3af4-1928-f411-901705218d2d/mza_402627401905230864.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/abba-essentials/pl.c11cc10bbcad44a8842f7d9567634647",
       "interests": [
         "popular"
       ],
@@ -747,14 +748,14 @@
     },
     {
       "position": 50,
-      "id": "apple:pl.058cfe60e366454dbcf2bc94f150672b",
+      "id": "apple:pl.3aaf0879038242d1a5d2dc95986e6ba2",
       "provider": "apple-music",
-      "appleId": "pl.058cfe60e366454dbcf2bc94f150672b",
-      "title": "Medieval lofi",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/19FNNKxsedR1wNUzW4kupg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/lv/playlist/medieval-lofi/pl.058cfe60e366454dbcf2bc94f150672b",
+      "appleId": "pl.3aaf0879038242d1a5d2dc95986e6ba2",
+      "title": "Relax",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d1/38/ed/d138ed50-b0b0-71a4-38b8-2512ba9d76da/U0MtTVMtRlJBLUhhbW1vY2tfSGl0cy1BREFNX0lEPTEwMzc5NTg5MzQucG5n.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lv/playlist/relax/pl.3aaf0879038242d1a5d2dc95986e6ba2",
       "interests": [
-        "focus"
+        "chill"
       ],
       "regions": [
         "LV"
