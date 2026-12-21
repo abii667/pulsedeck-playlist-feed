@@ -1,23 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:17:30.174Z",
-  "changedCount": 19,
+  "generatedAt": "2026-12-21T15:22:45.254Z",
+  "changedCount": 23,
   "changes": [
     {
       "slug": "reggae-classics",
       "title": "Reggae Classics",
-      "previousSnapshotId": "public:e5dfee8a3eade0a817feb5bf3e5b6bd50b74e1b6",
-      "snapshotId": "public:5631e2a305eb8b3b3935d766a6dcd30f7ff0c651",
-      "added": 0,
-      "removed": 0,
-      "addedTracks": [],
-      "removedTracks": []
+      "previousSnapshotId": "public:5631e2a305eb8b3b3935d766a6dcd30f7ff0c651",
+      "snapshotId": "public:a7d65d623b7efd37a222cfa14e105467ef8b26fc",
+      "added": 1,
+      "removed": 1,
+      "addedTracks": [
+        {
+          "spotifyId": "7cfILJJHW9ZSkbM2ywLhiN",
+          "title": "Pressure Drop",
+          "artistNames": [
+            "Toots & The Maytals"
+          ]
+        }
+      ],
+      "removedTracks": [
+        {
+          "spotifyId": "0fg0dCPd2fCYoNPoZ40h7z",
+          "title": "I'm Still in Love",
+          "artistNames": [
+            "Alton Ellis"
+          ]
+        }
+      ]
     },
     {
       "slug": "all-out-80s",
       "title": "All Out 80s",
-      "previousSnapshotId": "public:0349c89167c6522cdad2e31953ddbf7d7beafbaf",
-      "snapshotId": "public:13e573dcb122b3b48cea73f7aaad83b07d73ad4c",
+      "previousSnapshotId": "public:13e573dcb122b3b48cea73f7aaad83b07d73ad4c",
+      "snapshotId": "public:b1e9ca28161847f39f9562e7c5a64c47ba7650e2",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
@@ -26,18 +42,34 @@
     {
       "slug": "all-out-90s",
       "title": "All Out 90s",
-      "previousSnapshotId": "public:ecd11d68896bc0fa7737a56d4eb6246d5063b245",
-      "snapshotId": "public:806778fb6ef24d410757d586a19d7cce44cb96f6",
-      "added": 0,
-      "removed": 0,
-      "addedTracks": [],
-      "removedTracks": []
+      "previousSnapshotId": "public:806778fb6ef24d410757d586a19d7cce44cb96f6",
+      "snapshotId": "public:b8a3853bb41521ddcdd2d15bea1bb50a756e498c",
+      "added": 1,
+      "removed": 1,
+      "addedTracks": [
+        {
+          "spotifyId": "4wtR6HB3XekEengMX17cpc",
+          "title": "Children",
+          "artistNames": [
+            "Robert Miles"
+          ]
+        }
+      ],
+      "removedTracks": [
+        {
+          "spotifyId": "0nnwn7LWHCAu09jfuH1xTA",
+          "title": "Slide",
+          "artistNames": [
+            "The Goo Goo Dolls"
+          ]
+        }
+      ]
     },
     {
       "slug": "all-out-2000s",
       "title": "All Out 2000s",
-      "previousSnapshotId": "public:7a4d26d3a04121b2c178bbfe3ebc494ddbdebaa1",
-      "snapshotId": "public:4045fdefe1dec30876aedc49354db222b66e6ea4",
+      "previousSnapshotId": "public:4045fdefe1dec30876aedc49354db222b66e6ea4",
+      "snapshotId": "public:6f000aeb3c39b7e8271b805227b37d8194fbc2ad",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
@@ -46,18 +78,46 @@
     {
       "slug": "chill-hits",
       "title": "Chill Hits",
-      "previousSnapshotId": "public:068ce22c3831b7f912284190c1e58453113c6419",
-      "snapshotId": "public:9f090556b333b54d409bdc8554cf2516991e63e2",
+      "previousSnapshotId": "public:9f090556b333b54d409bdc8554cf2516991e63e2",
+      "snapshotId": "public:24b68d6f188eb46525559bd9526a7e9c932e16a7",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
       "removedTracks": []
     },
     {
+      "slug": "lofi-beats",
+      "title": "lofi beats",
+      "previousSnapshotId": "public:4404c68246e9e2fd637275b39fae86f7a4b8888b",
+      "snapshotId": "public:fca381a042ceb551514d2999c6c29d38c99877ee",
+      "added": 0,
+      "removed": 0,
+      "addedTracks": [],
+      "removedTracks": []
+    },
+    {
+      "slug": "pop-rising",
+      "title": "Pop Rising",
+      "previousSnapshotId": "public:bf4c2b0105fac458be26b6b90ec2710a16d443be",
+      "snapshotId": "public:e0fd103af90d0725d1df39197bb3a7a205639e6e",
+      "added": 1,
+      "removed": 0,
+      "addedTracks": [
+        {
+          "spotifyId": "7atOpwxr1aIeRlyGEPNn0C",
+          "title": "Crazy For You",
+          "artistNames": [
+            "Lana Del Rey"
+          ]
+        }
+      ],
+      "removedTracks": []
+    },
+    {
       "slug": "beast-mode",
       "title": "Beast Mode",
-      "previousSnapshotId": "public:d50aa7ea6b4b1f9a3b6521d43b766452f052ea96",
-      "snapshotId": "public:5ee8c18400fe68298908deb507df6734b7bee1e6",
+      "previousSnapshotId": "public:5ee8c18400fe68298908deb507df6734b7bee1e6",
+      "snapshotId": "public:2c4f10fae550f265bc5077b95e74205577fa25f0",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
@@ -66,8 +126,8 @@
     {
       "slug": "jazz-classics",
       "title": "Jazz Classics",
-      "previousSnapshotId": "public:55c57ad9a4052acf0e76185ae4108ff5a271cc2d",
-      "snapshotId": "public:099d9de224f0a0baf32c3698b6dff4a229a02ed5",
+      "previousSnapshotId": "public:099d9de224f0a0baf32c3698b6dff4a229a02ed5",
+      "snapshotId": "public:6785557bb9fb6db79fa7a3c80a563c1b9452eee4",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
@@ -76,11 +136,42 @@
     {
       "slug": "gospel-mix",
       "title": "Gospel Mix",
-      "previousSnapshotId": "public:e2855214aafd52b6103764a31aeac53154f5139d",
-      "snapshotId": "public:7331db4db615df8ac686ac88657e3b4d75bbb0d6",
+      "previousSnapshotId": "public:7331db4db615df8ac686ac88657e3b4d75bbb0d6",
+      "snapshotId": "public:335b62c07787fd4da597ae542c22931fe28c55d8",
       "added": 4,
       "removed": 4,
       "addedTracks": [
+        {
+          "spotifyId": "2wCOp9VhoIk1FFb9InxzmJ",
+          "title": "Creo En Ti - En Vivo",
+          "artistNames": [
+            "Julio Melgar"
+          ]
+        },
+        {
+          "spotifyId": "5YoFuHLaQuFpcPOxrVI2Hr",
+          "title": "Quiero Conocer a Jesús (Yeshua) / Nuestro Dios (En Vivo)",
+          "artistNames": [
+            "Generación 12"
+          ]
+        },
+        {
+          "spotifyId": "2x5iWsDIxISCWgDNQb0xvY",
+          "title": "Vem Me Buscar - Ao Vivo",
+          "artistNames": [
+            "Jefferson & Suellen"
+          ]
+        },
+        {
+          "spotifyId": "0O358QfVCqB6oN2HP7abkg",
+          "title": "Reacende a Chama - Ao Vivo",
+          "artistNames": [
+            "Sued Silva",
+            "Todah Music"
+          ]
+        }
+      ],
+      "removedTracks": [
         {
           "spotifyId": "4vmPvQY7m6MC77mKDdJIkD",
           "title": "Sumérgeme",
@@ -96,10 +187,11 @@
           ]
         },
         {
-          "spotifyId": "3SSb1jUojmZLbml3S3f9bN",
-          "title": "Pode Morar Aqui",
+          "spotifyId": "0IHZgDHnehLfWTzMcR3szE",
+          "title": "Sobre As Águas",
           "artistNames": [
-            "Theo Rubia"
+            "Davi Sacer",
+            "Trazendo a Arca"
           ]
         },
         {
@@ -110,46 +202,23 @@
             "Todah Music"
           ]
         }
-      ],
-      "removedTracks": [
-        {
-          "spotifyId": "5CKbUv7zkOdf8X2602qgei",
-          "title": "Joy.",
-          "artistNames": [
-            "RAYE",
-            "Amma",
-            "Absolutely"
-          ]
-        },
-        {
-          "spotifyId": "0O358QfVCqB6oN2HP7abkg",
-          "title": "Reacende a Chama - Ao Vivo",
-          "artistNames": [
-            "Sued Silva",
-            "Todah Music"
-          ]
-        },
-        {
-          "spotifyId": "6G3dGuSua9xdGBSnVz18GZ",
-          "title": "Deus e Eu - Ao Vivo",
-          "artistNames": [
-            "Leandro Borges"
-          ]
-        },
-        {
-          "spotifyId": "7AA38Hs4o0EHdCiogPAuw3",
-          "title": "Faz Um Milagre Em Mim (Como Zaqueu, Eu Quero Subir) - Ao Vivo",
-          "artistNames": [
-            "Régis Danese"
-          ]
-        }
       ]
     },
     {
       "slug": "roman-catholic-hymns",
       "title": "Roman Catholic Hymns ",
-      "previousSnapshotId": "public:b329b9ad27d5b0bd36dd1662eaac729c45d2bc7f",
-      "snapshotId": "public:bf3fd66c70206544fad684172729c99d24002128",
+      "previousSnapshotId": "public:bf3fd66c70206544fad684172729c99d24002128",
+      "snapshotId": "public:f3f41488a3bdedb23e75c3d2828c50af51845d97",
+      "added": 0,
+      "removed": 0,
+      "addedTracks": [],
+      "removedTracks": []
+    },
+    {
+      "slug": "traditional-catholic-latin-chants",
+      "title": "Traditional Catholic Latin Chants",
+      "previousSnapshotId": "public:886f6a61d9ad99cef1c6d9e6f750c1908137c4a4",
+      "snapshotId": "public:742977d27a8e6f2d1acd5f1084a270c1c3a09dc8",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
@@ -158,18 +227,8 @@
     {
       "slug": "ethiopian-orthodox-kidase",
       "title": "Ethiopian Orthodox Kidase",
-      "previousSnapshotId": "public:6277f0f52817094f2d0df602075cef5592bf6707",
-      "snapshotId": "public:22b68786ba3b498433f56f624098cf9f04b8197d",
-      "added": 0,
-      "removed": 0,
-      "addedTracks": [],
-      "removedTracks": []
-    },
-    {
-      "slug": "ethiopian-gospel",
-      "title": "Amharic Mezmure (Ethiopian gospel songs) ",
-      "previousSnapshotId": "public:827cf0c55c99682530b4240728ad9435b6bb904b",
-      "snapshotId": "public:68bcbd15deca13ce7e41ef483f77da97e2367805",
+      "previousSnapshotId": "public:22b68786ba3b498433f56f624098cf9f04b8197d",
+      "snapshotId": "public:6277f0f52817094f2d0df602075cef5592bf6707",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
@@ -178,18 +237,8 @@
     {
       "slug": "ethiopian-jazz",
       "title": "ethiopian jazz",
-      "previousSnapshotId": "public:a2bd7714cccf22e84779ef3269c7b72ca902b5fc",
-      "snapshotId": "public:767fc7bddb6335ffb8182c0726773fa8b07f48d8",
-      "added": 0,
-      "removed": 0,
-      "addedTracks": [],
-      "removedTracks": []
-    },
-    {
-      "slug": "eritrean-music",
-      "title": "Eritrean music 🇪🇷🇪🇷🇪🇷",
-      "previousSnapshotId": "public:54e4082fe2fbe14d1edfac0c5b1113111b0a5b9f",
-      "snapshotId": "public:d6184b6a0ebd0d40b90776b5e4bd2bc44e4fc0cc",
+      "previousSnapshotId": "public:767fc7bddb6335ffb8182c0726773fa8b07f48d8",
+      "snapshotId": "public:d3e392c7734ea86449d268480d0993e7694fae3d",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
@@ -198,8 +247,8 @@
     {
       "slug": "eritrean-classics",
       "title": "Eritrean Classics",
-      "previousSnapshotId": "public:c0988d4abb71df850441a43a84bc92c0910f07fa",
-      "snapshotId": "public:5200fa8e7ece3c17acd89158a746602f77f1685a",
+      "previousSnapshotId": "public:5200fa8e7ece3c17acd89158a746602f77f1685a",
+      "snapshotId": "public:c0988d4abb71df850441a43a84bc92c0910f07fa",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
@@ -208,8 +257,8 @@
     {
       "slug": "ethiopian-orthodox-mezmur-expanded",
       "title": "Ethiopian Orthodox Mezmur የኢትዮጵያ ኦርቶዶክስ መዝሙር",
-      "previousSnapshotId": "public:0d237af8a4b88b5135a2728d8fc96f3f2e1be037",
-      "snapshotId": "public:64d7e915ddfc4ef46be56362ef1240d2eb0b9ae6",
+      "previousSnapshotId": "public:64d7e915ddfc4ef46be56362ef1240d2eb0b9ae6",
+      "snapshotId": "public:b62c71528e1bd3746eb9992053a0e76da9634a20",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
@@ -218,8 +267,8 @@
     {
       "slug": "ethiopian-kidase-expanded",
       "title": "kidase | ቅዳሴ",
-      "previousSnapshotId": "public:c830c7e00027df19fe785409143b994099f6c8e1",
-      "snapshotId": "public:118bab1836e8f98e524acdc12649121d73f31055",
+      "previousSnapshotId": "public:118bab1836e8f98e524acdc12649121d73f31055",
+      "snapshotId": "public:7a52428b41a77cee0bb89dac5a4f7544e416e8fb",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
@@ -228,8 +277,82 @@
     {
       "slug": "amharic-gospel-songs",
       "title": "Amharic Gospel Songs  መዝሙር (MeZMuR)",
-      "previousSnapshotId": "public:3152c92a474018557a89f4e666aa9e88e47da385",
-      "snapshotId": "public:85afd81162d08b9544b48b25c2fb3b123c7a979d",
+      "previousSnapshotId": "public:85afd81162d08b9544b48b25c2fb3b123c7a979d",
+      "snapshotId": "public:3152c92a474018557a89f4e666aa9e88e47da385",
+      "added": 0,
+      "removed": 0,
+      "addedTracks": [],
+      "removedTracks": []
+    },
+    {
+      "slug": "j-pop-hits",
+      "title": "J-Pop Hits",
+      "previousSnapshotId": "public:1f8c38ae41c26e8fb0b55c1fb74c83600cb0e180",
+      "snapshotId": "public:c01e797ca2f2d1b7361bf77e40be1da9a4b647f3",
+      "added": 3,
+      "removed": 3,
+      "addedTracks": [
+        {
+          "spotifyId": "6YRbYPBqvwosSDIak2jkS7",
+          "title": "春が灯り - When Spring Glows",
+          "artistNames": [
+            "Kenshi Yonezu"
+          ]
+        },
+        {
+          "spotifyId": "4Obzjubi0jNVMGQywDCR3l",
+          "title": "Dispel",
+          "artistNames": [
+            "Hitsujibungaku"
+          ]
+        },
+        {
+          "spotifyId": "2XZ9DAIxYZJjLBesJMxugt",
+          "title": "Morning Acid Rain",
+          "artistNames": [
+            "HOME"
+          ]
+        }
+      ],
+      "removedTracks": [
+        {
+          "spotifyId": "4b4rwXmVgXV8AnVZRJPt32",
+          "title": "IRANAI",
+          "artistNames": [
+            "sakanaction"
+          ]
+        },
+        {
+          "spotifyId": "5Zgu2pFwTgpTzMdyjNpII1",
+          "title": "KILLERMOON",
+          "artistNames": [
+            "NOMELON NOLEMON"
+          ]
+        },
+        {
+          "spotifyId": "33o1EmM0XxpktRAAwfo92C",
+          "title": "リコンティニュー",
+          "artistNames": [
+            "RETRORIRON"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "puerto-rico-top-50",
+      "title": "Top 50 - Puerto Rico",
+      "previousSnapshotId": "public:35dfbb285269b4ade84ca416a45ac3b952604a2d",
+      "snapshotId": "public:ba1be9ce1e9c9ff3a162a4275dc522816458a2ac",
+      "added": 0,
+      "removed": 0,
+      "addedTracks": [],
+      "removedTracks": []
+    },
+    {
+      "slug": "puerto-rico-top-hits",
+      "title": "Top 50 Puerto Rico 🇵🇷 2024",
+      "previousSnapshotId": "public:5ef34b9e39693372e5fdf293dc66b60722ddb11f",
+      "snapshotId": "public:4993309c361f5e0326ae37d58eb6eb00a5b91b5c",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
@@ -238,18 +361,28 @@
     {
       "slug": "pakistan-top-songs",
       "title": "Top 50 Pakistan Songs 💚 New Pakistani Songs 2026",
-      "previousSnapshotId": "public:b65922fc29de6e0d53c154faaf503dd085fe26d4",
-      "snapshotId": "public:0fc864c7183c83d30cf6df248f2b41f2ad292dd3",
-      "added": 0,
+      "previousSnapshotId": "public:0fc864c7183c83d30cf6df248f2b41f2ad292dd3",
+      "snapshotId": "public:2aacd4f7cf4611c0f67fbf94e36be8d9792dc200",
+      "added": 1,
       "removed": 0,
-      "addedTracks": [],
+      "addedTracks": [
+        {
+          "spotifyId": "2Hg73499AOqlGNPwpZF0wX",
+          "title": "Ishqa (From \"Dar-E-Nijaat\")",
+          "artistNames": [
+            "Naveed Nashad",
+            "Osaf Fateh Ali Khan",
+            "Nabeel Shaukat Ali"
+          ]
+        }
+      ],
       "removedTracks": []
     },
     {
       "slug": "pakistan-trending",
       "title": "Trending 50 - Pakistan",
-      "previousSnapshotId": "public:cd63435acd0b106f88adb9cc991cb7dd59333f0d",
-      "snapshotId": "public:56bbf8a92051502efd9e5f8dcf2c170e6ddf9397",
+      "previousSnapshotId": "public:56bbf8a92051502efd9e5f8dcf2c170e6ddf9397",
+      "snapshotId": "public:cd63435acd0b106f88adb9cc991cb7dd59333f0d",
       "added": 0,
       "removed": 0,
       "addedTracks": [],
