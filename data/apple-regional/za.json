@@ -4,7 +4,7 @@
   "region": "ZA",
   "regionName": "South Africa",
   "sourceUrl": "https://rss.marketingtools.apple.com/api/v2/za/music/most-played/50/playlists.json",
-  "updatedAt": "2026-12-23T13:52:44.000Z",
+  "updatedAt": "2026-12-24T13:56:42.000Z",
   "stale": false,
   "playlistCount": 50,
   "playlists": [
@@ -25,6 +25,21 @@
     },
     {
       "position": 2,
+      "id": "apple:pl.6ea68024aeae49ca9e81eaac6ef929cf",
+      "provider": "apple-music",
+      "appleId": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
+      "title": "Christmas Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/ad/b1/f0adb14f-d581-6d95-62e6-0fd84a0c96b8/57a96970-255e-4ff3-be97-702d0a64dd05.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/christmas-hits/pl.6ea68024aeae49ca9e81eaac6ef929cf",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 3,
       "id": "apple:pl.1b3f12458535471d97fc6891a7487b07",
       "provider": "apple-music",
       "appleId": "pl.1b3f12458535471d97fc6891a7487b07",
@@ -39,28 +54,13 @@
       ]
     },
     {
-      "position": 3,
+      "position": 4,
       "id": "apple:pl.16d6125286454f17b9bb5610e4ab7e55",
       "provider": "apple-music",
       "appleId": "pl.16d6125286454f17b9bb5610e4ab7e55",
       "title": "Mzansi Hits",
       "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/82/5f/a6/825fa69b-800d-bdf8-d95d-4b77643b3aac/b004ce75-eefa-4a10-95ac-202bf8c3d091.png/1200x1200bb.jpg?l=en-GB",
       "appleUrl": "https://music.apple.com/za/playlist/mzansi-hits/pl.16d6125286454f17b9bb5610e4ab7e55",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 4,
-      "id": "apple:pl.6ea68024aeae49ca9e81eaac6ef929cf",
-      "provider": "apple-music",
-      "appleId": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
-      "title": "Christmas Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/ad/b1/f0adb14f-d581-6d95-62e6-0fd84a0c96b8/57a96970-255e-4ff3-be97-702d0a64dd05.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/christmas-hits/pl.6ea68024aeae49ca9e81eaac6ef929cf",
       "interests": [
         "popular"
       ],
@@ -85,21 +85,6 @@
     },
     {
       "position": 6,
-      "id": "apple:pl.d53562a8140e48169fb85dcebe61b1b0",
-      "provider": "apple-music",
-      "appleId": "pl.d53562a8140e48169fb85dcebe61b1b0",
-      "title": "Afrikaanse Treffers",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ef/7e/e8/ef7ee846-078a-c389-cce0-f964cb80b250/U0MtTVMtWkFGLUFmcmlrYWFucy1UaGVfQV9MaXN0LUFkYW1fSUQ9MTA1MTYwODA2Ny5wbmc.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/afrikaanse-treffers/pl.d53562a8140e48169fb85dcebe61b1b0",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 7,
       "id": "apple:pl.8331724dbff7470b998d3f3efb4f151f",
       "provider": "apple-music",
       "appleId": "pl.8331724dbff7470b998d3f3efb4f151f",
@@ -108,6 +93,21 @@
       "appleUrl": "https://music.apple.com/za/playlist/mzansi-gospel/pl.8331724dbff7470b998d3f3efb4f151f",
       "interests": [
         "gospel"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 7,
+      "id": "apple:pl.d53562a8140e48169fb85dcebe61b1b0",
+      "provider": "apple-music",
+      "appleId": "pl.d53562a8140e48169fb85dcebe61b1b0",
+      "title": "Afrikaanse Treffers",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ef/7e/e8/ef7ee846-078a-c389-cce0-f964cb80b250/U0MtTVMtWkFGLUFmcmlrYWFucy1UaGVfQV9MaXN0LUFkYW1fSUQ9MTA1MTYwODA2Ny5wbmc.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/afrikaanse-treffers/pl.d53562a8140e48169fb85dcebe61b1b0",
+      "interests": [
+        "popular"
       ],
       "regions": [
         "ZA"
@@ -190,36 +190,6 @@
     },
     {
       "position": 13,
-      "id": "apple:pl.c2e16e6725004febaa6791eba249bdcf",
-      "provider": "apple-music",
-      "appleId": "pl.c2e16e6725004febaa6791eba249bdcf",
-      "title": "Mzansi House",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/cf/a6/ba/cfa6ba32-015b-24bc-d703-d556ed79838e/U0MtTVMtV1ctTXphbmlfSG91c2UucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/mzansi-house/pl.c2e16e6725004febaa6791eba249bdcf",
-      "interests": [
-        "electronic"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 14,
-      "id": "apple:pl.2430140565c74405ad167927df83e3a8",
-      "provider": "apple-music",
-      "appleId": "pl.2430140565c74405ad167927df83e3a8",
-      "title": "3-Step Groove",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6f/9a/81/6f9a818a-b0e4-9c1e-2379-94c8f68c96d8/ac3b2413-f4d4-4f99-b3ae-6fe3bad6b147.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/3-step-groove/pl.2430140565c74405ad167927df83e3a8",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 15,
       "id": "apple:pl.555d2517e84b4ae38e999af41f389125",
       "provider": "apple-music",
       "appleId": "pl.555d2517e84b4ae38e999af41f389125",
@@ -234,13 +204,43 @@
       ]
     },
     {
-      "position": 16,
-      "id": "apple:pl.af4d982795c6472ea48579eb147cd726",
+      "position": 14,
+      "id": "apple:pl.c2e16e6725004febaa6791eba249bdcf",
       "provider": "apple-music",
-      "appleId": "pl.af4d982795c6472ea48579eb147cd726",
-      "title": "’80s Hits Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/17/10/9c/17109c78-a9f2-05bf-662d-3cd126e47458/82ff49a3-d0ce-497d-bd29-1be6b257f000.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/80s-hits-essentials/pl.af4d982795c6472ea48579eb147cd726",
+      "appleId": "pl.c2e16e6725004febaa6791eba249bdcf",
+      "title": "Mzansi House",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/cf/a6/ba/cfa6ba32-015b-24bc-d703-d556ed79838e/U0MtTVMtV1ctTXphbmlfSG91c2UucG5n.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/mzansi-house/pl.c2e16e6725004febaa6791eba249bdcf",
+      "interests": [
+        "electronic"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 15,
+      "id": "apple:pl.2430140565c74405ad167927df83e3a8",
+      "provider": "apple-music",
+      "appleId": "pl.2430140565c74405ad167927df83e3a8",
+      "title": "3-Step Groove",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6f/9a/81/6f9a818a-b0e4-9c1e-2379-94c8f68c96d8/ac3b2413-f4d4-4f99-b3ae-6fe3bad6b147.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/3-step-groove/pl.2430140565c74405ad167927df83e3a8",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 16,
+      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "provider": "apple-music",
+      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "title": "Today’s Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/77/22/58/7722581b-7a2a-a7e8-a597-ae53774ede9c/7009f547-8d63-4230-bec4-2170955c148b.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb",
       "interests": [
         "popular"
       ],
@@ -250,12 +250,12 @@
     },
     {
       "position": 17,
-      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "id": "apple:pl.af4d982795c6472ea48579eb147cd726",
       "provider": "apple-music",
-      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "title": "Today’s Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/77/22/58/7722581b-7a2a-a7e8-a597-ae53774ede9c/7009f547-8d63-4230-bec4-2170955c148b.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "appleId": "pl.af4d982795c6472ea48579eb147cd726",
+      "title": "’80s Hits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/17/10/9c/17109c78-a9f2-05bf-662d-3cd126e47458/82ff49a3-d0ce-497d-bd29-1be6b257f000.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/80s-hits-essentials/pl.af4d982795c6472ea48579eb147cd726",
       "interests": [
         "popular"
       ],
@@ -280,21 +280,6 @@
     },
     {
       "position": 19,
-      "id": "apple:pl.c7787fd249f645eaa0f7d62aa794efec",
-      "provider": "apple-music",
-      "appleId": "pl.c7787fd249f645eaa0f7d62aa794efec",
-      "title": "Mzansi Soul",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/fd/2f/a4/fd2fa42c-9a39-0d05-c435-51235f933e96/U0MtTVMtWkFGLU16YW5zaV9Tb3VsLUFkYW1fSUQ9MTM1Mjc5MDU1My5wbmc.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/mzansi-soul/pl.c7787fd249f645eaa0f7d62aa794efec",
-      "interests": [
-        "soul"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 20,
       "id": "apple:pl.b7ae3e0a28e84c5c96c4284b6a6c70af",
       "provider": "apple-music",
       "appleId": "pl.b7ae3e0a28e84c5c96c4284b6a6c70af",
@@ -303,6 +288,21 @@
       "appleUrl": "https://music.apple.com/za/playlist/r-b-now/pl.b7ae3e0a28e84c5c96c4284b6a6c70af",
       "interests": [
         "rnb"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 20,
+      "id": "apple:pl.c7787fd249f645eaa0f7d62aa794efec",
+      "provider": "apple-music",
+      "appleId": "pl.c7787fd249f645eaa0f7d62aa794efec",
+      "title": "Mzansi Soul",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/fd/2f/a4/fd2fa42c-9a39-0d05-c435-51235f933e96/U0MtTVMtWkFGLU16YW5zaV9Tb3VsLUFkYW1fSUQ9MTM1Mjc5MDU1My5wbmc.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/mzansi-soul/pl.c7787fd249f645eaa0f7d62aa794efec",
+      "interests": [
+        "soul"
       ],
       "regions": [
         "ZA"
@@ -326,36 +326,6 @@
     },
     {
       "position": 22,
-      "id": "apple:pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
-      "provider": "apple-music",
-      "appleId": "pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
-      "title": "Rap Life",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/5d/d4/65/5dd465e9-33a3-c363-ceeb-071538e65c9a/7dfb240f-de11-442a-9701-01105d0d4e1b.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/rap-life/pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
-      "interests": [
-        "hip-hop"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 23,
-      "id": "apple:pl.28397407efb24386ad02df00ddc70700",
-      "provider": "apple-music",
-      "appleId": "pl.28397407efb24386ad02df00ddc70700",
-      "title": "Deep House 2027",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/kAmJk0hGFV5FfgBQOxJRng/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/za/playlist/deep-house-2027/pl.28397407efb24386ad02df00ddc70700",
-      "interests": [
-        "electronic"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 24,
       "id": "apple:pl.17c161f2804e4273a9d7435d183a6678",
       "provider": "apple-music",
       "appleId": "pl.17c161f2804e4273a9d7435d183a6678",
@@ -370,7 +340,7 @@
       ]
     },
     {
-      "position": 25,
+      "position": 23,
       "id": "apple:pl.8b01b2cc85d54216ad2947e240b86d4a",
       "provider": "apple-music",
       "appleId": "pl.8b01b2cc85d54216ad2947e240b86d4a",
@@ -385,13 +355,43 @@
       ]
     },
     {
-      "position": 26,
+      "position": 24,
       "id": "apple:pl.b8afd0ec852542f785a5f7a4a9a80d6a",
       "provider": "apple-music",
       "appleId": "pl.b8afd0ec852542f785a5f7a4a9a80d6a",
       "title": "Drake Essentials",
       "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/1b/71/65/1b716513-b0c1-9c6b-45aa-cbb9198248cc/01607cf1-1d52-43d2-84ce-d6fc1f4a3475_ami-identity-7665599cc626d803af7956b3691905e7-2022-11-30T21-07-19.526Z_cropped.png/1200x1200bb.jpg?l=en-GB",
       "appleUrl": "https://music.apple.com/za/playlist/drake-essentials/pl.b8afd0ec852542f785a5f7a4a9a80d6a",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 25,
+      "id": "apple:pl.28397407efb24386ad02df00ddc70700",
+      "provider": "apple-music",
+      "appleId": "pl.28397407efb24386ad02df00ddc70700",
+      "title": "Deep House 2027",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/kAmJk0hGFV5FfgBQOxJRng/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/za/playlist/deep-house-2027/pl.28397407efb24386ad02df00ddc70700",
+      "interests": [
+        "electronic"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 26,
+      "id": "apple:pl.bb6bb02eeacb41c7868a2626fa20ab41",
+      "provider": "apple-music",
+      "appleId": "pl.bb6bb02eeacb41c7868a2626fa20ab41",
+      "title": "Kabza De Small: December Sounds",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/02/13/94/0213949a-5358-9ef7-8bf0-3db82c93eee5/f5f2dc14-f81e-4890-8e29-eedcb3d38e32.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/kabza-de-small-december-sounds/pl.bb6bb02eeacb41c7868a2626fa20ab41",
       "interests": [
         "popular"
       ],
@@ -431,14 +431,14 @@
     },
     {
       "position": 29,
-      "id": "apple:pl.bb6bb02eeacb41c7868a2626fa20ab41",
+      "id": "apple:pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
       "provider": "apple-music",
-      "appleId": "pl.bb6bb02eeacb41c7868a2626fa20ab41",
-      "title": "Kabza De Small: December Sounds",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/02/13/94/0213949a-5358-9ef7-8bf0-3db82c93eee5/f5f2dc14-f81e-4890-8e29-eedcb3d38e32.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/kabza-de-small-december-sounds/pl.bb6bb02eeacb41c7868a2626fa20ab41",
+      "appleId": "pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
+      "title": "Rap Life",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/5d/d4/65/5dd465e9-33a3-c363-ceeb-071538e65c9a/7dfb240f-de11-442a-9701-01105d0d4e1b.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/rap-life/pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
       "interests": [
-        "popular"
+        "hip-hop"
       ],
       "regions": [
         "ZA"
@@ -446,6 +446,36 @@
     },
     {
       "position": 30,
+      "id": "apple:pl.3c8320068bc845b0ab4b06bd3c2c4074",
+      "provider": "apple-music",
+      "appleId": "pl.3c8320068bc845b0ab4b06bd3c2c4074",
+      "title": "Amapiano Rewind",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/60/92/81/609281fe-dfb4-0768-1805-f5a997edc792/6b61ae22-7869-48e7-b010-cb76999beccb.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/amapiano-rewind/pl.3c8320068bc845b0ab4b06bd3c2c4074",
+      "interests": [
+        "amapiano"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 31,
+      "id": "apple:pl.40767611774f4d75a340e7627f3849b6",
+      "provider": "apple-music",
+      "appleId": "pl.40767611774f4d75a340e7627f3849b6",
+      "title": "Viral Amapiano",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e0/64/1c/e0641c1c-7d80-533b-3456-e0d47c5c4ee6/a5680eac-f3f2-4d5e-bea3-ed6510964694.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/viral-amapiano/pl.40767611774f4d75a340e7627f3849b6",
+      "interests": [
+        "amapiano"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 32,
       "id": "apple:pl.94f9e5e8ceea4b7b8a3263c8475e7f15",
       "provider": "apple-music",
       "appleId": "pl.94f9e5e8ceea4b7b8a3263c8475e7f15",
@@ -460,7 +490,37 @@
       ]
     },
     {
-      "position": 31,
+      "position": 33,
+      "id": "apple:pl.2c564272afd441c8830aa655514f8f2f",
+      "provider": "apple-music",
+      "appleId": "pl.2c564272afd441c8830aa655514f8f2f",
+      "title": "J. Cole’s The Fall-Off World Tour Set List",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/e0/cb/8d/e0cb8db4-8d56-cc92-cae6-ee8f09c3a3bb/ami-identity-253b8334df60cfdb9573dabcfa4820c4-2026-02-05T22-58-24.229Z_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/j-coles-the-fall-off-world-tour-set-list/pl.2c564272afd441c8830aa655514f8f2f",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 34,
+      "id": "apple:pl.bab07a26e51745ada6ef35d2a949c6d6",
+      "provider": "apple-music",
+      "appleId": "pl.bab07a26e51745ada6ef35d2a949c6d6",
+      "title": "Classic Christmas Carols",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/a8/cc/c8/a8ccc8ff-b1f1-1a59-0753-b00f0a9fae1e/cc600665-d34c-4f4b-88a6-c9b6af22ab2d.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/classic-christmas-carols/pl.bab07a26e51745ada6ef35d2a949c6d6",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 35,
       "id": "apple:pl.bd55c25265aa4de8b3fc3e0960751846",
       "provider": "apple-music",
       "appleId": "pl.bd55c25265aa4de8b3fc3e0960751846",
@@ -476,128 +536,7 @@
       ]
     },
     {
-      "position": 32,
-      "id": "apple:pl.40767611774f4d75a340e7627f3849b6",
-      "provider": "apple-music",
-      "appleId": "pl.40767611774f4d75a340e7627f3849b6",
-      "title": "Viral Amapiano",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e0/64/1c/e0641c1c-7d80-533b-3456-e0d47c5c4ee6/a5680eac-f3f2-4d5e-bea3-ed6510964694.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/viral-amapiano/pl.40767611774f4d75a340e7627f3849b6",
-      "interests": [
-        "amapiano"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 33,
-      "id": "apple:pl.3c8320068bc845b0ab4b06bd3c2c4074",
-      "provider": "apple-music",
-      "appleId": "pl.3c8320068bc845b0ab4b06bd3c2c4074",
-      "title": "Amapiano Rewind",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/60/92/81/609281fe-dfb4-0768-1805-f5a997edc792/6b61ae22-7869-48e7-b010-cb76999beccb.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/amapiano-rewind/pl.3c8320068bc845b0ab4b06bd3c2c4074",
-      "interests": [
-        "amapiano"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 34,
-      "id": "apple:pl.2c564272afd441c8830aa655514f8f2f",
-      "provider": "apple-music",
-      "appleId": "pl.2c564272afd441c8830aa655514f8f2f",
-      "title": "J. Cole’s The Fall-Off World Tour Set List",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/e0/cb/8d/e0cb8db4-8d56-cc92-cae6-ee8f09c3a3bb/ami-identity-253b8334df60cfdb9573dabcfa4820c4-2026-02-05T22-58-24.229Z_cropped.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/j-coles-the-fall-off-world-tour-set-list/pl.2c564272afd441c8830aa655514f8f2f",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 35,
-      "id": "apple:pl.87bb5b36a9bd49db8c975607452bfa2b",
-      "provider": "apple-music",
-      "appleId": "pl.87bb5b36a9bd49db8c975607452bfa2b",
-      "title": "Today’s Country",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/53/c0/94/53c09449-6408-3fda-68ac-9e36f6882851/165aee61-37b5-45d5-b313-788a63f9ffce.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/todays-country/pl.87bb5b36a9bd49db8c975607452bfa2b",
-      "interests": [
-        "country"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
       "position": 36,
-      "id": "apple:pl.dc349df19c6f410d874c197db63ecfed",
-      "provider": "apple-music",
-      "appleId": "pl.dc349df19c6f410d874c197db63ecfed",
-      "title": "Afrobeats Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/8b/5e/b6/8b5eb671-e426-ab43-43f4-d946589473c5/a389eadf-fc18-4913-b0b2-1a0274d181e2.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/afrobeats-hits/pl.dc349df19c6f410d874c197db63ecfed",
-      "interests": [
-        "afrobeats"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 37,
-      "id": "apple:pl.6bbcceacb5f245b4a66fa5b1ce88bc21",
-      "provider": "apple-music",
-      "appleId": "pl.6bbcceacb5f245b4a66fa5b1ce88bc21",
-      "title": "Afro House Nation",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/bf/ef/e3/bfefe38f-0244-f8e9-d582-3e474ed998af/4806254b-1b05-45c7-a1b5-01254dc24e92.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/afro-house-nation/pl.6bbcceacb5f245b4a66fa5b1ce88bc21",
-      "interests": [
-        "electronic"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 38,
-      "id": "apple:pl.4fe671d3bd994738ace5ae974daebc10",
-      "provider": "apple-music",
-      "appleId": "pl.4fe671d3bd994738ace5ae974daebc10",
-      "title": "Happy Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bc/44/c0/bc44c09a-3239-a82a-4d82-9b9cf7947bcb/U0MtTVMtV1ctSGFwcHlfSGl0cy1BREFNX0lEPTExMjQ1ODEzMTAucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/happy-hits/pl.4fe671d3bd994738ace5ae974daebc10",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 39,
-      "id": "apple:pl.674abcd261d04582b58d6388394cd047",
-      "provider": "apple-music",
-      "appleId": "pl.674abcd261d04582b58d6388394cd047",
-      "title": "Hip-Hop/R&B Throwback",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f3/ff/37/f3ff3768-3089-ae2f-f5d1-c89599b84313/U0MtTVMtV1ctSGlwLUhvcF9SX0JfVGhyb3diYWNrLUFEQU1fSUQ9MTExMjk3MjQzMC5wbmc.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/hip-hop-r-b-throwback/pl.674abcd261d04582b58d6388394cd047",
-      "interests": [
-        "hip-hop",
-        "rnb"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 40,
       "id": "apple:pl.8a3ef40cc96e4e67b48e1f744bcf06e0",
       "provider": "apple-music",
       "appleId": "pl.8a3ef40cc96e4e67b48e1f744bcf06e0",
@@ -612,22 +551,7 @@
       ]
     },
     {
-      "position": 41,
-      "id": "apple:pl.1d2cdde3435644b4ba24c5d622a6213e",
-      "provider": "apple-music",
-      "appleId": "pl.1d2cdde3435644b4ba24c5d622a6213e",
-      "title": "Black Coffee Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/44/f6/aa/44f6aa91-d7ea-94ef-8c6d-f0a9877d4d13/mza_15535292378130080680.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/black-coffee-essentials/pl.1d2cdde3435644b4ba24c5d622a6213e",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 42,
+      "position": 37,
       "id": "apple:pl.264822266b6944abbfd0dd3e3f1ec03f",
       "provider": "apple-music",
       "appleId": "pl.264822266b6944abbfd0dd3e3f1ec03f",
@@ -642,13 +566,58 @@
       ]
     },
     {
-      "position": 43,
-      "id": "apple:pl.2a07712c6f344fab84abc43530889cde",
+      "position": 38,
+      "id": "apple:pl.6bbcceacb5f245b4a66fa5b1ce88bc21",
       "provider": "apple-music",
-      "appleId": "pl.2a07712c6f344fab84abc43530889cde",
-      "title": "AKA Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/75/ea/60/75ea6012-99de-1407-68c8-d3b3a2214d3d/4faa79e3-ac94-4044-acf2-ef22f68bf933_file_cropped.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/aka-essentials/pl.2a07712c6f344fab84abc43530889cde",
+      "appleId": "pl.6bbcceacb5f245b4a66fa5b1ce88bc21",
+      "title": "Afro House Nation",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/bf/ef/e3/bfefe38f-0244-f8e9-d582-3e474ed998af/4806254b-1b05-45c7-a1b5-01254dc24e92.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/afro-house-nation/pl.6bbcceacb5f245b4a66fa5b1ce88bc21",
+      "interests": [
+        "electronic"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 39,
+      "id": "apple:pl.dc349df19c6f410d874c197db63ecfed",
+      "provider": "apple-music",
+      "appleId": "pl.dc349df19c6f410d874c197db63ecfed",
+      "title": "Afrobeats Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/8b/5e/b6/8b5eb671-e426-ab43-43f4-d946589473c5/a389eadf-fc18-4913-b0b2-1a0274d181e2.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/afrobeats-hits/pl.dc349df19c6f410d874c197db63ecfed",
+      "interests": [
+        "afrobeats"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 40,
+      "id": "apple:pl.87bb5b36a9bd49db8c975607452bfa2b",
+      "provider": "apple-music",
+      "appleId": "pl.87bb5b36a9bd49db8c975607452bfa2b",
+      "title": "Today’s Country",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/53/c0/94/53c09449-6408-3fda-68ac-9e36f6882851/165aee61-37b5-45d5-b313-788a63f9ffce.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/todays-country/pl.87bb5b36a9bd49db8c975607452bfa2b",
+      "interests": [
+        "country"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 41,
+      "id": "apple:pl.4fe671d3bd994738ace5ae974daebc10",
+      "provider": "apple-music",
+      "appleId": "pl.4fe671d3bd994738ace5ae974daebc10",
+      "title": "Happy Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bc/44/c0/bc44c09a-3239-a82a-4d82-9b9cf7947bcb/U0MtTVMtV1ctSGFwcHlfSGl0cy1BREFNX0lEPTExMjQ1ODEzMTAucG5n.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/happy-hits/pl.4fe671d3bd994738ace5ae974daebc10",
       "interests": [
         "popular"
       ],
@@ -657,22 +626,7 @@
       ]
     },
     {
-      "position": 44,
-      "id": "apple:pl.0a1215c1e34a48ea95f9300ee35daeb5",
-      "provider": "apple-music",
-      "appleId": "pl.0a1215c1e34a48ea95f9300ee35daeb5",
-      "title": "Sunday Gold",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/27/9e/e7/279ee79f-6733-7f8c-0c3c-5bdcb71ca441/7c987ac3-f9f3-44a0-b90f-5d9ca8ea0774.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/sunday-gold/pl.0a1215c1e34a48ea95f9300ee35daeb5",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "ZA"
-      ]
-    },
-    {
-      "position": 45,
+      "position": 42,
       "id": "apple:pl.596bc74bab694f1da1f8b388593934b4",
       "provider": "apple-music",
       "appleId": "pl.596bc74bab694f1da1f8b388593934b4",
@@ -687,7 +641,22 @@
       ]
     },
     {
-      "position": 46,
+      "position": 43,
+      "id": "apple:pl.631b0d9a158640249cc2ffa26e97105e",
+      "provider": "apple-music",
+      "appleId": "pl.631b0d9a158640249cc2ffa26e97105e",
+      "title": "Dis Kersfees 2026 🎄",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/9obyn0YySlpukEdMJzJX-w/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/za/playlist/dis-kersfees-2026/pl.631b0d9a158640249cc2ffa26e97105e",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 44,
       "id": "apple:pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
       "provider": "apple-music",
       "appleId": "pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
@@ -702,15 +671,46 @@
       ]
     },
     {
-      "position": 47,
-      "id": "apple:pl.de8029ff20874df4823f2ec20f1f2b71",
+      "position": 45,
+      "id": "apple:pl.2a07712c6f344fab84abc43530889cde",
       "provider": "apple-music",
-      "appleId": "pl.de8029ff20874df4823f2ec20f1f2b71",
-      "title": "Kelvin Momo Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/6f/8b/df/6f8bdfa0-e4ce-3fcb-9669-7608e7d2284d/0b31d039-81ad-4bcf-ae41-bc7ff699d5c9_file_cropped.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/kelvin-momo-essentials/pl.de8029ff20874df4823f2ec20f1f2b71",
+      "appleId": "pl.2a07712c6f344fab84abc43530889cde",
+      "title": "AKA Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/75/ea/60/75ea6012-99de-1407-68c8-d3b3a2214d3d/4faa79e3-ac94-4044-acf2-ef22f68bf933_file_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/aka-essentials/pl.2a07712c6f344fab84abc43530889cde",
       "interests": [
         "popular"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 46,
+      "id": "apple:pl.1d2cdde3435644b4ba24c5d622a6213e",
+      "provider": "apple-music",
+      "appleId": "pl.1d2cdde3435644b4ba24c5d622a6213e",
+      "title": "Black Coffee Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/44/f6/aa/44f6aa91-d7ea-94ef-8c6d-f0a9877d4d13/mza_15535292378130080680.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/black-coffee-essentials/pl.1d2cdde3435644b4ba24c5d622a6213e",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "ZA"
+      ]
+    },
+    {
+      "position": 47,
+      "id": "apple:pl.674abcd261d04582b58d6388394cd047",
+      "provider": "apple-music",
+      "appleId": "pl.674abcd261d04582b58d6388394cd047",
+      "title": "Hip-Hop/R&B Throwback",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f3/ff/37/f3ff3768-3089-ae2f-f5d1-c89599b84313/U0MtTVMtV1ctSGlwLUhvcF9SX0JfVGhyb3diYWNrLUFEQU1fSUQ9MTExMjk3MjQzMC5wbmc.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/hip-hop-r-b-throwback/pl.674abcd261d04582b58d6388394cd047",
+      "interests": [
+        "hip-hop",
+        "rnb"
       ],
       "regions": [
         "ZA"
@@ -733,14 +733,14 @@
     },
     {
       "position": 49,
-      "id": "apple:pl.fecfa8a26ea44ad581d4fe501892c8ff",
+      "id": "apple:pl.d7eb204cc2034c94886ddd9877f372cf",
       "provider": "apple-music",
-      "appleId": "pl.fecfa8a26ea44ad581d4fe501892c8ff",
-      "title": "Today’s Christian",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/74/65/d3/7465d3fe-abd1-7594-69d2-75eeba47fba0/U0MtTVMtV1ctVG9kYXlfc19DaHJpc3RpYW4tQURBTV9JRD0xMDA0Nzk2NzA3LnBuZw.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/todays-christian/pl.fecfa8a26ea44ad581d4fe501892c8ff",
+      "appleId": "pl.d7eb204cc2034c94886ddd9877f372cf",
+      "title": "Hope Was Born This Night",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/54/84/8e/54848eae-39eb-0ed0-c4bf-1d3ac6545324/f0686693-28a0-49ad-a1b8-ef6801c0f994.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/hope-was-born-this-night/pl.d7eb204cc2034c94886ddd9877f372cf",
       "interests": [
-        "gospel"
+        "popular"
       ],
       "regions": [
         "ZA"
@@ -748,12 +748,12 @@
     },
     {
       "position": 50,
-      "id": "apple:pl.725376c1e6b14915b7e27a919db39c52",
+      "id": "apple:pl.de8029ff20874df4823f2ec20f1f2b71",
       "provider": "apple-music",
-      "appleId": "pl.725376c1e6b14915b7e27a919db39c52",
-      "title": "Easy Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/df/5d/9f/df5d9fa9-6bfb-3206-e684-4d74fb0afe49/U0MtTVMtV1ctRWFzeV9IaXRzLUFEQU1fSUQ9MTIwOTgzMTMzNC5wbmc.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/za/playlist/easy-hits/pl.725376c1e6b14915b7e27a919db39c52",
+      "appleId": "pl.de8029ff20874df4823f2ec20f1f2b71",
+      "title": "Kelvin Momo Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/6f/8b/df/6f8bdfa0-e4ce-3fcb-9669-7608e7d2284d/0b31d039-81ad-4bcf-ae41-bc7ff699d5c9_file_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/za/playlist/kelvin-momo-essentials/pl.de8029ff20874df4823f2ec20f1f2b71",
       "interests": [
         "popular"
       ],
