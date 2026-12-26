@@ -7,8 +7,8 @@
   "country": "FI",
   "countryName": "Finland",
   "sourceUrl": "https://rss.marketingtools.apple.com/api/v2/fi/music/most-played/100/songs.json",
-  "updatedAt": "2026-12-25T13:56:32.000Z",
-  "checkedAt": "2026-12-25T13:47:34.124Z",
+  "updatedAt": "2026-12-26T13:13:00.000Z",
+  "checkedAt": "2026-12-26T13:04:09.525Z",
   "status": "fresh",
   "available": true,
   "official": true,
@@ -121,6 +121,31 @@
     },
     {
       "position": 5,
+      "id": "apple:171434594",
+      "provider": "apple-music",
+      "appleId": "171434594",
+      "title": "It's the Most Wonderful Time of the Year",
+      "artist": "Andy Williams",
+      "artistNames": [
+        "Andy Williams"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1963-10-14",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+      "sourceUrl": "https://music.apple.com/fi/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Christmas"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 6,
       "id": "apple:255615879",
       "provider": "apple-music",
       "appleId": "255615879",
@@ -146,59 +171,7 @@
       ]
     },
     {
-      "position": 6,
-      "id": "apple:171434594",
-      "provider": "apple-music",
-      "appleId": "171434594",
-      "title": "It's the Most Wonderful Time of the Year",
-      "artist": "Andy Williams",
-      "artistNames": [
-        "Andy Williams"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1963-10-14",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
-      "sourceUrl": "https://music.apple.com/fi/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Christmas"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
       "position": 7,
-      "id": "apple:337563698",
-      "provider": "apple-music",
-      "appleId": "337563698",
-      "title": "Tulkoon Joulu",
-      "artist": "Suvi Teräsniska",
-      "artistNames": [
-        "Suvi Teräsniska"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2009-11-06",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music/5a/80/bb/mzi.zfcoftgh.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/tulkoon-joulu/337563448?i=337563698",
-      "sourceUrl": "https://music.apple.com/fi/album/tulkoon-joulu/337563448?i=337563698",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music",
-        "Rock",
-        "Worldwide"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 8,
       "id": "apple:1440098017",
       "provider": "apple-music",
       "appleId": "1440098017",
@@ -223,7 +196,7 @@
       ]
     },
     {
-      "position": 9,
+      "position": 8,
       "id": "apple:1537216368",
       "provider": "apple-music",
       "appleId": "1537216368",
@@ -248,7 +221,7 @@
       ]
     },
     {
-      "position": 10,
+      "position": 9,
       "id": "apple:1444319982",
       "provider": "apple-music",
       "appleId": "1444319982",
@@ -266,6 +239,33 @@
       "genres": [
         "Christmas",
         "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 10,
+      "id": "apple:337563698",
+      "provider": "apple-music",
+      "appleId": "337563698",
+      "title": "Tulkoon Joulu",
+      "artist": "Suvi Teräsniska",
+      "artistNames": [
+        "Suvi Teräsniska"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2009-11-06",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music/5a/80/bb/mzi.zfcoftgh.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/tulkoon-joulu/337563448?i=337563698",
+      "sourceUrl": "https://music.apple.com/fi/album/tulkoon-joulu/337563448?i=337563698",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music",
+        "Rock",
+        "Worldwide"
       ],
       "country": "FI",
       "regions": [
@@ -354,25 +354,23 @@
     },
     {
       "position": 14,
-      "id": "apple:268486680",
+      "id": "apple:1445297300",
       "provider": "apple-music",
-      "appleId": "268486680",
-      "title": "Last Christmas (Pudding Mix)",
-      "artist": "Wham!",
+      "appleId": "1445297300",
+      "title": "Have Yourself a Merry Little Christmas",
+      "artist": "Sam Smith",
       "artistNames": [
-        "Wham!"
+        "Sam Smith"
       ],
       "albumTitle": "",
-      "releaseDate": "1986-07-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6e/c3/66/6ec3666f-7b4d-49b8-808f-9e40774443e3/mzi.ynkcpjdq.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/last-christmas-pudding-mix/268486282?i=268486680",
-      "sourceUrl": "https://music.apple.com/fi/album/last-christmas-pudding-mix/268486282?i=268486680",
+      "releaseDate": "2014-12-06",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d5/46/c9/d546c928-2888-1536-86f3-dd703ebfd92a/14UMGIM58946.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/have-yourself-a-merry-little-christmas/1445297020?i=1445297300",
+      "sourceUrl": "https://music.apple.com/fi/album/have-yourself-a-merry-little-christmas/1445297020?i=1445297300",
       "explicit": false,
       "genres": [
-        "Pop",
-        "Music",
-        "Dance",
-        "Alternative"
+        "Christmas",
+        "Music"
       ],
       "country": "FI",
       "regions": [
@@ -406,23 +404,25 @@
     },
     {
       "position": 16,
-      "id": "apple:52576042",
+      "id": "apple:268486680",
       "provider": "apple-music",
-      "appleId": "52576042",
-      "title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "artist": "The Pogues",
+      "appleId": "268486680",
+      "title": "Last Christmas (Pudding Mix)",
+      "artist": "Wham!",
       "artistNames": [
-        "The Pogues"
+        "Wham!"
       ],
       "albumTitle": "",
-      "releaseDate": "1987-11-23",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042",
-      "sourceUrl": "https://music.apple.com/fi/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042",
+      "releaseDate": "1986-07-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6e/c3/66/6ec3666f-7b4d-49b8-808f-9e40774443e3/mzi.ynkcpjdq.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/last-christmas-pudding-mix/268486282?i=268486680",
+      "sourceUrl": "https://music.apple.com/fi/album/last-christmas-pudding-mix/268486282?i=268486680",
       "explicit": false,
       "genres": [
-        "Christmas",
-        "Music"
+        "Pop",
+        "Music",
+        "Dance",
+        "Alternative"
       ],
       "country": "FI",
       "regions": [
@@ -431,31 +431,6 @@
     },
     {
       "position": 17,
-      "id": "apple:1445297300",
-      "provider": "apple-music",
-      "appleId": "1445297300",
-      "title": "Have Yourself a Merry Little Christmas",
-      "artist": "Sam Smith",
-      "artistNames": [
-        "Sam Smith"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2014-12-06",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d5/46/c9/d546c928-2888-1536-86f3-dd703ebfd92a/14UMGIM58946.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/have-yourself-a-merry-little-christmas/1445297020?i=1445297300",
-      "sourceUrl": "https://music.apple.com/fi/album/have-yourself-a-merry-little-christmas/1445297020?i=1445297300",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 18,
       "id": "apple:1358462132",
       "provider": "apple-music",
       "appleId": "1358462132",
@@ -480,24 +455,49 @@
       ]
     },
     {
-      "position": 19,
-      "id": "apple:1537659110",
+      "position": 18,
+      "id": "apple:1425235073",
       "provider": "apple-music",
-      "appleId": "1537659110",
-      "title": "My Only Wish (This Year)",
-      "artist": "Britney Spears",
+      "appleId": "1425235073",
+      "title": "White Christmas",
+      "artist": "Bing Crosby",
       "artistNames": [
-        "Britney Spears"
+        "Bing Crosby"
       ],
       "albumTitle": "",
-      "releaseDate": "2000-11-14",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/25/d8/c425d8ea-a2aa-6f19-f9d4-e19057957818/886448715719.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/my-only-wish-this-year/1537659108?i=1537659110",
-      "sourceUrl": "https://music.apple.com/fi/album/my-only-wish-this-year/1537659108?i=1537659110",
+      "releaseDate": "1945-12-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/05/d3/9f05d3bb-c85c-3d87-af68-a82129e86f1f/06UMGIM06377.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/white-christmas/1425234668?i=1425235073",
+      "sourceUrl": "https://music.apple.com/fi/album/white-christmas/1425234668?i=1425235073",
       "explicit": false,
       "genres": [
-        "Music",
-        "Christmas"
+        "Christmas",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 19,
+      "id": "apple:1309544023",
+      "provider": "apple-music",
+      "appleId": "1309544023",
+      "title": "Driving Home for Christmas",
+      "artist": "Chris Rea",
+      "artistNames": [
+        "Chris Rea"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1986-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/driving-home-for-christmas/1309541739?i=1309544023",
+      "sourceUrl": "https://music.apple.com/fi/album/driving-home-for-christmas/1309541739?i=1309544023",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
       ],
       "country": "FI",
       "regions": [
@@ -531,22 +531,22 @@
     },
     {
       "position": 21,
-      "id": "apple:1309544023",
+      "id": "apple:52576042",
       "provider": "apple-music",
-      "appleId": "1309544023",
-      "title": "Driving Home for Christmas",
-      "artist": "Chris Rea",
+      "appleId": "52576042",
+      "title": "Fairytale of New York (feat. Kirsty MacColl)",
+      "artist": "The Pogues",
       "artistNames": [
-        "Chris Rea"
+        "The Pogues"
       ],
       "albumTitle": "",
-      "releaseDate": "1986-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/driving-home-for-christmas/1309541739?i=1309544023",
-      "sourceUrl": "https://music.apple.com/fi/album/driving-home-for-christmas/1309541739?i=1309544023",
+      "releaseDate": "1987-11-23",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042",
+      "sourceUrl": "https://music.apple.com/fi/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042",
       "explicit": false,
       "genres": [
-        "Pop",
+        "Christmas",
         "Music"
       ],
       "country": "FI",
@@ -556,23 +556,23 @@
     },
     {
       "position": 22,
-      "id": "apple:1296455325",
+      "id": "apple:1537659110",
       "provider": "apple-music",
-      "appleId": "1296455325",
-      "title": "Hallelujah",
-      "artist": "Pentatonix",
+      "appleId": "1537659110",
+      "title": "My Only Wish (This Year)",
+      "artist": "Britney Spears",
       "artistNames": [
-        "Pentatonix"
+        "Britney Spears"
       ],
       "albumTitle": "",
-      "releaseDate": "2016-10-21",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/9c/87/209c87ba-7992-8062-0576-758c8550564a/886446670744.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/hallelujah/1296454740?i=1296455325",
-      "sourceUrl": "https://music.apple.com/fi/album/hallelujah/1296454740?i=1296455325",
+      "releaseDate": "2000-11-14",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/25/d8/c425d8ea-a2aa-6f19-f9d4-e19057957818/886448715719.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/my-only-wish-this-year/1537659108?i=1537659110",
+      "sourceUrl": "https://music.apple.com/fi/album/my-only-wish-this-year/1537659108?i=1537659110",
       "explicit": false,
       "genres": [
-        "Christmas",
-        "Music"
+        "Music",
+        "Christmas"
       ],
       "country": "FI",
       "regions": [
@@ -581,31 +581,6 @@
     },
     {
       "position": 23,
-      "id": "apple:1425235073",
-      "provider": "apple-music",
-      "appleId": "1425235073",
-      "title": "White Christmas",
-      "artist": "Bing Crosby",
-      "artistNames": [
-        "Bing Crosby"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1945-12-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/05/d3/9f05d3bb-c85c-3d87-af68-a82129e86f1f/06UMGIM06377.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/white-christmas/1425234668?i=1425235073",
-      "sourceUrl": "https://music.apple.com/fi/album/white-christmas/1425234668?i=1425235073",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 24,
       "id": "apple:1527742022",
       "provider": "apple-music",
       "appleId": "1527742022",
@@ -622,6 +597,31 @@
       "explicit": false,
       "genres": [
         "Rock",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 24,
+      "id": "apple:1296455325",
+      "provider": "apple-music",
+      "appleId": "1296455325",
+      "title": "Hallelujah",
+      "artist": "Pentatonix",
+      "artistNames": [
+        "Pentatonix"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2016-10-21",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/9c/87/209c87ba-7992-8062-0576-758c8550564a/886446670744.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/hallelujah/1296454740?i=1296455325",
+      "sourceUrl": "https://music.apple.com/fi/album/hallelujah/1296454740?i=1296455325",
+      "explicit": false,
+      "genres": [
+        "Christmas",
         "Music"
       ],
       "country": "FI",
@@ -708,25 +708,24 @@
     },
     {
       "position": 28,
-      "id": "apple:709205410",
+      "id": "apple:6824618525",
       "provider": "apple-music",
-      "appleId": "709205410",
-      "title": "Tule Meille Jouluksi",
-      "artist": "Jenni Vartiainen",
+      "appleId": "6824618525",
+      "title": "Lucky Me",
+      "artist": "Isac Elliot & Mikael Gabriel",
       "artistNames": [
-        "Jenni Vartiainen"
+        "Isac Elliot & Mikael Gabriel"
       ],
       "albumTitle": "",
-      "releaseDate": "2013-10-04",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/2f/70/d2/2f70d277-e9c3-715d-a43d-17681f15492e/825646398478.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/tule-meille-jouluksi/709205157?i=709205410",
-      "sourceUrl": "https://music.apple.com/fi/album/tule-meille-jouluksi/709205157?i=709205410",
+      "releaseDate": "2026-11-06",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/72/3d/76723dda-5077-8c5e-b21c-d54eb3f35a00/1200220342075.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/lucky-me/6824618502?i=6824618525",
+      "sourceUrl": "https://music.apple.com/fi/album/lucky-me/6824618502?i=6824618525",
       "explicit": false,
       "genres": [
         "Pop",
         "Music",
-        "Worldwide",
-        "Rock"
+        "Hip-Hop/Rap"
       ],
       "country": "FI",
       "regions": [
@@ -735,22 +734,22 @@
     },
     {
       "position": 29,
-      "id": "apple:1779779328",
+      "id": "apple:6829634712",
       "provider": "apple-music",
-      "appleId": "1779779328",
-      "title": "Under the Tree (from “That Christmas”)",
-      "artist": "Ed Sheeran",
+      "appleId": "6829634712",
+      "title": "Linnut muuttaa pois",
+      "artist": "Pehmoaino",
       "artistNames": [
-        "Ed Sheeran"
+        "Pehmoaino"
       ],
       "albumTitle": "",
-      "releaseDate": "2024-11-26",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4f/aa/6f4faac6-0a1d-d683-a114-ca278aa281c4/5021732533715.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/under-the-tree-from-that-christmas/1779779327?i=1779779328",
-      "sourceUrl": "https://music.apple.com/fi/album/under-the-tree-from-that-christmas/1779779327?i=1779779328",
+      "releaseDate": "2026-11-20",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/48/e6/d548e69c-3a57-bcf3-a7da-c5fef9fbdfda/196874933671.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/linnut-muuttaa-pois/6829634708?i=6829634712",
+      "sourceUrl": "https://music.apple.com/fi/album/linnut-muuttaa-pois/6829634708?i=6829634712",
       "explicit": false,
       "genres": [
-        "Christmas",
+        "Pop",
         "Music"
       ],
       "country": "FI",
@@ -786,24 +785,23 @@
     },
     {
       "position": 31,
-      "id": "apple:475226446",
+      "id": "apple:1779779328",
       "provider": "apple-music",
-      "appleId": "475226446",
-      "title": "Rukous",
-      "artist": "Antti Tuisku",
+      "appleId": "1779779328",
+      "title": "Under the Tree (from “That Christmas”)",
+      "artist": "Ed Sheeran",
       "artistNames": [
-        "Antti Tuisku"
+        "Ed Sheeran"
       ],
       "albumTitle": "",
-      "releaseDate": "2011-10-31",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music/78/cf/69/mzi.ngxpxhoh.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/rukous/475226441?i=475226446",
-      "sourceUrl": "https://music.apple.com/fi/album/rukous/475226441?i=475226446",
+      "releaseDate": "2024-11-26",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4f/aa/6f4faac6-0a1d-d683-a114-ca278aa281c4/5021732533715.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/under-the-tree-from-that-christmas/1779779327?i=1779779328",
+      "sourceUrl": "https://music.apple.com/fi/album/under-the-tree-from-that-christmas/1779779327?i=1779779328",
       "explicit": false,
       "genres": [
-        "Pop",
-        "Music",
-        "Rock"
+        "Christmas",
+        "Music"
       ],
       "country": "FI",
       "regions": [
@@ -812,56 +810,6 @@
     },
     {
       "position": 32,
-      "id": "apple:1297250650",
-      "provider": "apple-music",
-      "appleId": "1297250650",
-      "title": "Valkea Joulu",
-      "artist": "Annikki Tähti",
-      "artistNames": [
-        "Annikki Tähti"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1957-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/valkea-joulu/1297250648?i=1297250650",
-      "sourceUrl": "https://music.apple.com/fi/album/valkea-joulu/1297250648?i=1297250650",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 33,
-      "id": "apple:1440953981",
-      "provider": "apple-music",
-      "appleId": "1440953981",
-      "title": "Wonderful Christmastime (Edited Version)",
-      "artist": "Paul McCartney",
-      "artistNames": [
-        "Paul McCartney"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1980-05-16",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/f9/32/7cf932a7-aa32-2532-6e1b-2ed16d930445/14CMGIM01195.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/wonderful-christmastime-edited-version/1440953750?i=1440953981",
-      "sourceUrl": "https://music.apple.com/fi/album/wonderful-christmastime-edited-version/1440953750?i=1440953981",
-      "explicit": false,
-      "genres": [
-        "Rock",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 34,
       "id": "apple:1749926433",
       "provider": "apple-music",
       "appleId": "1749926433",
@@ -886,7 +834,34 @@
       ]
     },
     {
-      "position": 35,
+      "position": 33,
+      "id": "apple:709205410",
+      "provider": "apple-music",
+      "appleId": "709205410",
+      "title": "Tule Meille Jouluksi",
+      "artist": "Jenni Vartiainen",
+      "artistNames": [
+        "Jenni Vartiainen"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2013-10-04",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/2f/70/d2/2f70d277-e9c3-715d-a43d-17681f15492e/825646398478.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/tule-meille-jouluksi/709205157?i=709205410",
+      "sourceUrl": "https://music.apple.com/fi/album/tule-meille-jouluksi/709205157?i=709205410",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music",
+        "Worldwide",
+        "Rock"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 34,
       "id": "apple:336037282",
       "provider": "apple-music",
       "appleId": "336037282",
@@ -912,7 +887,7 @@
       ]
     },
     {
-      "position": 36,
+      "position": 35,
       "id": "apple:425847943",
       "provider": "apple-music",
       "appleId": "425847943",
@@ -937,7 +912,83 @@
       ]
     },
     {
+      "position": 36,
+      "id": "apple:6812477273",
+      "provider": "apple-music",
+      "appleId": "6812477273",
+      "title": "Flower In A Hurricane",
+      "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+      "artistNames": [
+        "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-11-20",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/flower-in-a-hurricane/6812476961?i=6812477273",
+      "sourceUrl": "https://music.apple.com/fi/album/flower-in-a-hurricane/6812476961?i=6812477273",
+      "explicit": false,
+      "genres": [
+        "Alternative",
+        "Music",
+        "Pop"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
       "position": 37,
+      "id": "apple:1484999360",
+      "provider": "apple-music",
+      "appleId": "1484999360",
+      "title": "Step into Christmas",
+      "artist": "Elton John",
+      "artistNames": [
+        "Elton John"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1973-10-05",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/step-into-christmas/1484997755?i=1484999360",
+      "sourceUrl": "https://music.apple.com/fi/album/step-into-christmas/1484997755?i=1484999360",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 38,
+      "id": "apple:171434558",
+      "provider": "apple-music",
+      "appleId": "171434558",
+      "title": "Happy Holiday / The Holiday Season",
+      "artist": "Andy Williams",
+      "artistNames": [
+        "Andy Williams"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1963-10-14",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/happy-holiday-the-holiday-season/171434474?i=171434558",
+      "sourceUrl": "https://music.apple.com/fi/album/happy-holiday-the-holiday-season/171434474?i=171434558",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Christmas"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 39,
       "id": "apple:923608497",
       "provider": "apple-music",
       "appleId": "923608497",
@@ -962,7 +1013,109 @@
       ]
     },
     {
-      "position": 38,
+      "position": 40,
+      "id": "apple:475226446",
+      "provider": "apple-music",
+      "appleId": "475226446",
+      "title": "Rukous",
+      "artist": "Antti Tuisku",
+      "artistNames": [
+        "Antti Tuisku"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2011-10-31",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music/78/cf/69/mzi.ngxpxhoh.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/rukous/475226441?i=475226446",
+      "sourceUrl": "https://music.apple.com/fi/album/rukous/475226441?i=475226446",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music",
+        "Rock"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 41,
+      "id": "apple:1440953981",
+      "provider": "apple-music",
+      "appleId": "1440953981",
+      "title": "Wonderful Christmastime (Edited Version)",
+      "artist": "Paul McCartney",
+      "artistNames": [
+        "Paul McCartney"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1980-05-16",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/f9/32/7cf932a7-aa32-2532-6e1b-2ed16d930445/14CMGIM01195.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/wonderful-christmastime-edited-version/1440953750?i=1440953981",
+      "sourceUrl": "https://music.apple.com/fi/album/wonderful-christmastime-edited-version/1440953750?i=1440953981",
+      "explicit": false,
+      "genres": [
+        "Rock",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 42,
+      "id": "apple:1297250650",
+      "provider": "apple-music",
+      "appleId": "1297250650",
+      "title": "Valkea Joulu",
+      "artist": "Annikki Tähti",
+      "artistNames": [
+        "Annikki Tähti"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1957-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/valkea-joulu/1297250648?i=1297250650",
+      "sourceUrl": "https://music.apple.com/fi/album/valkea-joulu/1297250648?i=1297250650",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 43,
+      "id": "apple:336037344",
+      "provider": "apple-music",
+      "appleId": "336037344",
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "artistNames": [
+        "Darlene Love"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1963-11-22",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/christmas-baby-please-come-home/336036941?i=336037344",
+      "sourceUrl": "https://music.apple.com/fi/album/christmas-baby-please-come-home/336036941?i=336037344",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Christmas",
+        "Pop"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 44,
       "id": "apple:347010852",
       "provider": "apple-music",
       "appleId": "347010852",
@@ -989,32 +1142,7 @@
       ]
     },
     {
-      "position": 39,
-      "id": "apple:1484999360",
-      "provider": "apple-music",
-      "appleId": "1484999360",
-      "title": "Step into Christmas",
-      "artist": "Elton John",
-      "artistNames": [
-        "Elton John"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1973-10-05",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/step-into-christmas/1484997755?i=1484999360",
-      "sourceUrl": "https://music.apple.com/fi/album/step-into-christmas/1484997755?i=1484999360",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 40,
+      "position": 45,
       "id": "apple:1583785398",
       "provider": "apple-music",
       "appleId": "1583785398",
@@ -1039,20 +1167,71 @@
       ]
     },
     {
-      "position": 41,
-      "id": "apple:1297251375",
+      "position": 46,
+      "id": "apple:186748283",
       "provider": "apple-music",
-      "appleId": "1297251375",
-      "title": "Joulumaa",
-      "artist": "Katri Helena",
+      "appleId": "186748283",
+      "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
+      "artist": "Doris Day",
       "artistNames": [
-        "Katri Helena"
+        "Doris Day"
       ],
       "albumTitle": "",
-      "releaseDate": "1978-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/joulumaa/1297250648?i=1297251375",
-      "sourceUrl": "https://music.apple.com/fi/album/joulumaa/1297250648?i=1297251375",
+      "releaseDate": "1949-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/fb/0a/mzi.xfsqwzrx.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
+      "sourceUrl": "https://music.apple.com/fi/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Christmas"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 47,
+      "id": "apple:293005700",
+      "provider": "apple-music",
+      "appleId": "293005700",
+      "title": "Silver Bells (feat. Count Basie and His Big Band)",
+      "artist": "Tony Bennett",
+      "artistNames": [
+        "Tony Bennett"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2008-10-14",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8d/54/1a/8d541a44-47f5-699f-b615-8a835c378af2/888880804846.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/silver-bells-feat-count-basie-and-his-big-band/293005698?i=293005700",
+      "sourceUrl": "https://music.apple.com/fi/album/silver-bells-feat-count-basie-and-his-big-band/293005698?i=293005700",
+      "explicit": false,
+      "genres": [
+        "Christmas",
+        "Music",
+        "Jazz"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 48,
+      "id": "apple:1802742277",
+      "provider": "apple-music",
+      "appleId": "1802742277",
+      "title": "Christmas Every Day",
+      "artist": "Son Savage",
+      "artistNames": [
+        "Son Savage"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2023-12-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/83/0f/a6830f3d-b9d4-a221-ae24-65c24e70e80c/3617380970792_Cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/christmas-every-day/1802742276?i=1802742277",
+      "sourceUrl": "https://music.apple.com/fi/album/christmas-every-day/1802742276?i=1802742277",
       "explicit": false,
       "genres": [
         "Pop",
@@ -1064,7 +1243,32 @@
       ]
     },
     {
-      "position": 42,
+      "position": 49,
+      "id": "apple:676288368",
+      "provider": "apple-music",
+      "appleId": "676288368",
+      "title": "Blue Christmas",
+      "artist": "Elvis Presley",
+      "artistNames": [
+        "Elvis Presley"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1957-10-15",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/04/02/e0040287-bd23-a030-693b-c48d146de930/886444095303.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/blue-christmas/676288305?i=676288368",
+      "sourceUrl": "https://music.apple.com/fi/album/blue-christmas/676288305?i=676288368",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Christmas"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 50,
       "id": "apple:267122041",
       "provider": "apple-music",
       "appleId": "267122041",
@@ -1094,24 +1298,24 @@
       ]
     },
     {
-      "position": 43,
-      "id": "apple:186748283",
+      "position": 51,
+      "id": "apple:635815759",
       "provider": "apple-music",
-      "appleId": "186748283",
-      "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
-      "artist": "Doris Day",
+      "appleId": "635815759",
+      "title": "Please Come Home for Christmas",
+      "artist": "Eagles",
       "artistNames": [
-        "Doris Day"
+        "Eagles"
       ],
       "albumTitle": "",
-      "releaseDate": "1949-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/fb/0a/mzi.xfsqwzrx.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
-      "sourceUrl": "https://music.apple.com/fi/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
+      "releaseDate": "1978-11-27",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/please-come-home-for-christmas/635815754?i=635815759",
+      "sourceUrl": "https://music.apple.com/fi/album/please-come-home-for-christmas/635815754?i=635815759",
       "explicit": false,
       "genres": [
-        "Music",
-        "Christmas"
+        "Christmas",
+        "Music"
       ],
       "country": "FI",
       "regions": [
@@ -1119,7 +1323,32 @@
       ]
     },
     {
-      "position": 44,
+      "position": 52,
+      "id": "apple:1831874372",
+      "provider": "apple-music",
+      "appleId": "1831874372",
+      "title": "Frosty the Snowman (feat. The Puppini Sisters)",
+      "artist": "Michael Bublé",
+      "artistNames": [
+        "Michael Bublé"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2011-10-14",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/frosty-the-snowman-feat-the-puppini-sisters/1831874210?i=1831874372",
+      "sourceUrl": "https://music.apple.com/fi/album/frosty-the-snowman-feat-the-puppini-sisters/1831874210?i=1831874372",
+      "explicit": false,
+      "genres": [
+        "Christmas",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 53,
       "id": "apple:1774353844",
       "provider": "apple-music",
       "appleId": "1774353844",
@@ -1145,7 +1374,7 @@
       ]
     },
     {
-      "position": 45,
+      "position": 54,
       "id": "apple:1297251373",
       "provider": "apple-music",
       "appleId": "1297251373",
@@ -1170,23 +1399,23 @@
       ]
     },
     {
-      "position": 46,
-      "id": "apple:1802742277",
+      "position": 55,
+      "id": "apple:1749926250",
       "provider": "apple-music",
-      "appleId": "1802742277",
-      "title": "Christmas Every Day",
-      "artist": "Son Savage",
+      "appleId": "1749926250",
+      "title": "Someday At Christmas",
+      "artist": "Stevie Wonder",
       "artistNames": [
-        "Son Savage"
+        "Stevie Wonder"
       ],
       "albumTitle": "",
-      "releaseDate": "2023-12-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/83/0f/a6830f3d-b9d4-a221-ae24-65c24e70e80c/3617380970792_Cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/christmas-every-day/1802742276?i=1802742277",
-      "sourceUrl": "https://music.apple.com/fi/album/christmas-every-day/1802742276?i=1802742277",
+      "releaseDate": "1967-11-27",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/someday-at-christmas/1749926249?i=1749926250",
+      "sourceUrl": "https://music.apple.com/fi/album/someday-at-christmas/1749926249?i=1749926250",
       "explicit": false,
       "genres": [
-        "Pop",
+        "Christmas",
         "Music"
       ],
       "country": "FI",
@@ -1195,33 +1424,7 @@
       ]
     },
     {
-      "position": 47,
-      "id": "apple:336037344",
-      "provider": "apple-music",
-      "appleId": "336037344",
-      "title": "Christmas (Baby Please Come Home)",
-      "artist": "Darlene Love",
-      "artistNames": [
-        "Darlene Love"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1963-11-22",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/christmas-baby-please-come-home/336036941?i=336037344",
-      "sourceUrl": "https://music.apple.com/fi/album/christmas-baby-please-come-home/336036941?i=336037344",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Christmas",
-        "Pop"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 48,
+      "position": 56,
       "id": "apple:203887121",
       "provider": "apple-music",
       "appleId": "203887121",
@@ -1247,221 +1450,20 @@
       ]
     },
     {
-      "position": 49,
-      "id": "apple:171434558",
-      "provider": "apple-music",
-      "appleId": "171434558",
-      "title": "Happy Holiday / The Holiday Season",
-      "artist": "Andy Williams",
-      "artistNames": [
-        "Andy Williams"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1963-10-14",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/happy-holiday-the-holiday-season/171434474?i=171434558",
-      "sourceUrl": "https://music.apple.com/fi/album/happy-holiday-the-holiday-season/171434474?i=171434558",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Christmas"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 50,
-      "id": "apple:1297251374",
-      "provider": "apple-music",
-      "appleId": "1297251374",
-      "title": "Tule Joulu Kultainen",
-      "artist": "Arja Koriseva",
-      "artistNames": [
-        "Arja Koriseva"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1991-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/tule-joulu-kultainen/1297250648?i=1297251374",
-      "sourceUrl": "https://music.apple.com/fi/album/tule-joulu-kultainen/1297250648?i=1297251374",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 51,
-      "id": "apple:6781461599",
-      "provider": "apple-music",
-      "appleId": "6781461599",
-      "title": "Thank God It's Christmas",
-      "artist": "Queen",
-      "artistNames": [
-        "Queen"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1984-02-27",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/38/5c/34385cb8-81bf-5c7f-993d-103bcf4a7cfa/602527717661.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/thank-god-its-christmas/6781461206?i=6781461599",
-      "sourceUrl": "https://music.apple.com/fi/album/thank-god-its-christmas/6781461206?i=6781461599",
-      "explicit": false,
-      "genres": [
-        "Rock",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 52,
-      "id": "apple:635815759",
-      "provider": "apple-music",
-      "appleId": "635815759",
-      "title": "Please Come Home for Christmas",
-      "artist": "Eagles",
-      "artistNames": [
-        "Eagles"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1978-11-27",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/please-come-home-for-christmas/635815754?i=635815759",
-      "sourceUrl": "https://music.apple.com/fi/album/please-come-home-for-christmas/635815754?i=635815759",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 53,
-      "id": "apple:1831874372",
-      "provider": "apple-music",
-      "appleId": "1831874372",
-      "title": "Frosty the Snowman (feat. The Puppini Sisters)",
-      "artist": "Michael Bublé",
-      "artistNames": [
-        "Michael Bublé"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2011-10-14",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/frosty-the-snowman-feat-the-puppini-sisters/1831874210?i=1831874372",
-      "sourceUrl": "https://music.apple.com/fi/album/frosty-the-snowman-feat-the-puppini-sisters/1831874210?i=1831874372",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 54,
-      "id": "apple:676288368",
-      "provider": "apple-music",
-      "appleId": "676288368",
-      "title": "Blue Christmas",
-      "artist": "Elvis Presley",
-      "artistNames": [
-        "Elvis Presley"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1957-10-15",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/04/02/e0040287-bd23-a030-693b-c48d146de930/886444095303.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/blue-christmas/676288305?i=676288368",
-      "sourceUrl": "https://music.apple.com/fi/album/blue-christmas/676288305?i=676288368",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Christmas"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 55,
-      "id": "apple:293005700",
-      "provider": "apple-music",
-      "appleId": "293005700",
-      "title": "Silver Bells (feat. Count Basie and His Big Band)",
-      "artist": "Tony Bennett",
-      "artistNames": [
-        "Tony Bennett"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2008-10-14",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8d/54/1a/8d541a44-47f5-699f-b615-8a835c378af2/888880804846.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/silver-bells-feat-count-basie-and-his-big-band/293005698?i=293005700",
-      "sourceUrl": "https://music.apple.com/fi/album/silver-bells-feat-count-basie-and-his-big-band/293005698?i=293005700",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music",
-        "Jazz"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 56,
-      "id": "apple:1778666198",
-      "provider": "apple-music",
-      "appleId": "1778666198",
-      "title": "Jingle Bells",
-      "artist": "Rajaton",
-      "artistNames": [
-        "Rajaton"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2024-11-29",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/3a/ef/f23aef06-5854-b992-536d-62ea5d4599c6/859796977429_cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/jingle-bells/1778666024?i=1778666198",
-      "sourceUrl": "https://music.apple.com/fi/album/jingle-bells/1778666024?i=1778666198",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Christmas"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
       "position": 57,
-      "id": "apple:202270293",
+      "id": "apple:1297251375",
       "provider": "apple-music",
-      "appleId": "202270293",
-      "title": "Jossain On Kai Vielä Joulu",
+      "appleId": "1297251375",
+      "title": "Joulumaa",
       "artist": "Katri Helena",
       "artistNames": [
         "Katri Helena"
       ],
       "albumTitle": "",
-      "releaseDate": "2006-10-30",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/36/30/2d36303b-a767-fce5-b150-ecc37da1227d/mzi.znkjckvh.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/jossain-on-kai-viel%C3%A4-joulu/202268718?i=202270293",
-      "sourceUrl": "https://music.apple.com/fi/album/jossain-on-kai-viel%C3%A4-joulu/202268718?i=202270293",
+      "releaseDate": "1978-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/joulumaa/1297250648?i=1297251375",
+      "sourceUrl": "https://music.apple.com/fi/album/joulumaa/1297250648?i=1297251375",
       "explicit": false,
       "genres": [
         "Pop",
@@ -1474,257 +1476,6 @@
     },
     {
       "position": 58,
-      "id": "apple:1484969945",
-      "provider": "apple-music",
-      "appleId": "1484969945",
-      "title": "HERE (For Christmas)",
-      "artist": "Lukas Graham",
-      "artistNames": [
-        "Lukas Graham"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2019-11-08",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e6/e5/fa/e6e5fae2-f20d-0948-d5e7-5f43cce13dbe/19UMGIM96105.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/here-for-christmas/1484969943?i=1484969945",
-      "sourceUrl": "https://music.apple.com/fi/album/here-for-christmas/1484969943?i=1484969945",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 59,
-      "id": "apple:936731711",
-      "provider": "apple-music",
-      "appleId": "936731711",
-      "title": "Lumilinna",
-      "artist": "Jari Sillanpää",
-      "artistNames": [
-        "Jari Sillanpää"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1996-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/e2/4b/ae/e24bae71-add2-7cb3-1b7e-5d9893286aa5/886444705998.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/lumilinna/936731607?i=936731711",
-      "sourceUrl": "https://music.apple.com/fi/album/lumilinna/936731607?i=936731711",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 60,
-      "id": "apple:1749926250",
-      "provider": "apple-music",
-      "appleId": "1749926250",
-      "title": "Someday At Christmas",
-      "artist": "Stevie Wonder",
-      "artistNames": [
-        "Stevie Wonder"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1967-11-27",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/someday-at-christmas/1749926249?i=1749926250",
-      "sourceUrl": "https://music.apple.com/fi/album/someday-at-christmas/1749926249?i=1749926250",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 61,
-      "id": "apple:1440856020",
-      "provider": "apple-music",
-      "appleId": "1440856020",
-      "title": "Little Saint Nick",
-      "artist": "The Beach Boys",
-      "artistNames": [
-        "The Beach Boys"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1964-11-09",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/65/0a/39/650a39be-5682-77b8-e98d-7a72285b5602/13UABIM51358.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/little-saint-nick/1440855604?i=1440856020",
-      "sourceUrl": "https://music.apple.com/fi/album/little-saint-nick/1440855604?i=1440856020",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 62,
-      "id": "apple:1831874220",
-      "provider": "apple-music",
-      "appleId": "1831874220",
-      "title": "Holly Jolly Christmas",
-      "artist": "Michael Bublé",
-      "artistNames": [
-        "Michael Bublé"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2011-10-14",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/holly-jolly-christmas/1831874210?i=1831874220",
-      "sourceUrl": "https://music.apple.com/fi/album/holly-jolly-christmas/1831874210?i=1831874220",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 63,
-      "id": "apple:939015076",
-      "provider": "apple-music",
-      "appleId": "939015076",
-      "title": "I'll Be Home",
-      "artist": "Meghan Trainor",
-      "artistNames": [
-        "Meghan Trainor"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2014-11-17",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/62/8e/9b/628e9b01-ac96-de8c-260c-5410e41ee2ab/886444919944.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/ill-be-home/939015073?i=939015076",
-      "sourceUrl": "https://music.apple.com/fi/album/ill-be-home/939015073?i=939015076",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music",
-        "Pop"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 64,
-      "id": "apple:1443210201",
-      "provider": "apple-music",
-      "appleId": "1443210201",
-      "title": "The Christmas Song (Alternate Take)",
-      "artist": "Nat \"King\" Cole",
-      "artistNames": [
-        "Nat \"King\" Cole"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2014-05-23",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/39/2f/59392f9d-72da-e791-a16e-b07050fa3f5c/14UMGIM15153.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/the-christmas-song-alternate-take/1443207999?i=1443210201",
-      "sourceUrl": "https://music.apple.com/fi/album/the-christmas-song-alternate-take/1443207999?i=1443210201",
-      "explicit": false,
-      "genres": [
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 65,
-      "id": "apple:6824618525",
-      "provider": "apple-music",
-      "appleId": "6824618525",
-      "title": "Lucky Me",
-      "artist": "Isac Elliot & Mikael Gabriel",
-      "artistNames": [
-        "Isac Elliot & Mikael Gabriel"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2026-11-06",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/72/3d/76723dda-5077-8c5e-b21c-d54eb3f35a00/1200220342075.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/lucky-me/6824618502?i=6824618525",
-      "sourceUrl": "https://music.apple.com/fi/album/lucky-me/6824618502?i=6824618525",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music",
-        "Hip-Hop/Rap"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 66,
-      "id": "apple:1168801383",
-      "provider": "apple-music",
-      "appleId": "1168801383",
-      "title": "Santa Baby",
-      "artist": "Kylie Minogue",
-      "artistNames": [
-        "Kylie Minogue"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2016-11-25",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/10/3c/a1/103ca1d5-1782-13b3-9288-7f78028711a3/190295889319.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/santa-baby/1168800514?i=1168801383",
-      "sourceUrl": "https://music.apple.com/fi/album/santa-baby/1168800514?i=1168801383",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 67,
-      "id": "apple:1297251377",
-      "provider": "apple-music",
-      "appleId": "1297251377",
-      "title": "Petteri Punakuono",
-      "artist": "Olavi Virta",
-      "artistNames": [
-        "Olavi Virta"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1956-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/petteri-punakuono/1297250648?i=1297251377",
-      "sourceUrl": "https://music.apple.com/fi/album/petteri-punakuono/1297250648?i=1297251377",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 68,
       "id": "apple:1425235224",
       "provider": "apple-music",
       "appleId": "1425235224",
@@ -1749,23 +1500,23 @@
       ]
     },
     {
-      "position": 69,
-      "id": "apple:1297251376",
+      "position": 59,
+      "id": "apple:1297251374",
       "provider": "apple-music",
-      "appleId": "1297251376",
-      "title": "Tonttujen Jouluyö",
-      "artist": "Tapio Rautavaara",
+      "appleId": "1297251374",
+      "title": "Tule Joulu Kultainen",
+      "artist": "Arja Koriseva",
       "artistNames": [
-        "Tapio Rautavaara"
+        "Arja Koriseva"
       ],
       "albumTitle": "",
-      "releaseDate": "1955-01-01",
+      "releaseDate": "1991-01-01",
       "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/tonttujen-jouluy%C3%B6/1297250648?i=1297251376",
-      "sourceUrl": "https://music.apple.com/fi/album/tonttujen-jouluy%C3%B6/1297250648?i=1297251376",
+      "appleUrl": "https://music.apple.com/fi/album/tule-joulu-kultainen/1297250648?i=1297251374",
+      "sourceUrl": "https://music.apple.com/fi/album/tule-joulu-kultainen/1297250648?i=1297251374",
       "explicit": false,
       "genres": [
-        "Children’s Music",
+        "Pop",
         "Music"
       ],
       "country": "FI",
@@ -1774,45 +1525,20 @@
       ]
     },
     {
-      "position": 70,
-      "id": "apple:919420123",
+      "position": 60,
+      "id": "apple:6781461599",
       "provider": "apple-music",
-      "appleId": "919420123",
-      "title": "(There's No Place Like) Home for the Holidays (1954 Version)",
-      "artist": "Perry Como",
+      "appleId": "6781461599",
+      "title": "Thank God It's Christmas",
+      "artist": "Queen",
       "artistNames": [
-        "Perry Como"
+        "Queen"
       ],
       "albumTitle": "",
-      "releaseDate": "1954-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/60/40/70604079-333d-3122-4c15-06acf2d421f9/886444694179.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/theres-no-place-like-home-for-the-holidays-1954-version/919420075?i=919420123",
-      "sourceUrl": "https://music.apple.com/fi/album/theres-no-place-like-home-for-the-holidays-1954-version/919420075?i=919420123",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Christmas"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 71,
-      "id": "apple:6781238591",
-      "provider": "apple-music",
-      "appleId": "6781238591",
-      "title": "Merry Xmas Everybody",
-      "artist": "Slade",
-      "artistNames": [
-        "Slade"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1973-12-07",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/14/3a/bc143ad5-9d57-bfaa-ec92-961bdb757984/4050538465952_Cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/merry-xmas-everybody/6781238588?i=6781238591",
-      "sourceUrl": "https://music.apple.com/fi/album/merry-xmas-everybody/6781238588?i=6781238591",
+      "releaseDate": "1984-02-27",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/38/5c/34385cb8-81bf-5c7f-993d-103bcf4a7cfa/602527717661.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/thank-god-its-christmas/6781461206?i=6781461599",
+      "sourceUrl": "https://music.apple.com/fi/album/thank-god-its-christmas/6781461206?i=6781461599",
       "explicit": false,
       "genres": [
         "Rock",
@@ -1824,20 +1550,70 @@
       ]
     },
     {
-      "position": 72,
-      "id": "apple:1439640702",
+      "position": 61,
+      "id": "apple:1484969945",
       "provider": "apple-music",
-      "appleId": "1439640702",
-      "title": "It's Gonna Be a Cold, Cold Christmas",
-      "artist": "Dana",
+      "appleId": "1484969945",
+      "title": "HERE (For Christmas)",
+      "artist": "Lukas Graham",
       "artistNames": [
-        "Dana"
+        "Lukas Graham"
       ],
       "albumTitle": "",
-      "releaseDate": "1975-11-28",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/its-gonna-be-a-cold-cold-christmas/1439640317?i=1439640702",
-      "sourceUrl": "https://music.apple.com/fi/album/its-gonna-be-a-cold-cold-christmas/1439640317?i=1439640702",
+      "releaseDate": "2019-11-08",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e6/e5/fa/e6e5fae2-f20d-0948-d5e7-5f43cce13dbe/19UMGIM96105.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/here-for-christmas/1484969943?i=1484969945",
+      "sourceUrl": "https://music.apple.com/fi/album/here-for-christmas/1484969943?i=1484969945",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 62,
+      "id": "apple:202270293",
+      "provider": "apple-music",
+      "appleId": "202270293",
+      "title": "Jossain On Kai Vielä Joulu",
+      "artist": "Katri Helena",
+      "artistNames": [
+        "Katri Helena"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2006-10-30",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/36/30/2d36303b-a767-fce5-b150-ecc37da1227d/mzi.znkjckvh.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/jossain-on-kai-viel%C3%A4-joulu/202268718?i=202270293",
+      "sourceUrl": "https://music.apple.com/fi/album/jossain-on-kai-viel%C3%A4-joulu/202268718?i=202270293",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 63,
+      "id": "apple:1440856020",
+      "provider": "apple-music",
+      "appleId": "1440856020",
+      "title": "Little Saint Nick",
+      "artist": "The Beach Boys",
+      "artistNames": [
+        "The Beach Boys"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1964-11-09",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/65/0a/39/650a39be-5682-77b8-e98d-7a72285b5602/13UABIM51358.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/little-saint-nick/1440855604?i=1440856020",
+      "sourceUrl": "https://music.apple.com/fi/album/little-saint-nick/1440855604?i=1440856020",
       "explicit": false,
       "genres": [
         "Christmas",
@@ -1849,20 +1625,20 @@
       ]
     },
     {
-      "position": 73,
-      "id": "apple:1452946817",
+      "position": 64,
+      "id": "apple:1875333897",
       "provider": "apple-music",
-      "appleId": "1452946817",
-      "title": "Kuuletko sä myös sen",
-      "artist": "Diandra",
+      "appleId": "1875333897",
+      "title": "Mannerheim (feat. Turisti)",
+      "artist": "Isac Elliot",
       "artistNames": [
-        "Diandra"
+        "Isac Elliot"
       ],
       "albumTitle": "",
-      "releaseDate": "2012-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/cd/37/7bcd3765-da22-da40-2c05-34b30a0b67d0/00602537574384.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/kuuletko-s%C3%A4-my%C3%B6s-sen/1452946592?i=1452946817",
-      "sourceUrl": "https://music.apple.com/fi/album/kuuletko-s%C3%A4-my%C3%B6s-sen/1452946592?i=1452946817",
+      "releaseDate": "2025-06-25",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/57/a8/1057a862-fead-b700-68c8-109865a1ef00/5026854661155.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/mannerheim-feat-turisti/1875333894?i=1875333897",
+      "sourceUrl": "https://music.apple.com/fi/album/mannerheim-feat-turisti/1875333894?i=1875333897",
       "explicit": false,
       "genres": [
         "Pop",
@@ -1874,25 +1650,24 @@
       ]
     },
     {
-      "position": 74,
-      "id": "apple:734441791",
+      "position": 65,
+      "id": "apple:6820968215",
       "provider": "apple-music",
-      "appleId": "734441791",
-      "title": "Toive",
-      "artist": "Paula Koivuniemi",
+      "appleId": "6820968215",
+      "title": "Pimeä onni (Vain elämää kausi 17)",
+      "artist": "Ares & Pehmoaino",
       "artistNames": [
-        "Paula Koivuniemi"
+        "Ares & Pehmoaino"
       ],
       "albumTitle": "",
-      "releaseDate": "2013-11-15",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9a/33/a6/9a33a699-f150-3a20-3e8c-3cd123a63952/825646355044.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/toive/734441757?i=734441791",
-      "sourceUrl": "https://music.apple.com/fi/album/toive/734441757?i=734441791",
+      "releaseDate": "2026-10-23",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/ff/b7/fcffb7f1-548e-808c-e343-3de6b7fcb0dd/1200220276592.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/pime%C3%A4-onni-vain-el%C3%A4m%C3%A4%C3%A4-kausi-17/6820968213?i=6820968215",
+      "sourceUrl": "https://music.apple.com/fi/album/pime%C3%A4-onni-vain-el%C3%A4m%C3%A4%C3%A4-kausi-17/6820968213?i=6820968215",
       "explicit": false,
       "genres": [
-        "Pop",
         "Music",
-        "Rock"
+        "Hip-Hop/Rap"
       ],
       "country": "FI",
       "regions": [
@@ -1900,7 +1675,7 @@
       ]
     },
     {
-      "position": 75,
+      "position": 66,
       "id": "apple:299701862",
       "provider": "apple-music",
       "appleId": "299701862",
@@ -1926,23 +1701,22 @@
       ]
     },
     {
-      "position": 76,
-      "id": "apple:1297251378",
+      "position": 67,
+      "id": "apple:1443210201",
       "provider": "apple-music",
-      "appleId": "1297251378",
-      "title": "Talven Ihmemaa",
-      "artist": "Laila Kinnunen",
+      "appleId": "1443210201",
+      "title": "The Christmas Song (Alternate Take)",
+      "artist": "Nat \"King\" Cole",
       "artistNames": [
-        "Laila Kinnunen"
+        "Nat \"King\" Cole"
       ],
       "albumTitle": "",
-      "releaseDate": "1960-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/talven-ihmemaa/1297250648?i=1297251378",
-      "sourceUrl": "https://music.apple.com/fi/album/talven-ihmemaa/1297250648?i=1297251378",
+      "releaseDate": "2014-05-23",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/39/2f/59392f9d-72da-e791-a16e-b07050fa3f5c/14UMGIM15153.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/the-christmas-song-alternate-take/1443207999?i=1443210201",
+      "sourceUrl": "https://music.apple.com/fi/album/the-christmas-song-alternate-take/1443207999?i=1443210201",
       "explicit": false,
       "genres": [
-        "Pop",
         "Music"
       ],
       "country": "FI",
@@ -1951,57 +1725,7 @@
       ]
     },
     {
-      "position": 77,
-      "id": "apple:1434927132",
-      "provider": "apple-music",
-      "appleId": "1434927132",
-      "title": "Have Yourself A Merry Little Christmas",
-      "artist": "Judy Garland",
-      "artistNames": [
-        "Judy Garland"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1994-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2a/99/7e/2a997e1c-2758-e3fd-a623-3e6620ca9cec/06UMGIM03872.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/have-yourself-a-merry-little-christmas/1434926110?i=1434927132",
-      "sourceUrl": "https://music.apple.com/fi/album/have-yourself-a-merry-little-christmas/1434926110?i=1434927132",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 78,
-      "id": "apple:1297251379",
-      "provider": "apple-music",
-      "appleId": "1297251379",
-      "title": "Kulkuset",
-      "artist": "Lasse Mårtenson",
-      "artistNames": [
-        "Lasse Mårtenson"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1967-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/kulkuset/1297250648?i=1297251379",
-      "sourceUrl": "https://music.apple.com/fi/album/kulkuset/1297250648?i=1297251379",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 79,
+      "position": 68,
       "id": "apple:1443832242",
       "provider": "apple-music",
       "appleId": "1443832242",
@@ -2026,20 +1750,20 @@
       ]
     },
     {
-      "position": 80,
-      "id": "apple:6829634712",
+      "position": 69,
+      "id": "apple:1434927132",
       "provider": "apple-music",
-      "appleId": "6829634712",
-      "title": "Linnut muuttaa pois",
-      "artist": "Pehmoaino",
+      "appleId": "1434927132",
+      "title": "Have Yourself A Merry Little Christmas",
+      "artist": "Judy Garland",
       "artistNames": [
-        "Pehmoaino"
+        "Judy Garland"
       ],
       "albumTitle": "",
-      "releaseDate": "2026-11-20",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/48/e6/d548e69c-3a57-bcf3-a7da-c5fef9fbdfda/196874933671.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/linnut-muuttaa-pois/6829634708?i=6829634712",
-      "sourceUrl": "https://music.apple.com/fi/album/linnut-muuttaa-pois/6829634708?i=6829634712",
+      "releaseDate": "1994-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2a/99/7e/2a997e1c-2758-e3fd-a623-3e6620ca9cec/06UMGIM03872.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/have-yourself-a-merry-little-christmas/1434926110?i=1434927132",
+      "sourceUrl": "https://music.apple.com/fi/album/have-yourself-a-merry-little-christmas/1434926110?i=1434927132",
       "explicit": false,
       "genres": [
         "Pop",
@@ -2051,20 +1775,146 @@
       ]
     },
     {
-      "position": 81,
-      "id": "apple:1297251389",
+      "position": 70,
+      "id": "apple:1778666198",
       "provider": "apple-music",
-      "appleId": "1297251389",
-      "title": "Joulupukin Maa",
-      "artist": "Marion & Four Cats",
+      "appleId": "1778666198",
+      "title": "Jingle Bells",
+      "artist": "Rajaton",
       "artistNames": [
-        "Marion & Four Cats"
+        "Rajaton"
       ],
       "albumTitle": "",
-      "releaseDate": "1977-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/joulupukin-maa/1297250648?i=1297251389",
-      "sourceUrl": "https://music.apple.com/fi/album/joulupukin-maa/1297250648?i=1297251389",
+      "releaseDate": "2024-11-29",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/3a/ef/f23aef06-5854-b992-536d-62ea5d4599c6/859796977429_cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/jingle-bells/1778666024?i=1778666198",
+      "sourceUrl": "https://music.apple.com/fi/album/jingle-bells/1778666024?i=1778666198",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Christmas"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 71,
+      "id": "apple:919420123",
+      "provider": "apple-music",
+      "appleId": "919420123",
+      "title": "(There's No Place Like) Home for the Holidays (1954 Version)",
+      "artist": "Perry Como",
+      "artistNames": [
+        "Perry Como"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1954-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/60/40/70604079-333d-3122-4c15-06acf2d421f9/886444694179.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/theres-no-place-like-home-for-the-holidays-1954-version/919420075?i=919420123",
+      "sourceUrl": "https://music.apple.com/fi/album/theres-no-place-like-home-for-the-holidays-1954-version/919420075?i=919420123",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Christmas"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 72,
+      "id": "apple:1831874220",
+      "provider": "apple-music",
+      "appleId": "1831874220",
+      "title": "Holly Jolly Christmas",
+      "artist": "Michael Bublé",
+      "artistNames": [
+        "Michael Bublé"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2011-10-14",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/holly-jolly-christmas/1831874210?i=1831874220",
+      "sourceUrl": "https://music.apple.com/fi/album/holly-jolly-christmas/1831874210?i=1831874220",
+      "explicit": false,
+      "genres": [
+        "Christmas",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 73,
+      "id": "apple:939015076",
+      "provider": "apple-music",
+      "appleId": "939015076",
+      "title": "I'll Be Home",
+      "artist": "Meghan Trainor",
+      "artistNames": [
+        "Meghan Trainor"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2014-11-17",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/62/8e/9b/628e9b01-ac96-de8c-260c-5410e41ee2ab/886444919944.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/ill-be-home/939015073?i=939015076",
+      "sourceUrl": "https://music.apple.com/fi/album/ill-be-home/939015073?i=939015076",
+      "explicit": false,
+      "genres": [
+        "Christmas",
+        "Music",
+        "Pop"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 74,
+      "id": "apple:936731711",
+      "provider": "apple-music",
+      "appleId": "936731711",
+      "title": "Lumilinna",
+      "artist": "Jari Sillanpää",
+      "artistNames": [
+        "Jari Sillanpää"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1996-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/e2/4b/ae/e24bae71-add2-7cb3-1b7e-5d9893286aa5/886444705998.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/lumilinna/936731607?i=936731711",
+      "sourceUrl": "https://music.apple.com/fi/album/lumilinna/936731607?i=936731711",
+      "explicit": false,
+      "genres": [
+        "Christmas",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 75,
+      "id": "apple:1168801383",
+      "provider": "apple-music",
+      "appleId": "1168801383",
+      "title": "Santa Baby",
+      "artist": "Kylie Minogue",
+      "artistNames": [
+        "Kylie Minogue"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2016-11-25",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/10/3c/a1/103ca1d5-1782-13b3-9288-7f78028711a3/190295889319.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/santa-baby/1168800514?i=1168801383",
+      "sourceUrl": "https://music.apple.com/fi/album/santa-baby/1168800514?i=1168801383",
       "explicit": false,
       "genres": [
         "Pop",
@@ -2076,20 +1926,45 @@
       ]
     },
     {
-      "position": 82,
-      "id": "apple:1743523702",
+      "position": 76,
+      "id": "apple:1440862303",
       "provider": "apple-music",
-      "appleId": "1743523702",
-      "title": "Piparia piparia",
-      "artist": "Stig",
+      "appleId": "1440862303",
+      "title": "Mistletoe and Holly",
+      "artist": "Frank Sinatra",
       "artistNames": [
-        "Stig"
+        "Frank Sinatra"
       ],
       "albumTitle": "",
-      "releaseDate": "2012-05-14",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/8d/7a/e38d7aef-5ad1-0ca1-7b35-7d87d3c381d3/886445138665.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/piparia-piparia/1743523275?i=1743523702",
-      "sourceUrl": "https://music.apple.com/fi/album/piparia-piparia/1743523275?i=1743523702",
+      "releaseDate": "1957-09-21",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b2/dd/ff/b2ddffc3-a222-6046-e40b-ddc154c9020b/13UAAIM05202.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/mistletoe-and-holly/1440862061?i=1440862303",
+      "sourceUrl": "https://music.apple.com/fi/album/mistletoe-and-holly/1440862061?i=1440862303",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Christmas"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 77,
+      "id": "apple:6822497774",
+      "provider": "apple-music",
+      "appleId": "6822497774",
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "artistNames": [
+        "Tate McRae"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2026-10-15",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/housewife/6822497770?i=6822497774",
+      "sourceUrl": "https://music.apple.com/fi/album/housewife/6822497770?i=6822497774",
       "explicit": false,
       "genres": [
         "Pop",
@@ -2101,7 +1976,33 @@
       ]
     },
     {
-      "position": 83,
+      "position": 78,
+      "id": "apple:734441791",
+      "provider": "apple-music",
+      "appleId": "734441791",
+      "title": "Toive",
+      "artist": "Paula Koivuniemi",
+      "artistNames": [
+        "Paula Koivuniemi"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2013-11-15",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9a/33/a6/9a33a699-f150-3a20-3e8c-3cd123a63952/825646355044.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/toive/734441757?i=734441791",
+      "sourceUrl": "https://music.apple.com/fi/album/toive/734441757?i=734441791",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music",
+        "Rock"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 79,
       "id": "apple:1440953990",
       "provider": "apple-music",
       "appleId": "1440953990",
@@ -2126,24 +2027,24 @@
       ]
     },
     {
-      "position": 84,
-      "id": "apple:1173964393",
+      "position": 80,
+      "id": "apple:1439640702",
       "provider": "apple-music",
-      "appleId": "1173964393",
-      "title": "Sylvian joululaulu",
-      "artist": "Aino Venna",
+      "appleId": "1439640702",
+      "title": "It's Gonna Be a Cold, Cold Christmas",
+      "artist": "Dana",
       "artistNames": [
-        "Aino Venna"
+        "Dana"
       ],
       "albumTitle": "",
-      "releaseDate": "2016-11-18",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ad/45/e3/ad45e3ef-68a4-aafe-340f-85697836e709/cover.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/sylvian-joululaulu/1173963595?i=1173964393",
-      "sourceUrl": "https://music.apple.com/fi/album/sylvian-joululaulu/1173963595?i=1173964393",
+      "releaseDate": "1975-11-28",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/its-gonna-be-a-cold-cold-christmas/1439640317?i=1439640702",
+      "sourceUrl": "https://music.apple.com/fi/album/its-gonna-be-a-cold-cold-christmas/1439640317?i=1439640702",
       "explicit": false,
       "genres": [
-        "Music",
-        "Christmas"
+        "Christmas",
+        "Music"
       ],
       "country": "FI",
       "regions": [
@@ -2151,20 +2052,20 @@
       ]
     },
     {
-      "position": 85,
-      "id": "apple:1297251382",
+      "position": 81,
+      "id": "apple:1452946817",
       "provider": "apple-music",
-      "appleId": "1297251382",
-      "title": "Joulurauhaa Kellot Soittaa",
-      "artist": "Eino Grön",
+      "appleId": "1452946817",
+      "title": "Kuuletko sä myös sen",
+      "artist": "Diandra",
       "artistNames": [
-        "Eino Grön"
+        "Diandra"
       ],
       "albumTitle": "",
-      "releaseDate": "1961-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/joulurauhaa-kellot-soittaa/1297250648?i=1297251382",
-      "sourceUrl": "https://music.apple.com/fi/album/joulurauhaa-kellot-soittaa/1297250648?i=1297251382",
+      "releaseDate": "2012-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/cd/37/7bcd3765-da22-da40-2c05-34b30a0b67d0/00602537574384.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/kuuletko-s%C3%A4-my%C3%B6s-sen/1452946592?i=1452946817",
+      "sourceUrl": "https://music.apple.com/fi/album/kuuletko-s%C3%A4-my%C3%B6s-sen/1452946592?i=1452946817",
       "explicit": false,
       "genres": [
         "Pop",
@@ -2176,20 +2077,120 @@
       ]
     },
     {
-      "position": 86,
-      "id": "apple:1297251401",
+      "position": 82,
+      "id": "apple:6781238591",
       "provider": "apple-music",
-      "appleId": "1297251401",
-      "title": "Tonttuparaati",
-      "artist": "Laila Kinnunen, Brita Koivunen & Vieno Kekkonen",
+      "appleId": "6781238591",
+      "title": "Merry Xmas Everybody",
+      "artist": "Slade",
       "artistNames": [
-        "Laila Kinnunen, Brita Koivunen & Vieno Kekkonen"
+        "Slade"
       ],
       "albumTitle": "",
-      "releaseDate": "1960-01-01",
+      "releaseDate": "1973-12-07",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/14/3a/bc143ad5-9d57-bfaa-ec92-961bdb757984/4050538465952_Cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/merry-xmas-everybody/6781238588?i=6781238591",
+      "sourceUrl": "https://music.apple.com/fi/album/merry-xmas-everybody/6781238588?i=6781238591",
+      "explicit": false,
+      "genres": [
+        "Rock",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 83,
+      "id": "apple:1485014354",
+      "provider": "apple-music",
+      "appleId": "1485014354",
+      "title": "Baby, It's Cold Outside (feat. Kelly Clarkson)",
+      "artist": "John Legend",
+      "artistNames": [
+        "John Legend"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2018-10-26",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/c9/f7/72c9f778-6936-43a9-9cc0-f2e38b34ff40/886447898284.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/baby-its-cold-outside-feat-kelly-clarkson/1485014022?i=1485014354",
+      "sourceUrl": "https://music.apple.com/fi/album/baby-its-cold-outside-feat-kelly-clarkson/1485014022?i=1485014354",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Christmas"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 84,
+      "id": "apple:1835920235",
+      "provider": "apple-music",
+      "appleId": "1835920235",
+      "title": "Ai Että",
+      "artist": "Isac Elliot",
+      "artistNames": [
+        "Isac Elliot"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2025-09-05",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/a1/6c/f7a16c14-dcec-76c9-1a27-17c473e40ebf/5021732964540.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/ai-ett%C3%A4/1835920233?i=1835920235",
+      "sourceUrl": "https://music.apple.com/fi/album/ai-ett%C3%A4/1835920233?i=1835920235",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 85,
+      "id": "apple:1452949759",
+      "provider": "apple-music",
+      "appleId": "1452949759",
+      "title": "I Saw Mommy Kissing Santa Claus",
+      "artist": "Jackson 5",
+      "artistNames": [
+        "Jackson 5"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1970-10-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/i-saw-mommy-kissing-santa-claus/1452949481?i=1452949759",
+      "sourceUrl": "https://music.apple.com/fi/album/i-saw-mommy-kissing-santa-claus/1452949481?i=1452949759",
+      "explicit": false,
+      "genres": [
+        "Christmas",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 86,
+      "id": "apple:1297251377",
+      "provider": "apple-music",
+      "appleId": "1297251377",
+      "title": "Petteri Punakuono",
+      "artist": "Olavi Virta",
+      "artistNames": [
+        "Olavi Virta"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1956-01-01",
       "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/tonttuparaati/1297250648?i=1297251401",
-      "sourceUrl": "https://music.apple.com/fi/album/tonttuparaati/1297250648?i=1297251401",
+      "appleUrl": "https://music.apple.com/fi/album/petteri-punakuono/1297250648?i=1297251377",
+      "sourceUrl": "https://music.apple.com/fi/album/petteri-punakuono/1297250648?i=1297251377",
       "explicit": false,
       "genres": [
         "Pop",
@@ -2230,23 +2231,23 @@
     },
     {
       "position": 88,
-      "id": "apple:1440862303",
+      "id": "apple:6805542749",
       "provider": "apple-music",
-      "appleId": "1440862303",
-      "title": "Mistletoe and Holly",
-      "artist": "Frank Sinatra",
+      "appleId": "6805542749",
+      "title": "Ei riidellä enää*",
+      "artist": "Cledos",
       "artistNames": [
-        "Frank Sinatra"
+        "Cledos"
       ],
       "albumTitle": "",
-      "releaseDate": "1957-09-21",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b2/dd/ff/b2ddffc3-a222-6046-e40b-ddc154c9020b/13UAAIM05202.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/mistletoe-and-holly/1440862061?i=1440862303",
-      "sourceUrl": "https://music.apple.com/fi/album/mistletoe-and-holly/1440862061?i=1440862303",
+      "releaseDate": "2026-09-11",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bd/63/31/bd633194-d449-96fa-ef04-37450f4eb9dd/1200214944506.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/ei-riidell%C3%A4-en%C3%A4%C3%A4/6805542748?i=6805542749",
+      "sourceUrl": "https://music.apple.com/fi/album/ei-riidell%C3%A4-en%C3%A4%C3%A4/6805542748?i=6805542749",
       "explicit": false,
       "genres": [
-        "Music",
-        "Christmas"
+        "Hip-Hop/Rap",
+        "Music"
       ],
       "country": "FI",
       "regions": [
@@ -2255,19 +2256,44 @@
     },
     {
       "position": 89,
-      "id": "apple:1297251414",
+      "id": "apple:1297251376",
       "provider": "apple-music",
-      "appleId": "1297251414",
-      "title": "Joulupuu On Rakennettu",
-      "artist": "Maija Salon Musiikkileikkikoulun lapset",
+      "appleId": "1297251376",
+      "title": "Tonttujen Jouluyö",
+      "artist": "Tapio Rautavaara",
       "artistNames": [
-        "Maija Salon Musiikkileikkikoulun lapset"
+        "Tapio Rautavaara"
       ],
       "albumTitle": "",
-      "releaseDate": "1998-10-05",
+      "releaseDate": "1955-01-01",
       "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/joulupuu-on-rakennettu/1297250648?i=1297251414",
-      "sourceUrl": "https://music.apple.com/fi/album/joulupuu-on-rakennettu/1297250648?i=1297251414",
+      "appleUrl": "https://music.apple.com/fi/album/tonttujen-jouluy%C3%B6/1297250648?i=1297251376",
+      "sourceUrl": "https://music.apple.com/fi/album/tonttujen-jouluy%C3%B6/1297250648?i=1297251376",
+      "explicit": false,
+      "genres": [
+        "Children’s Music",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 90,
+      "id": "apple:1743523702",
+      "provider": "apple-music",
+      "appleId": "1743523702",
+      "title": "Piparia piparia",
+      "artist": "Stig",
+      "artistNames": [
+        "Stig"
+      ],
+      "albumTitle": "",
+      "releaseDate": "2012-05-14",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/8d/7a/e38d7aef-5ad1-0ca1-7b35-7d87d3c381d3/886445138665.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/piparia-piparia/1743523275?i=1743523702",
+      "sourceUrl": "https://music.apple.com/fi/album/piparia-piparia/1743523275?i=1743523702",
       "explicit": false,
       "genres": [
         "Pop",
@@ -2279,49 +2305,24 @@
       ]
     },
     {
-      "position": 90,
-      "id": "apple:1445017114",
-      "provider": "apple-music",
-      "appleId": "1445017114",
-      "title": "Rockin' Around the Christmas Tree",
-      "artist": "Mel & Kim",
-      "artistNames": [
-        "Mel & Kim"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1987-11-23",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9a/52/fd/9a52fdef-34c2-dc9d-8fa4-462c4bb99e8b/17UM1IM53286.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/rockin-around-the-christmas-tree/1445017105?i=1445017114",
-      "sourceUrl": "https://music.apple.com/fi/album/rockin-around-the-christmas-tree/1445017105?i=1445017114",
-      "explicit": false,
-      "genres": [
-        "Christmas",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
       "position": 91,
-      "id": "apple:1452949759",
+      "id": "apple:200304082",
       "provider": "apple-music",
-      "appleId": "1452949759",
-      "title": "I Saw Mommy Kissing Santa Claus",
-      "artist": "Jackson 5",
+      "appleId": "200304082",
+      "title": "Up On The House Top (Ho Ho Ho) [with Carl Cotner and His Orchestra]",
+      "artist": "Gene Autry",
       "artistNames": [
-        "Jackson 5"
+        "Gene Autry"
       ],
       "albumTitle": "",
-      "releaseDate": "1970-10-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/i-saw-mommy-kissing-santa-claus/1452949481?i=1452949759",
-      "sourceUrl": "https://music.apple.com/fi/album/i-saw-mommy-kissing-santa-claus/1452949481?i=1452949759",
+      "releaseDate": "2004-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/up-on-the-house-top-ho-ho-ho-with-carl-cotner-and-his-orchestra/200299213?i=200304082",
+      "sourceUrl": "https://music.apple.com/fi/album/up-on-the-house-top-ho-ho-ho-with-carl-cotner-and-his-orchestra/200299213?i=200304082",
       "explicit": false,
       "genres": [
-        "Christmas",
-        "Music"
+        "Music",
+        "Christmas"
       ],
       "country": "FI",
       "regions": [
@@ -2330,19 +2331,19 @@
     },
     {
       "position": 92,
-      "id": "apple:1297251393",
+      "id": "apple:1297251378",
       "provider": "apple-music",
-      "appleId": "1297251393",
-      "title": "Kun Joulupukki Suukon Sai",
-      "artist": "Brita Koivunen",
+      "appleId": "1297251378",
+      "title": "Talven Ihmemaa",
+      "artist": "Laila Kinnunen",
       "artistNames": [
-        "Brita Koivunen"
+        "Laila Kinnunen"
       ],
       "albumTitle": "",
       "releaseDate": "1960-01-01",
       "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/kun-joulupukki-suukon-sai/1297250648?i=1297251393",
-      "sourceUrl": "https://music.apple.com/fi/album/kun-joulupukki-suukon-sai/1297250648?i=1297251393",
+      "appleUrl": "https://music.apple.com/fi/album/talven-ihmemaa/1297250648?i=1297251378",
+      "sourceUrl": "https://music.apple.com/fi/album/talven-ihmemaa/1297250648?i=1297251378",
       "explicit": false,
       "genres": [
         "Pop",
@@ -2355,24 +2356,23 @@
     },
     {
       "position": 93,
-      "id": "apple:203891339",
+      "id": "apple:1297251382",
       "provider": "apple-music",
-      "appleId": "203891339",
-      "title": "Joulupukin Maa",
-      "artist": "Eini",
+      "appleId": "1297251382",
+      "title": "Joulurauhaa Kellot Soittaa",
+      "artist": "Eino Grön",
       "artistNames": [
-        "Eini"
+        "Eino Grön"
       ],
       "albumTitle": "",
-      "releaseDate": "1978-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music/45/ea/cf/mzi.dgoydytw.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/joulupukin-maa/203889769?i=203891339",
-      "sourceUrl": "https://music.apple.com/fi/album/joulupukin-maa/203889769?i=203891339",
+      "releaseDate": "1961-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/joulurauhaa-kellot-soittaa/1297250648?i=1297251382",
+      "sourceUrl": "https://music.apple.com/fi/album/joulurauhaa-kellot-soittaa/1297250648?i=1297251382",
       "explicit": false,
       "genres": [
-        "Christmas",
-        "Music",
-        "Pop"
+        "Pop",
+        "Music"
       ],
       "country": "FI",
       "regions": [
@@ -2381,24 +2381,23 @@
     },
     {
       "position": 94,
-      "id": "apple:6812477273",
+      "id": "apple:1297251379",
       "provider": "apple-music",
-      "appleId": "6812477273",
-      "title": "Flower In A Hurricane",
-      "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+      "appleId": "1297251379",
+      "title": "Kulkuset",
+      "artist": "Lasse Mårtenson",
       "artistNames": [
-        "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala"
+        "Lasse Mårtenson"
       ],
       "albumTitle": "",
-      "releaseDate": "2026-11-20",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/flower-in-a-hurricane/6812476961?i=6812477273",
-      "sourceUrl": "https://music.apple.com/fi/album/flower-in-a-hurricane/6812476961?i=6812477273",
+      "releaseDate": "1967-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/kulkuset/1297250648?i=1297251379",
+      "sourceUrl": "https://music.apple.com/fi/album/kulkuset/1297250648?i=1297251379",
       "explicit": false,
       "genres": [
-        "Alternative",
-        "Music",
-        "Pop"
+        "Pop",
+        "Music"
       ],
       "country": "FI",
       "regions": [
@@ -2407,106 +2406,6 @@
     },
     {
       "position": 95,
-      "id": "apple:1297251394",
-      "provider": "apple-music",
-      "appleId": "1297251394",
-      "title": "Kuuraparta",
-      "artist": "Carola",
-      "artistNames": [
-        "Carola"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1989-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/kuuraparta/1297250648?i=1297251394",
-      "sourceUrl": "https://music.apple.com/fi/album/kuuraparta/1297250648?i=1297251394",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 96,
-      "id": "apple:1485014354",
-      "provider": "apple-music",
-      "appleId": "1485014354",
-      "title": "Baby, It's Cold Outside (feat. Kelly Clarkson)",
-      "artist": "John Legend",
-      "artistNames": [
-        "John Legend"
-      ],
-      "albumTitle": "",
-      "releaseDate": "2018-10-26",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/c9/f7/72c9f778-6936-43a9-9cc0-f2e38b34ff40/886447898284.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/baby-its-cold-outside-feat-kelly-clarkson/1485014022?i=1485014354",
-      "sourceUrl": "https://music.apple.com/fi/album/baby-its-cold-outside-feat-kelly-clarkson/1485014022?i=1485014354",
-      "explicit": false,
-      "genres": [
-        "Music",
-        "Christmas"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 97,
-      "id": "apple:1297251390",
-      "provider": "apple-music",
-      "appleId": "1297251390",
-      "title": "Joulupukki Matkaan Jo Käy",
-      "artist": "Kai Hyttinen",
-      "artistNames": [
-        "Kai Hyttinen"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1975-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/joulupukki-matkaan-jo-k%C3%A4y/1297250648?i=1297251390",
-      "sourceUrl": "https://music.apple.com/fi/album/joulupukki-matkaan-jo-k%C3%A4y/1297250648?i=1297251390",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 98,
-      "id": "apple:1297251385",
-      "provider": "apple-music",
-      "appleId": "1297251385",
-      "title": "Varpunen Jouluaamuna",
-      "artist": "Fredi",
-      "artistNames": [
-        "Fredi"
-      ],
-      "albumTitle": "",
-      "releaseDate": "1984-01-01",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/varpunen-jouluaamuna/1297250648?i=1297251385",
-      "sourceUrl": "https://music.apple.com/fi/album/varpunen-jouluaamuna/1297250648?i=1297251385",
-      "explicit": false,
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "country": "FI",
-      "regions": [
-        "FI"
-      ]
-    },
-    {
-      "position": 99,
       "id": "apple:669854833",
       "provider": "apple-music",
       "appleId": "669854833",
@@ -2531,20 +2430,120 @@
       ]
     },
     {
-      "position": 100,
-      "id": "apple:669854835",
+      "position": 96,
+      "id": "apple:1173964393",
       "provider": "apple-music",
-      "appleId": "669854835",
-      "title": "White Christmas (Duet With Shania Twain)",
-      "artist": "Michael Bublé",
+      "appleId": "1173964393",
+      "title": "Sylvian joululaulu",
+      "artist": "Aino Venna",
       "artistNames": [
-        "Michael Bublé"
+        "Aino Venna"
       ],
       "albumTitle": "",
-      "releaseDate": "2011-10-14",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/fi/album/white-christmas-duet-with-shania-twain/669854820?i=669854835",
-      "sourceUrl": "https://music.apple.com/fi/album/white-christmas-duet-with-shania-twain/669854820?i=669854835",
+      "releaseDate": "2016-11-18",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/ad/45/e3/ad45e3ef-68a4-aafe-340f-85697836e709/cover.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/sylvian-joululaulu/1173963595?i=1173964393",
+      "sourceUrl": "https://music.apple.com/fi/album/sylvian-joululaulu/1173963595?i=1173964393",
+      "explicit": false,
+      "genres": [
+        "Music",
+        "Christmas"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 97,
+      "id": "apple:1297251389",
+      "provider": "apple-music",
+      "appleId": "1297251389",
+      "title": "Joulupukin Maa",
+      "artist": "Marion & Four Cats",
+      "artistNames": [
+        "Marion & Four Cats"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1977-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/joulupukin-maa/1297250648?i=1297251389",
+      "sourceUrl": "https://music.apple.com/fi/album/joulupukin-maa/1297250648?i=1297251389",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 98,
+      "id": "apple:1297251414",
+      "provider": "apple-music",
+      "appleId": "1297251414",
+      "title": "Joulupuu On Rakennettu",
+      "artist": "Maija Salon Musiikkileikkikoulun lapset",
+      "artistNames": [
+        "Maija Salon Musiikkileikkikoulun lapset"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1998-10-05",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/joulupuu-on-rakennettu/1297250648?i=1297251414",
+      "sourceUrl": "https://music.apple.com/fi/album/joulupuu-on-rakennettu/1297250648?i=1297251414",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 99,
+      "id": "apple:1297251401",
+      "provider": "apple-music",
+      "appleId": "1297251401",
+      "title": "Tonttuparaati",
+      "artist": "Laila Kinnunen, Brita Koivunen & Vieno Kekkonen",
+      "artistNames": [
+        "Laila Kinnunen, Brita Koivunen & Vieno Kekkonen"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1960-01-01",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/81/2a/13812a87-a360-4500-f87a-c5856013e2f0/842474155042.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/tonttuparaati/1297250648?i=1297251401",
+      "sourceUrl": "https://music.apple.com/fi/album/tonttuparaati/1297250648?i=1297251401",
+      "explicit": false,
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "country": "FI",
+      "regions": [
+        "FI"
+      ]
+    },
+    {
+      "position": 100,
+      "id": "apple:1445017114",
+      "provider": "apple-music",
+      "appleId": "1445017114",
+      "title": "Rockin' Around the Christmas Tree",
+      "artist": "Mel & Kim",
+      "artistNames": [
+        "Mel & Kim"
+      ],
+      "albumTitle": "",
+      "releaseDate": "1987-11-23",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9a/52/fd/9a52fdef-34c2-dc9d-8fa4-462c4bb99e8b/17UM1IM53286.rgb.jpg/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/fi/album/rockin-around-the-christmas-tree/1445017105?i=1445017114",
+      "sourceUrl": "https://music.apple.com/fi/album/rockin-around-the-christmas-tree/1445017105?i=1445017114",
       "explicit": false,
       "genres": [
         "Christmas",
