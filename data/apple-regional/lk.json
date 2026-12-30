@@ -4,7 +4,7 @@
   "region": "LK",
   "regionName": "Sri Lanka",
   "sourceUrl": "https://rss.marketingtools.apple.com/api/v2/lk/music/most-played/50/playlists.json",
-  "updatedAt": "2026-12-29T15:06:51.000Z",
+  "updatedAt": "2026-12-30T14:26:19.000Z",
   "stale": false,
   "playlistCount": 50,
   "playlists": [
@@ -25,6 +25,21 @@
     },
     {
       "position": 2,
+      "id": "apple:pl.d272da47d29c4da292ef139462308625",
+      "provider": "apple-music",
+      "appleId": "pl.d272da47d29c4da292ef139462308625",
+      "title": "Anirudh Ravichander Tamil Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/85/84/dd/8584ddc7-a699-bb7d-027a-d3132ffb9582/mza_7960699454837846773.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/anirudh-ravichander-tamil-essentials/pl.d272da47d29c4da292ef139462308625",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 3,
       "id": "apple:pl.b0e04e25887741ea845e1d5c88397fd4",
       "provider": "apple-music",
       "appleId": "pl.b0e04e25887741ea845e1d5c88397fd4",
@@ -39,37 +54,7 @@
       ]
     },
     {
-      "position": 3,
-      "id": "apple:pl.8492f1549ccc42138508914ade74cd38",
-      "provider": "apple-music",
-      "appleId": "pl.8492f1549ccc42138508914ade74cd38",
-      "title": "Harris Jayaraj Tamil Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/15/a7/58/15a7581b-4056-d274-6ed7-1c2a61461d81/pr_source.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/harris-jayaraj-tamil-essentials/pl.8492f1549ccc42138508914ade74cd38",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
       "position": 4,
-      "id": "apple:pl.6ea68024aeae49ca9e81eaac6ef929cf",
-      "provider": "apple-music",
-      "appleId": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
-      "title": "Christmas Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/ad/b1/f0adb14f-d581-6d95-62e6-0fd84a0c96b8/57a96970-255e-4ff3-be97-702d0a64dd05.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/christmas-hits/pl.6ea68024aeae49ca9e81eaac6ef929cf",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 5,
       "id": "apple:pl.c9d64502ed33434e8ec4416a9d05c3e9",
       "provider": "apple-music",
       "appleId": "pl.c9d64502ed33434e8ec4416a9d05c3e9",
@@ -84,13 +69,28 @@
       ]
     },
     {
-      "position": 6,
-      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "position": 5,
+      "id": "apple:pl.76d32f712e4a4bd28b15b6622b939553",
       "provider": "apple-music",
-      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "title": "Today’s Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e7/86/50/e78650c3-6746-6009-2c04-21b6a723fb79/458c1fc7-c432-425d-a0fb-143d5292cf61.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "appleId": "pl.76d32f712e4a4bd28b15b6622b939553",
+      "title": "Afro House 2027",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/_G95yWcpPVsIFbrbQDXp1A/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/lk/playlist/afro-house-2027/pl.76d32f712e4a4bd28b15b6622b939553",
+      "interests": [
+        "electronic"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 6,
+      "id": "apple:pl.8492f1549ccc42138508914ade74cd38",
+      "provider": "apple-music",
+      "appleId": "pl.8492f1549ccc42138508914ade74cd38",
+      "title": "Harris Jayaraj Tamil Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/15/a7/58/15a7581b-4056-d274-6ed7-1c2a61461d81/pr_source.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/harris-jayaraj-tamil-essentials/pl.8492f1549ccc42138508914ade74cd38",
       "interests": [
         "popular"
       ],
@@ -100,14 +100,15 @@
     },
     {
       "position": 7,
-      "id": "apple:pl.d272da47d29c4da292ef139462308625",
+      "id": "apple:pl.bd55c25265aa4de8b3fc3e0960751846",
       "provider": "apple-music",
-      "appleId": "pl.d272da47d29c4da292ef139462308625",
-      "title": "Anirudh Ravichander Tamil Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/85/84/dd/8584ddc7-a699-bb7d-027a-d3132ffb9582/mza_7960699454837846773.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/anirudh-ravichander-tamil-essentials/pl.d272da47d29c4da292ef139462308625",
+      "appleId": "pl.bd55c25265aa4de8b3fc3e0960751846",
+      "title": "Chill House",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/c6/af/9a/c6af9a03-1028-06f5-e3a3-ce4cde616d6b/U0MtTVMtV1ctQ2hpbGxfSG91c2UtQURBTV9JRD0xMDgzNjkzNjA5LnBuZw.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/chill-house/pl.bd55c25265aa4de8b3fc3e0960751846",
       "interests": [
-        "popular"
+        "electronic",
+        "chill"
       ],
       "regions": [
         "LK"
@@ -130,14 +131,14 @@
     },
     {
       "position": 9,
-      "id": "apple:pl.095674e8aa794e8bb39a175d0274f1d3",
+      "id": "apple:pl.6ea68024aeae49ca9e81eaac6ef929cf",
       "provider": "apple-music",
-      "appleId": "pl.095674e8aa794e8bb39a175d0274f1d3",
-      "title": "A-List Pop: Best of 2026",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/4a/3a/78/4a3a78fc-0d44-2ed8-c965-93f57b6d780f/baeeb606-6316-4fab-bd0a-edba23ab79eb.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/a-list-pop-best-of-2026/pl.095674e8aa794e8bb39a175d0274f1d3",
+      "appleId": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
+      "title": "Christmas Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/ad/b1/f0adb14f-d581-6d95-62e6-0fd84a0c96b8/57a96970-255e-4ff3-be97-702d0a64dd05.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/christmas-hits/pl.6ea68024aeae49ca9e81eaac6ef929cf",
       "interests": [
-        "pop"
+        "popular"
       ],
       "regions": [
         "LK"
@@ -145,12 +146,12 @@
     },
     {
       "position": 10,
-      "id": "apple:pl.16dd518307514957a6d03ff0f1835ded",
+      "id": "apple:pl.af4d982795c6472ea48579eb147cd726",
       "provider": "apple-music",
-      "appleId": "pl.16dd518307514957a6d03ff0f1835ded",
-      "title": "2000s Tamil Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/d0/79/ed/d079edd0-cc47-10cb-991b-cfa7bedf6708/57e0890e-b76a-4c32-b241-31f4e100a2e5.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/2000s-tamil-essentials/pl.16dd518307514957a6d03ff0f1835ded",
+      "appleId": "pl.af4d982795c6472ea48579eb147cd726",
+      "title": "’80s Hits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/17/10/9c/17109c78-a9f2-05bf-662d-3cd126e47458/82ff49a3-d0ce-497d-bd29-1be6b257f000.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/80s-hits-essentials/pl.af4d982795c6472ea48579eb147cd726",
       "interests": [
         "popular"
       ],
@@ -175,14 +176,14 @@
     },
     {
       "position": 12,
-      "id": "apple:pl.ee26872314e349ddaa91050dadbbaaff",
+      "id": "apple:pl.16dd518307514957a6d03ff0f1835ded",
       "provider": "apple-music",
-      "appleId": "pl.ee26872314e349ddaa91050dadbbaaff",
-      "title": "Viral Workout",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/46/9d/7b/469d7b24-d343-9f0a-27c0-2112b40dc513/d9221f7b-fe58-47c1-a1ea-2f5a19c03168.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/viral-workout/pl.ee26872314e349ddaa91050dadbbaaff",
+      "appleId": "pl.16dd518307514957a6d03ff0f1835ded",
+      "title": "2000s Tamil Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/d0/79/ed/d079edd0-cc47-10cb-991b-cfa7bedf6708/57e0890e-b76a-4c32-b241-31f4e100a2e5.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/2000s-tamil-essentials/pl.16dd518307514957a6d03ff0f1835ded",
       "interests": [
-        "workout"
+        "popular"
       ],
       "regions": [
         "LK"
@@ -190,15 +191,14 @@
     },
     {
       "position": 13,
-      "id": "apple:pl.bd55c25265aa4de8b3fc3e0960751846",
+      "id": "apple:pl.cf5a5e61e9de46459101fd8837cf3b12",
       "provider": "apple-music",
-      "appleId": "pl.bd55c25265aa4de8b3fc3e0960751846",
-      "title": "Chill House",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/c6/af/9a/c6af9a03-1028-06f5-e3a3-ce4cde616d6b/U0MtTVMtV1ctQ2hpbGxfSG91c2UtQURBTV9JRD0xMDgzNjkzNjA5LnBuZw.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/chill-house/pl.bd55c25265aa4de8b3fc3e0960751846",
+      "appleId": "pl.cf5a5e61e9de46459101fd8837cf3b12",
+      "title": "Olivia Dean Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/20/f8/cd/20f8cdfe-17fb-d2e2-95eb-a792e04dc3a9/ami-identity-f52e0b359bd0b631eed306be613c82a2-2025-09-26T05-41-56.283Z_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/olivia-dean-essentials/pl.cf5a5e61e9de46459101fd8837cf3b12",
       "interests": [
-        "electronic",
-        "chill"
+        "popular"
       ],
       "regions": [
         "LK"
@@ -206,14 +206,14 @@
     },
     {
       "position": 14,
-      "id": "apple:pl.76d32f712e4a4bd28b15b6622b939553",
+      "id": "apple:pl.e0da7ca9d8774f1ca6461d66a3c01f55",
       "provider": "apple-music",
-      "appleId": "pl.76d32f712e4a4bd28b15b6622b939553",
-      "title": "Afro House 2027",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/_G95yWcpPVsIFbrbQDXp1A/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/lk/playlist/afro-house-2027/pl.76d32f712e4a4bd28b15b6622b939553",
+      "appleId": "pl.e0da7ca9d8774f1ca6461d66a3c01f55",
+      "title": "2010s Tamil Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/e7/9a/c5/e79ac52c-9061-3e4a-de1e-46cb6cbdad32/635947e6-89e2-4036-9e79-5effc76ea053.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/2010s-tamil-essentials/pl.e0da7ca9d8774f1ca6461d66a3c01f55",
       "interests": [
-        "electronic"
+        "popular"
       ],
       "regions": [
         "LK"
@@ -221,12 +221,12 @@
     },
     {
       "position": 15,
-      "id": "apple:pl.786e1e02378e46a0823383eac33f96a8",
+      "id": "apple:pl.3a85cc83130443b68415718f19372cf4",
       "provider": "apple-music",
-      "appleId": "pl.786e1e02378e46a0823383eac33f96a8",
-      "title": "’90s Tamil Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/af/9c/9e/af9c9e21-5917-9f76-034b-fe619ed23462/76ce0751-72d1-421c-8fd3-a9a043ff0eee.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/90s-tamil-essentials/pl.786e1e02378e46a0823383eac33f96a8",
+      "appleId": "pl.3a85cc83130443b68415718f19372cf4",
+      "title": "Today’s Easy Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/97/fe/04/97fe04ce-1278-58db-3e7c-b0312ce6c65b/U0MtTVMtV1ctVG9kYXlfc19FYXN5X0hpdHMtQURBTV9JRD0xMjc3Mzk3MjU1LnBuZw.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/todays-easy-hits/pl.3a85cc83130443b68415718f19372cf4",
       "interests": [
         "popular"
       ],
@@ -236,111 +236,6 @@
     },
     {
       "position": 16,
-      "id": "apple:pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "provider": "apple-music",
-      "appleId": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "title": "A-List Pop",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/49/de/36/49de36b0-325b-55c7-b769-a0e7fc7add2c/8259e824-8161-489c-baf0-1a944aae4560.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/a-list-pop/pl.5ee8333dbe944d9f9151e97d92d1ead9",
-      "interests": [
-        "pop"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 17,
-      "id": "apple:pl.c11cc10bbcad44a8842f7d9567634647",
-      "provider": "apple-music",
-      "appleId": "pl.c11cc10bbcad44a8842f7d9567634647",
-      "title": "ABBA Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/77/b2/e3/77b2e3f8-3af4-1928-f411-901705218d2d/mza_402627401905230864.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/abba-essentials/pl.c11cc10bbcad44a8842f7d9567634647",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 18,
-      "id": "apple:pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
-      "provider": "apple-music",
-      "appleId": "pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
-      "title": "’90s Hits Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/04/15/5a/04155ad9-1d3e-de9d-dc93-e0a48b147d8a/0c57ac7b-73c4-4c07-a2ea-3e7eff58f4d5.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/90s-hits-essentials/pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 19,
-      "id": "apple:pl.6b1b5dfda067443481265436811002f1",
-      "provider": "apple-music",
-      "appleId": "pl.6b1b5dfda067443481265436811002f1",
-      "title": "2010s Hits Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/c3/e9/2a/c3e92a70-e987-00e0-4577-d2e8fc10fdae/571b185f-751e-4050-879b-c2bcb459af6e.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/2010s-hits-essentials/pl.6b1b5dfda067443481265436811002f1",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 20,
-      "id": "apple:pl.9575935a4ed842e0951f6dc29791396b",
-      "provider": "apple-music",
-      "appleId": "pl.9575935a4ed842e0951f6dc29791396b",
-      "title": "Breaking Tamil",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d8/33/88/d83388e4-edd9-cf54-4041-2c5f2d3e959b/U0MtTVMtV1ctQnJlYWtpbmdfVGFtaWwtQURBTV9JRD0xMTI2MTQ4ODMyLnBuZw.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/breaking-tamil/pl.9575935a4ed842e0951f6dc29791396b",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 21,
-      "id": "apple:pl.ccb9971c508346e395190031891192da",
-      "provider": "apple-music",
-      "appleId": "pl.ccb9971c508346e395190031891192da",
-      "title": "Tamil Dance",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/16/68/e9/1668e91d-f520-0bcb-2455-bec6b3b865fa/4621912c-a30b-4291-8190-a4a77500b824.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/tamil-dance/pl.ccb9971c508346e395190031891192da",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 22,
-      "id": "apple:pl.6bf4415b83ce4f3789614ac4c3675740",
-      "provider": "apple-music",
-      "appleId": "pl.6bf4415b83ce4f3789614ac4c3675740",
-      "title": "danceXL",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f3/b2/89/f3b289b0-211c-277e-73d7-4f6d053ff416/327dbbef-2912-4ec7-ba31-32bc72784c3d.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/dancexl/pl.6bf4415b83ce4f3789614ac4c3675740",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 23,
       "id": "apple:pl.27f88e5d6448461cae924a4a8d08ac52",
       "provider": "apple-music",
       "appleId": "pl.27f88e5d6448461cae924a4a8d08ac52",
@@ -355,68 +250,7 @@
       ]
     },
     {
-      "position": 24,
-      "id": "apple:pl.e25dfca3a05347f9bbaeb2691793ebb6",
-      "provider": "apple-music",
-      "appleId": "pl.e25dfca3a05347f9bbaeb2691793ebb6",
-      "title": "Worship Today",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/77/9d/81/779d81cc-85b8-a050-2c6c-b27f52c1fc15/U0MtTVMtV1ctV29yc2hpcF9Ub2RheS1BREFNX0lEPTExMjQyMjI5NTUucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/worship-today/pl.e25dfca3a05347f9bbaeb2691793ebb6",
-      "interests": [
-        "gospel",
-        "devotional"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 25,
-      "id": "apple:pl.21bb36fa780844f4868b8a95b21a062a",
-      "provider": "apple-music",
-      "appleId": "pl.21bb36fa780844f4868b8a95b21a062a",
-      "title": "Tamil Workout",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ac/55/b4/ac55b478-6175-bbb5-74a4-43178f1fa05c/592c71e4-c6f2-4cae-8350-0acbf9731e37.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/tamil-workout/pl.21bb36fa780844f4868b8a95b21a062a",
-      "interests": [
-        "workout"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 26,
-      "id": "apple:pl.2eac940622cb4687b54fa4b31acd1aec",
-      "provider": "apple-music",
-      "appleId": "pl.2eac940622cb4687b54fa4b31acd1aec",
-      "title": "Bollywood Hits: Best of 2026",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/cb/41/88/cb4188d3-c367-711e-038f-84168827b651/1bfd8cbd-a0cf-4d25-bccd-6d3fa15feb3b.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/bollywood-hits-best-of-2026/pl.2eac940622cb4687b54fa4b31acd1aec",
-      "interests": [
-        "indian"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 27,
-      "id": "apple:pl.ee7b1aea4b5f42d398e6cd3084f7396b",
-      "provider": "apple-music",
-      "appleId": "pl.ee7b1aea4b5f42d398e6cd3084f7396b",
-      "title": "Dua Lipa Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/fc/05/ea/fc05eaef-da77-d1a1-cccd-058d2668beaf/1fbd4b36-578b-4bad-be97-d4910f004da8_ami-identity-6a4cdfcea5ca482d082ae1239048d924-2024-03-13T19-39-37.988Z_cropped.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/dua-lipa-essentials/pl.ee7b1aea4b5f42d398e6cd3084f7396b",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 28,
+      "position": 17,
       "id": "apple:pl.276f415b1479409d8623fc5f348df4d2",
       "provider": "apple-music",
       "appleId": "pl.276f415b1479409d8623fc5f348df4d2",
@@ -431,15 +265,181 @@
       ]
     },
     {
-      "position": 29,
-      "id": "apple:pl.dbd712beded846dca273d5d3259d28aa",
+      "position": 18,
+      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
       "provider": "apple-music",
-      "appleId": "pl.dbd712beded846dca273d5d3259d28aa",
-      "title": "Pure Focus",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/57/3e/bd/573ebdf3-c986-17e6-4bff-95bd340d4fb6/U0MtTVMtV1ctUHVyZV9Gb2N1cy1BREFNX0lEPTExMjQ1Njc1NDEucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/pure-focus/pl.dbd712beded846dca273d5d3259d28aa",
+      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "title": "Today’s Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e7/86/50/e78650c3-6746-6009-2c04-21b6a723fb79/458c1fc7-c432-425d-a0fb-143d5292cf61.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb",
       "interests": [
-        "focus"
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 19,
+      "id": "apple:pl.095674e8aa794e8bb39a175d0274f1d3",
+      "provider": "apple-music",
+      "appleId": "pl.095674e8aa794e8bb39a175d0274f1d3",
+      "title": "A-List Pop: Best of 2026",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/4a/3a/78/4a3a78fc-0d44-2ed8-c965-93f57b6d780f/baeeb606-6316-4fab-bd0a-edba23ab79eb.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/a-list-pop-best-of-2026/pl.095674e8aa794e8bb39a175d0274f1d3",
+      "interests": [
+        "pop"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 20,
+      "id": "apple:pl.786e1e02378e46a0823383eac33f96a8",
+      "provider": "apple-music",
+      "appleId": "pl.786e1e02378e46a0823383eac33f96a8",
+      "title": "’90s Tamil Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/af/9c/9e/af9c9e21-5917-9f76-034b-fe619ed23462/76ce0751-72d1-421c-8fd3-a9a043ff0eee.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/90s-tamil-essentials/pl.786e1e02378e46a0823383eac33f96a8",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 21,
+      "id": "apple:pl.d344b36105ea4a46a826e3ab7b899140",
+      "provider": "apple-music",
+      "appleId": "pl.d344b36105ea4a46a826e3ab7b899140",
+      "title": "Arijit Singh Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/e1/e9/56/e1e956fc-919e-b2c9-924d-a8b54be35d3c/pr_source.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/arijit-singh-essentials/pl.d344b36105ea4a46a826e3ab7b899140",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 22,
+      "id": "apple:pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "provider": "apple-music",
+      "appleId": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "title": "A-List Pop",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/49/de/36/49de36b0-325b-55c7-b769-a0e7fc7add2c/8259e824-8161-489c-baf0-1a944aae4560.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/a-list-pop/pl.5ee8333dbe944d9f9151e97d92d1ead9",
+      "interests": [
+        "pop"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 23,
+      "id": "apple:pl.ee26872314e349ddaa91050dadbbaaff",
+      "provider": "apple-music",
+      "appleId": "pl.ee26872314e349ddaa91050dadbbaaff",
+      "title": "Viral Workout",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/46/9d/7b/469d7b24-d343-9f0a-27c0-2112b40dc513/d9221f7b-fe58-47c1-a1ea-2f5a19c03168.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/viral-workout/pl.ee26872314e349ddaa91050dadbbaaff",
+      "interests": [
+        "workout"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 24,
+      "id": "apple:pl.6b1b5dfda067443481265436811002f1",
+      "provider": "apple-music",
+      "appleId": "pl.6b1b5dfda067443481265436811002f1",
+      "title": "2010s Hits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/c3/e9/2a/c3e92a70-e987-00e0-4577-d2e8fc10fdae/571b185f-751e-4050-879b-c2bcb459af6e.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/2010s-hits-essentials/pl.6b1b5dfda067443481265436811002f1",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 25,
+      "id": "apple:pl.047294ae14a24e5993d1f7ab2b127188",
+      "provider": "apple-music",
+      "appleId": "pl.047294ae14a24e5993d1f7ab2b127188",
+      "title": "Pure Motivation",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/77/47/65/774765f4-1637-83be-c8c0-5e7d90dee202/U0MtTVMtV1ctUHVyZV9Nb3RpdmF0aW9uLUFEQU1fSUQ9MTI4NzEwMjE2NS5wbmc.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/pure-motivation/pl.047294ae14a24e5993d1f7ab2b127188",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 26,
+      "id": "apple:pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
+      "provider": "apple-music",
+      "appleId": "pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
+      "title": "’90s Hits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/04/15/5a/04155ad9-1d3e-de9d-dc93-e0a48b147d8a/0c57ac7b-73c4-4c07-a2ea-3e7eff58f4d5.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/90s-hits-essentials/pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 27,
+      "id": "apple:pl.21bb36fa780844f4868b8a95b21a062a",
+      "provider": "apple-music",
+      "appleId": "pl.21bb36fa780844f4868b8a95b21a062a",
+      "title": "Tamil Workout",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ac/55/b4/ac55b478-6175-bbb5-74a4-43178f1fa05c/592c71e4-c6f2-4cae-8350-0acbf9731e37.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/tamil-workout/pl.21bb36fa780844f4868b8a95b21a062a",
+      "interests": [
+        "workout"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 28,
+      "id": "apple:pl.4c62f568a0d64293a9c362037175c09b",
+      "provider": "apple-music",
+      "appleId": "pl.4c62f568a0d64293a9c362037175c09b",
+      "title": "Hip-Hop Workout",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b9/18/02/b9180250-a496-520c-70eb-6f01710b083d/U0MtTVMtV1ctSGlwLUhvcF9Xb3Jrb3V0LUFEQU1fSUQ9MTAwNDc4MTM5Ni5wbmc.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/hip-hop-workout/pl.4c62f568a0d64293a9c362037175c09b",
+      "interests": [
+        "hip-hop",
+        "workout"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 29,
+      "id": "apple:pl.c9752fe67935471b9861985d0d29512c",
+      "provider": "apple-music",
+      "appleId": "pl.c9752fe67935471b9861985d0d29512c",
+      "title": "Workout Motivation",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/SG-MQ-US-032-Image000001/v4/5d/2d/63/5d2d63a2-d036-e82b-95b1-47dc1b3d3086/image/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/lk/playlist/workout-motivation/pl.c9752fe67935471b9861985d0d29512c",
+      "interests": [
+        "workout"
       ],
       "regions": [
         "LK"
@@ -447,12 +447,12 @@
     },
     {
       "position": 30,
-      "id": "apple:pl.f820ed7063f9447f8751abf885525698",
+      "id": "apple:pl.6bf4415b83ce4f3789614ac4c3675740",
       "provider": "apple-music",
-      "appleId": "pl.f820ed7063f9447f8751abf885525698",
-      "title": "Office DJ",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/38/d1/ab/38d1ab2b-9939-54cc-faa5-109ac3956ff2/41fbfe79-2af6-43e4-b42a-bbea964b9670.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/office-dj/pl.f820ed7063f9447f8751abf885525698",
+      "appleId": "pl.6bf4415b83ce4f3789614ac4c3675740",
+      "title": "danceXL",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f3/b2/89/f3b289b0-211c-277e-73d7-4f6d053ff416/327dbbef-2912-4ec7-ba31-32bc72784c3d.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/dancexl/pl.6bf4415b83ce4f3789614ac4c3675740",
       "interests": [
         "popular"
       ],
@@ -462,27 +462,12 @@
     },
     {
       "position": 31,
-      "id": "apple:pl.c21556629e97453f9672feb9d8f228a3",
+      "id": "apple:pl.cb0508b384994fc399427eb0b29d0ae8",
       "provider": "apple-music",
-      "appleId": "pl.c21556629e97453f9672feb9d8f228a3",
-      "title": "Pop Throwback",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/4d/bb/99/4dbb998c-a011-4cee-35cc-065b3145acfc/U0MtTVMtV1ctUG9wX1Rocm93YmFjay1BREFNX0lEPTExNTY1MzQ0ODIucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/pop-throwback/pl.c21556629e97453f9672feb9d8f228a3",
-      "interests": [
-        "pop"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 32,
-      "id": "apple:pl.8acc4c4f051d44779c2614b0d8bd9452",
-      "provider": "apple-music",
-      "appleId": "pl.8acc4c4f051d44779c2614b0d8bd9452",
-      "title": "Ilaiyaraaja Tamil Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/72/c3/32/72c3322b-e100-16a8-e713-5748c7c76b93/mza_4680178773015887139.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/ilaiyaraaja-tamil-essentials/pl.8acc4c4f051d44779c2614b0d8bd9452",
+      "appleId": "pl.cb0508b384994fc399427eb0b29d0ae8",
+      "title": "Harry Styles’ Together, Together Tour Set List",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/97/1b/c1/971bc1ec-f01c-c7c2-8198-e9c181a934bf/ami-identity-791347ad3355b27570c9666937af64bc-2026-01-15T17-03-41.148Z_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/harry-styles-together-together-tour-set-list/pl.cb0508b384994fc399427eb0b29d0ae8",
       "interests": [
         "popular"
       ],
@@ -491,13 +476,28 @@
       ]
     },
     {
-      "position": 33,
-      "id": "apple:pl.53a64a71d0b543418147a1d071a7fd00",
+      "position": 32,
+      "id": "apple:pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
       "provider": "apple-music",
-      "appleId": "pl.53a64a71d0b543418147a1d071a7fd00",
-      "title": "S. P. Balasubrahmanyam Tamil Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/07/dc/b1/07dcb132-bf20-55df-9dc7-e9e1ede1eb05/mza_3297778456194708199.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/s-p-balasubrahmanyam-tamil-essentials/pl.53a64a71d0b543418147a1d071a7fd00",
+      "appleId": "pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
+      "title": "Rap Life: Best of 2026",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/3d/19/15/3d191528-b023-c8c5-aa58-ffb85311c716/44a1519f-7ef9-4449-bb36-3bc6a176c9b8.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/rap-life-best-of-2026/pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
+      "interests": [
+        "hip-hop"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 33,
+      "id": "apple:pl.cc0486f6236d482da2362e5dcd6d9b3e",
+      "provider": "apple-music",
+      "appleId": "pl.cc0486f6236d482da2362e5dcd6d9b3e",
+      "title": "Pure Throwback",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/74/8f/36/748f36e4-0cd4-8ead-05c3-1374cdebe1ff/U0MtTVMtV1ctUHVyZV9UaHJvd2JhY2stQURBTV9JRD0xMzI3Nzk3NTcwLnBuZw.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/pure-throwback/pl.cc0486f6236d482da2362e5dcd6d9b3e",
       "interests": [
         "popular"
       ],
@@ -507,6 +507,21 @@
     },
     {
       "position": 34,
+      "id": "apple:pl.efaeab71d9cd4e079d9d1097c3b6b525",
+      "provider": "apple-music",
+      "appleId": "pl.efaeab71d9cd4e079d9d1097c3b6b525",
+      "title": "Adele Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a2/2d/df/a22ddf71-9254-043c-c162-11fbc25c5ff3/mzl.ilbjswky.jpg/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/adele-essentials/pl.efaeab71d9cd4e079d9d1097c3b6b525",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 35,
       "id": "apple:pl.725376c1e6b14915b7e27a919db39c52",
       "provider": "apple-music",
       "appleId": "pl.725376c1e6b14915b7e27a919db39c52",
@@ -521,7 +536,67 @@
       ]
     },
     {
-      "position": 35,
+      "position": 36,
+      "id": "apple:pl.dbd712beded846dca273d5d3259d28aa",
+      "provider": "apple-music",
+      "appleId": "pl.dbd712beded846dca273d5d3259d28aa",
+      "title": "Pure Focus",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/57/3e/bd/573ebdf3-c986-17e6-4bff-95bd340d4fb6/U0MtTVMtV1ctUHVyZV9Gb2N1cy1BREFNX0lEPTExMjQ1Njc1NDEucG5n.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/pure-focus/pl.dbd712beded846dca273d5d3259d28aa",
+      "interests": [
+        "focus"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 37,
+      "id": "apple:pl.c21556629e97453f9672feb9d8f228a3",
+      "provider": "apple-music",
+      "appleId": "pl.c21556629e97453f9672feb9d8f228a3",
+      "title": "Pop Throwback",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/4d/bb/99/4dbb998c-a011-4cee-35cc-065b3145acfc/U0MtTVMtV1ctUG9wX1Rocm93YmFjay1BREFNX0lEPTExNTY1MzQ0ODIucG5n.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/pop-throwback/pl.c21556629e97453f9672feb9d8f228a3",
+      "interests": [
+        "pop"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 38,
+      "id": "apple:pl.2a0b1ea7704842f4b956e959067b8389",
+      "provider": "apple-music",
+      "appleId": "pl.2a0b1ea7704842f4b956e959067b8389",
+      "title": "In My Room",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/0a/9a/e1/0a9ae10b-c36d-0ec8-e12b-a5453e457f2b/U0MtTVMtV1ctSW5fTXlfUm9vbS1BREFNX0lEPTExNDQ1NzA1MjkucG5n.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/in-my-room/pl.2a0b1ea7704842f4b956e959067b8389",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 39,
+      "id": "apple:pl.ccb9971c508346e395190031891192da",
+      "provider": "apple-music",
+      "appleId": "pl.ccb9971c508346e395190031891192da",
+      "title": "Tamil Dance",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/16/68/e9/1668e91d-f520-0bcb-2455-bec6b3b865fa/4621912c-a30b-4291-8190-a4a77500b824.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/tamil-dance/pl.ccb9971c508346e395190031891192da",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 40,
       "id": "apple:pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
       "provider": "apple-music",
       "appleId": "pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
@@ -536,52 +611,7 @@
       ]
     },
     {
-      "position": 36,
-      "id": "apple:pl.af4d982795c6472ea48579eb147cd726",
-      "provider": "apple-music",
-      "appleId": "pl.af4d982795c6472ea48579eb147cd726",
-      "title": "’80s Hits Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/17/10/9c/17109c78-a9f2-05bf-662d-3cd126e47458/82ff49a3-d0ce-497d-bd29-1be6b257f000.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/80s-hits-essentials/pl.af4d982795c6472ea48579eb147cd726",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 37,
-      "id": "apple:pl.5042238be0a34ee883ceeafe4bcec9c9",
-      "provider": "apple-music",
-      "appleId": "pl.5042238be0a34ee883ceeafe4bcec9c9",
-      "title": "Hariharan Essentials (Tamil)",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/c7/fa/e8/c7fae889-0679-4a0d-bef2-2e51678c67c2/mza_15796248150659662369.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/hariharan-essentials-tamil/pl.5042238be0a34ee883ceeafe4bcec9c9",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 38,
-      "id": "apple:pl.5e89c02ba15242b5a78e9cde996e9de4",
-      "provider": "apple-music",
-      "appleId": "pl.5e89c02ba15242b5a78e9cde996e9de4",
-      "title": "Tamil Kalyanam Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/9c/2d/e0/9c2de0c6-d3e5-ad6b-c286-8afa8d450c68/ee93c688-2a13-480f-b66d-dd83594b4569.png/100x25cc.jpg",
-      "appleUrl": "https://music.apple.com/lk/playlist/tamil-kalyanam-hits/pl.5e89c02ba15242b5a78e9cde996e9de4",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 39,
+      "position": 41,
       "id": "apple:pl.cb4d1c09a2df4230a78d0395fe1f8fde",
       "provider": "apple-music",
       "appleId": "pl.cb4d1c09a2df4230a78d0395fe1f8fde",
@@ -596,44 +626,13 @@
       ]
     },
     {
-      "position": 40,
-      "id": "apple:pl.674abcd261d04582b58d6388394cd047",
-      "provider": "apple-music",
-      "appleId": "pl.674abcd261d04582b58d6388394cd047",
-      "title": "Hip-Hop/R&B Throwback",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f3/ff/37/f3ff3768-3089-ae2f-f5d1-c89599b84313/U0MtTVMtV1ctSGlwLUhvcF9SX0JfVGhyb3diYWNrLUFEQU1fSUQ9MTExMjk3MjQzMC5wbmc.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/hip-hop-r-b-throwback/pl.674abcd261d04582b58d6388394cd047",
-      "interests": [
-        "hip-hop",
-        "rnb"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 41,
-      "id": "apple:pl.64788b51063c47eabeb47e1953441e9e",
-      "provider": "apple-music",
-      "appleId": "pl.64788b51063c47eabeb47e1953441e9e",
-      "title": "Today’s Country: Best of 2026",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/58/32/5d/58325d38-4f76-afd0-e7b6-c4798f7bb9c8/3167c5ab-801c-4e90-9135-6f9d57cde97f.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/todays-country-best-of-2026/pl.64788b51063c47eabeb47e1953441e9e",
-      "interests": [
-        "country"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
       "position": 42,
-      "id": "apple:pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
+      "id": "apple:pl.8961ea5622064d4dadd6fa3cadf1c89d",
       "provider": "apple-music",
-      "appleId": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
-      "title": "Grand Theft Auto VI: The Album | GTA 6 Soundtrack Playlist 2026",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/K30pg97azRMlbIdgrwXQdA/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/lk/playlist/grand-theft-auto-vi-the-album-gta-6-soundtrack-playlist-2026/pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
+      "appleId": "pl.8961ea5622064d4dadd6fa3cadf1c89d",
+      "title": "Imagine Dragons Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/56/4f/8c/564f8c1d-8a70-7e49-cb01-16d1c0c40f59/ami_U003aidentity_U003a0dee3e31f20984eeb377fa8009444095-2026-12-11T04-44-06.610Z_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/imagine-dragons-essentials/pl.8961ea5622064d4dadd6fa3cadf1c89d",
       "interests": [
         "popular"
       ],
@@ -643,82 +642,6 @@
     },
     {
       "position": 43,
-      "id": "apple:pl.df64d6dd79a842aebabdd2d20ec85b9e",
-      "provider": "apple-music",
-      "appleId": "pl.df64d6dd79a842aebabdd2d20ec85b9e",
-      "title": "KPOPWRLD: Best of 2026",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a7/e4/7a/a7e47ad7-5703-7144-3149-0dc5c667f6fe/81857f77-b0f6-48f8-a932-422f2384c671.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/kpopwrld-best-of-2026/pl.df64d6dd79a842aebabdd2d20ec85b9e",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 44,
-      "id": "apple:pl.06a94ac8b3fc41c2bef77143d70e63a8",
-      "provider": "apple-music",
-      "appleId": "pl.06a94ac8b3fc41c2bef77143d70e63a8",
-      "title": "Worship Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e6/a8/3f/e6a83f57-8183-c59b-9f72-a0bb435c30ae/9bf03b46-ce7e-4f19-9846-4d36ea3fa66a.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/worship-essentials/pl.06a94ac8b3fc41c2bef77143d70e63a8",
-      "interests": [
-        "gospel",
-        "devotional"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 45,
-      "id": "apple:pl.3504e5c8e9b543e2a799a4fe6402356f",
-      "provider": "apple-music",
-      "appleId": "pl.3504e5c8e9b543e2a799a4fe6402356f",
-      "title": "G. V. Prakash Kumar Tamil Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features122/v4/a5/f1/60/a5f160a6-8574-d378-c78a-f59c1e6f3e46/mza_16722262254049312592.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/g-v-prakash-kumar-tamil-essentials/pl.3504e5c8e9b543e2a799a4fe6402356f",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 46,
-      "id": "apple:pl.522581bf8c264bafa742e75df9772078",
-      "provider": "apple-music",
-      "appleId": "pl.522581bf8c264bafa742e75df9772078",
-      "title": "Acoustic Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/61/f7/74/61f774a0-09a3-3958-66bf-bd8b5e916fbf/U0MtTVMtV1ctQWNvdXN0aWNfSGl0cy1BREFNX0lEPTExNjIwODg4MDkucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/acoustic-hits/pl.522581bf8c264bafa742e75df9772078",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 47,
-      "id": "apple:pl.4e00049190354efcb44c5aa5979a0c4f",
-      "provider": "apple-music",
-      "appleId": "pl.4e00049190354efcb44c5aa5979a0c4f",
-      "title": "Good Vibes Only",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d7/af/f1/d7aff16d-c5db-0820-cec6-619473be7f84/U0NHT09EIFZJQkVTTkwucG5n.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/good-vibes-only/pl.4e00049190354efcb44c5aa5979a0c4f",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "LK"
-      ]
-    },
-    {
-      "position": 48,
       "id": "apple:pl.d398088b5b114e038297c05d152ba1e4",
       "provider": "apple-music",
       "appleId": "pl.d398088b5b114e038297c05d152ba1e4",
@@ -733,13 +656,13 @@
       ]
     },
     {
-      "position": 49,
-      "id": "apple:pl.9817234dbdee427a98f5cb0999152cdd",
+      "position": 44,
+      "id": "apple:pl.d620ca2334ed4f1786f18e6612afd345",
       "provider": "apple-music",
-      "appleId": "pl.9817234dbdee427a98f5cb0999152cdd",
-      "title": "Mariah Carey Christmas Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/35/16/1b/35161b84-3809-af92-9664-a19070b1ab47/a206dbcd-214d-4b7e-9a08-9035f49050e4.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/mariah-carey-christmas-essentials/pl.9817234dbdee427a98f5cb0999152cdd",
+      "appleId": "pl.d620ca2334ed4f1786f18e6612afd345",
+      "title": "Hugel Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/18/f0/75/18f075b6-e7a2-4dd3-d3eb-06e70d5f9efa/file_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/hugel-essentials/pl.d620ca2334ed4f1786f18e6612afd345",
       "interests": [
         "popular"
       ],
@@ -748,13 +671,88 @@
       ]
     },
     {
-      "position": 50,
-      "id": "apple:pl.4fddda73d87b418287ab7c04b7b42f75",
+      "position": 45,
+      "id": "apple:pl.29b1708918e848d59c849f3e25380916",
       "provider": "apple-music",
-      "appleId": "pl.4fddda73d87b418287ab7c04b7b42f75",
-      "title": "Christmas Crooners",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e9/71/ef/e971efba-c310-7bc5-d420-2e785046caf2/49d99c48-2d4f-4445-9f96-37937847dd81.png/1200x1200bb.jpg?l=en-GB",
-      "appleUrl": "https://music.apple.com/lk/playlist/christmas-crooners/pl.4fddda73d87b418287ab7c04b7b42f75",
+      "appleId": "pl.29b1708918e848d59c849f3e25380916",
+      "title": "Alpha: Best of 2026",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/37/eb/f4/37ebf4af-3461-60a2-cda4-7603f231c35d/518b60f7-2793-4d48-8297-9ee3ebf11d77.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/alpha-best-of-2026/pl.29b1708918e848d59c849f3e25380916",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 46,
+      "id": "apple:pl.659f6a1cac0f4232ad19d1a2cfdc9fb8",
+      "provider": "apple-music",
+      "appleId": "pl.659f6a1cac0f4232ad19d1a2cfdc9fb8",
+      "title": "The Weeknd Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/5a/56/a4/5a56a4df-e9bf-8388-3bd3-72fdb1570d18/ami-identity-777ad796f94973f081f3e54e4b81fcb1-2026-04-16T21-49-06.937Z_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/the-weeknd-essentials/pl.659f6a1cac0f4232ad19d1a2cfdc9fb8",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 47,
+      "id": "apple:pl.4a51dbe8d63245ada8fcfdf59b046245",
+      "provider": "apple-music",
+      "appleId": "pl.4a51dbe8d63245ada8fcfdf59b046245",
+      "title": "Hits français",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/88/8e/94/888e94b0-a66f-1308-2086-51e0d6a08a4c/6af7af7d-b89d-4e1e-91d2-b760ed0875db.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/hits-fran%C3%A7ais/pl.4a51dbe8d63245ada8fcfdf59b046245",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 48,
+      "id": "apple:pl.ee7b1aea4b5f42d398e6cd3084f7396b",
+      "provider": "apple-music",
+      "appleId": "pl.ee7b1aea4b5f42d398e6cd3084f7396b",
+      "title": "Dua Lipa Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/fc/05/ea/fc05eaef-da77-d1a1-cccd-058d2668beaf/1fbd4b36-578b-4bad-be97-d4910f004da8_ami-identity-6a4cdfcea5ca482d082ae1239048d924-2024-03-13T19-39-37.988Z_cropped.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/dua-lipa-essentials/pl.ee7b1aea4b5f42d398e6cd3084f7396b",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 49,
+      "id": "apple:pl.91f43a875d694022ba4b338fce6a8c48",
+      "provider": "apple-music",
+      "appleId": "pl.91f43a875d694022ba4b338fce6a8c48",
+      "title": "Heartbreak Pop",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/e2/df/40/e2df40c0-c4cd-58f6-b2b2-489acdf01cdc/U0MtTVMtV1ctSGVhcnRicmVha19Qb3AtQURBTV9JRD05NzY0NDczMjUucG5n.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/heartbreak-pop/pl.91f43a875d694022ba4b338fce6a8c48",
+      "interests": [
+        "pop"
+      ],
+      "regions": [
+        "LK"
+      ]
+    },
+    {
+      "position": 50,
+      "id": "apple:pl.b7145b2606524fa68dbbc74818f7c4f0",
+      "provider": "apple-music",
+      "appleId": "pl.b7145b2606524fa68dbbc74818f7c4f0",
+      "title": "’90s Dance Party Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/fc/24/51/fc245144-f205-df06-db32-91154cdfeefb/a928eb1d-f60c-4f7c-8584-8c370d53335a.png/1200x1200bb.jpg?l=en-GB",
+      "appleUrl": "https://music.apple.com/lk/playlist/90s-dance-party-essentials/pl.b7145b2606524fa68dbbc74818f7c4f0",
       "interests": [
         "popular"
       ],
