@@ -4,7 +4,7 @@
   "region": "NZ",
   "regionName": "New Zealand",
   "sourceUrl": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/50/playlists.json",
-  "updatedAt": "2027-01-01T15:05:50.000Z",
+  "updatedAt": "2027-01-02T13:52:39.000Z",
   "stale": false,
   "playlistCount": 50,
   "playlists": [
@@ -40,14 +40,15 @@
     },
     {
       "position": 3,
-      "id": "apple:pl.b477839538364c8db8f3950e13731ecc",
+      "id": "apple:pl.9a964a33c1484aec8fdb0cac3e7771ed",
       "provider": "apple-music",
-      "appleId": "pl.b477839538364c8db8f3950e13731ecc",
-      "title": "Party Starters",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/18/f1/49/18f14963-04bc-575b-58cd-5691a8b88b9a/U0MtTVMtV1ctUGFydHlfU3RhcnRlcnMtQURBTV9JRD0xMjA5ODMxMDA3LnBuZw.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/party-starters/pl.b477839538364c8db8f3950e13731ecc",
+      "appleId": "pl.9a964a33c1484aec8fdb0cac3e7771ed",
+      "title": "Pop Chill",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features122/v4/b4/e4/3e/b4e43e28-d2cb-2169-0106-6b9c80163b34/e581e29d-a3f4-40c5-9ec4-8c747b5fc7dc.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/pop-chill/pl.9a964a33c1484aec8fdb0cac3e7771ed",
       "interests": [
-        "popular"
+        "pop",
+        "chill"
       ],
       "regions": [
         "NZ"
@@ -55,14 +56,15 @@
     },
     {
       "position": 4,
-      "id": "apple:pl.48935975f2ab4160a47b68c07ff358c3",
+      "id": "apple:pl.bd55c25265aa4de8b3fc3e0960751846",
       "provider": "apple-music",
-      "appleId": "pl.48935975f2ab4160a47b68c07ff358c3",
-      "title": "Countdown to Midnight",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/43/d8/70/43d87048-54a8-8994-379e-e28d5d04d7c4/cb440deb-9de0-4d30-a696-b8e05a66bbb2.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/countdown-to-midnight/pl.48935975f2ab4160a47b68c07ff358c3",
+      "appleId": "pl.bd55c25265aa4de8b3fc3e0960751846",
+      "title": "Chill House",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/c6/af/9a/c6af9a03-1028-06f5-e3a3-ce4cde616d6b/U0MtTVMtV1ctQ2hpbGxfSG91c2UtQURBTV9JRD0xMDgzNjkzNjA5LnBuZw.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/chill-house/pl.bd55c25265aa4de8b3fc3e0960751846",
       "interests": [
-        "popular"
+        "electronic",
+        "chill"
       ],
       "regions": [
         "NZ"
@@ -85,36 +87,6 @@
     },
     {
       "position": 6,
-      "id": "apple:pl.af4d982795c6472ea48579eb147cd726",
-      "provider": "apple-music",
-      "appleId": "pl.af4d982795c6472ea48579eb147cd726",
-      "title": "’80s Hits Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/17/10/9c/17109c78-a9f2-05bf-662d-3cd126e47458/82ff49a3-d0ce-497d-bd29-1be6b257f000.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/80s-hits-essentials/pl.af4d982795c6472ea48579eb147cd726",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 7,
-      "id": "apple:pl.725376c1e6b14915b7e27a919db39c52",
-      "provider": "apple-music",
-      "appleId": "pl.725376c1e6b14915b7e27a919db39c52",
-      "title": "Easy Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/df/5d/9f/df5d9fa9-6bfb-3206-e684-4d74fb0afe49/U0MtTVMtV1ctRWFzeV9IaXRzLUFEQU1fSUQ9MTIwOTgzMTMzNC5wbmc.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/easy-hits/pl.725376c1e6b14915b7e27a919db39c52",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 8,
       "id": "apple:pl.cf5a5e61e9de46459101fd8837cf3b12",
       "provider": "apple-music",
       "appleId": "pl.cf5a5e61e9de46459101fd8837cf3b12",
@@ -129,16 +101,45 @@
       ]
     },
     {
-      "position": 9,
-      "id": "apple:pl.bd55c25265aa4de8b3fc3e0960751846",
+      "position": 7,
+      "id": "apple:pl.b477839538364c8db8f3950e13731ecc",
       "provider": "apple-music",
-      "appleId": "pl.bd55c25265aa4de8b3fc3e0960751846",
-      "title": "Chill House",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/c6/af/9a/c6af9a03-1028-06f5-e3a3-ce4cde616d6b/U0MtTVMtV1ctQ2hpbGxfSG91c2UtQURBTV9JRD0xMDgzNjkzNjA5LnBuZw.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/chill-house/pl.bd55c25265aa4de8b3fc3e0960751846",
+      "appleId": "pl.b477839538364c8db8f3950e13731ecc",
+      "title": "Party Starters",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/18/f1/49/18f14963-04bc-575b-58cd-5691a8b88b9a/U0MtTVMtV1ctUGFydHlfU3RhcnRlcnMtQURBTV9JRD0xMjA5ODMxMDA3LnBuZw.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/party-starters/pl.b477839538364c8db8f3950e13731ecc",
       "interests": [
-        "electronic",
-        "chill"
+        "popular"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 8,
+      "id": "apple:pl.725376c1e6b14915b7e27a919db39c52",
+      "provider": "apple-music",
+      "appleId": "pl.725376c1e6b14915b7e27a919db39c52",
+      "title": "Easy Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/df/5d/9f/df5d9fa9-6bfb-3206-e684-4d74fb0afe49/U0MtTVMtV1ctRWFzeV9IaXRzLUFEQU1fSUQ9MTIwOTgzMTMzNC5wbmc.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/easy-hits/pl.725376c1e6b14915b7e27a919db39c52",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 9,
+      "id": "apple:pl.af4d982795c6472ea48579eb147cd726",
+      "provider": "apple-music",
+      "appleId": "pl.af4d982795c6472ea48579eb147cd726",
+      "title": "’80s Hits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/17/10/9c/17109c78-a9f2-05bf-662d-3cd126e47458/82ff49a3-d0ce-497d-bd29-1be6b257f000.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/80s-hits-essentials/pl.af4d982795c6472ea48579eb147cd726",
+      "interests": [
+        "popular"
       ],
       "regions": [
         "NZ"
@@ -146,6 +147,21 @@
     },
     {
       "position": 10,
+      "id": "apple:pl.48935975f2ab4160a47b68c07ff358c3",
+      "provider": "apple-music",
+      "appleId": "pl.48935975f2ab4160a47b68c07ff358c3",
+      "title": "Countdown to Midnight",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/43/d8/70/43d87048-54a8-8994-379e-e28d5d04d7c4/cb440deb-9de0-4d30-a696-b8e05a66bbb2.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/countdown-to-midnight/pl.48935975f2ab4160a47b68c07ff358c3",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 11,
       "id": "apple:pl.eb58583340384c71908e94725353ef1d",
       "provider": "apple-music",
       "appleId": "pl.eb58583340384c71908e94725353ef1d",
@@ -160,30 +176,15 @@
       ]
     },
     {
-      "position": 11,
-      "id": "apple:pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
-      "provider": "apple-music",
-      "appleId": "pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
-      "title": "’90s Hits Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/04/15/5a/04155ad9-1d3e-de9d-dc93-e0a48b147d8a/0c57ac7b-73c4-4c07-a2ea-3e7eff58f4d5.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/90s-hits-essentials/pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
       "position": 12,
-      "id": "apple:pl.f8137299b4384e85b99a04c7f0da783f",
+      "id": "apple:pl.28397407efb24386ad02df00ddc70700",
       "provider": "apple-music",
-      "appleId": "pl.f8137299b4384e85b99a04c7f0da783f",
-      "title": "Aotearoa New Zealand Hits Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e8/ea/dc/e8eadc0b-43de-d709-c1ac-df0e23be4fe3/a0195847-c0c5-4d23-8e7f-0bcce0463bac.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/aotearoa-new-zealand-hits-essentials/pl.f8137299b4384e85b99a04c7f0da783f",
+      "appleId": "pl.28397407efb24386ad02df00ddc70700",
+      "title": "Deep House 2027",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/kAmJk0hGFV5FfgBQOxJRng/1200x1200bb.jpg",
+      "appleUrl": "https://music.apple.com/nz/playlist/deep-house-2027/pl.28397407efb24386ad02df00ddc70700",
       "interests": [
-        "popular"
+        "electronic"
       ],
       "regions": [
         "NZ"
@@ -206,6 +207,21 @@
     },
     {
       "position": 14,
+      "id": "apple:pl.f8137299b4384e85b99a04c7f0da783f",
+      "provider": "apple-music",
+      "appleId": "pl.f8137299b4384e85b99a04c7f0da783f",
+      "title": "Aotearoa New Zealand Hits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e8/ea/dc/e8eadc0b-43de-d709-c1ac-df0e23be4fe3/a0195847-c0c5-4d23-8e7f-0bcce0463bac.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/aotearoa-new-zealand-hits-essentials/pl.f8137299b4384e85b99a04c7f0da783f",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 15,
       "id": "apple:pl.b4e64491abae4afeb3bac7bb16d2da86",
       "provider": "apple-music",
       "appleId": "pl.b4e64491abae4afeb3bac7bb16d2da86",
@@ -221,30 +237,15 @@
       ]
     },
     {
-      "position": 15,
-      "id": "apple:pl.28397407efb24386ad02df00ddc70700",
-      "provider": "apple-music",
-      "appleId": "pl.28397407efb24386ad02df00ddc70700",
-      "title": "Deep House 2027",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/kAmJk0hGFV5FfgBQOxJRng/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/nz/playlist/deep-house-2027/pl.28397407efb24386ad02df00ddc70700",
-      "interests": [
-        "electronic"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
       "position": 16,
-      "id": "apple:pl.b0e04e25887741ea845e1d5c88397fd4",
+      "id": "apple:pl.87bb5b36a9bd49db8c975607452bfa2b",
       "provider": "apple-music",
-      "appleId": "pl.b0e04e25887741ea845e1d5c88397fd4",
-      "title": "Essential Christmas",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7c/51/2a/7c512a2c-85dc-0b31-7c65-9661a4b1cf36/dfba94c8-75c8-42d9-ae23-31ddd13573fe.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/essential-christmas/pl.b0e04e25887741ea845e1d5c88397fd4",
+      "appleId": "pl.87bb5b36a9bd49db8c975607452bfa2b",
+      "title": "Today’s Country",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/14/e0/e3/14e0e3fa-e710-cd38-dcde-4ed7345bcbf3/98812de4-0436-4018-a36d-54da7d5d0d4b.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/todays-country/pl.87bb5b36a9bd49db8c975607452bfa2b",
       "interests": [
-        "popular"
+        "country"
       ],
       "regions": [
         "NZ"
@@ -252,12 +253,12 @@
     },
     {
       "position": 17,
-      "id": "apple:pl.88bc653184544ac5a3c88b4e92f8199d",
+      "id": "apple:pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
       "provider": "apple-music",
-      "appleId": "pl.88bc653184544ac5a3c88b4e92f8199d",
-      "title": "Pure Party",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/8c/55/01/8c55013d-7c35-d9f8-c545-f0ac13bff4cd/U0MtTVMtV1ctUHVyZV9QYXJ0eS1BREFNX0lEPTEyOTAxMjg5NDgucG5n.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/pure-party/pl.88bc653184544ac5a3c88b4e92f8199d",
+      "appleId": "pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
+      "title": "’90s Hits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/04/15/5a/04155ad9-1d3e-de9d-dc93-e0a48b147d8a/0c57ac7b-73c4-4c07-a2ea-3e7eff58f4d5.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/90s-hits-essentials/pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
       "interests": [
         "popular"
       ],
@@ -267,14 +268,14 @@
     },
     {
       "position": 18,
-      "id": "apple:pl.6cbec98d25194addb2b012e681e0eff6",
+      "id": "apple:pl.ad0ee1557e3e4feba314fd70f7982766",
       "provider": "apple-music",
-      "appleId": "pl.6cbec98d25194addb2b012e681e0eff6",
-      "title": "Summer Vibes",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/91/c1/96/91c196b3-876d-35a0-80fb-1b559ecbd9a6/U0MtTVMtV1ctU3VtbWVyX1ZpYmVzLWR5bmFtaWNzLUFkYW1fSUQ9IDk3NjQ0OTIwMy5wbmc.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/summer-vibes/pl.6cbec98d25194addb2b012e681e0eff6",
+      "appleId": "pl.ad0ee1557e3e4feba314fd70f7982766",
+      "title": "Pure Workout",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/6d/56/85/6d5685d4-d8bd-d19a-5f8b-8226c1b384dd/f9dedde7-b559-40e4-b8fb-64ca89e2cbbd.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/pure-workout/pl.ad0ee1557e3e4feba314fd70f7982766",
       "interests": [
-        "popular"
+        "workout"
       ],
       "regions": [
         "NZ"
@@ -297,14 +298,14 @@
     },
     {
       "position": 20,
-      "id": "apple:pl.35b8520d9d6a486d9bf5c1b3331165b2",
+      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
       "provider": "apple-music",
-      "appleId": "pl.35b8520d9d6a486d9bf5c1b3331165b2",
-      "title": "Punjabi Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/89/2d/f6/892df696-d58f-971e-234c-8a90b83c910e/a29f614b-4cf7-4432-b734-51345429159a.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/punjabi-hits/pl.35b8520d9d6a486d9bf5c1b3331165b2",
+      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "title": "Today’s Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/fd/0e/24/fd0e24c0-6580-a608-921c-bbf76ead1215/0fb88b57-10f5-4754-a02d-09f01e15112c.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb",
       "interests": [
-        "indian"
+        "popular"
       ],
       "regions": [
         "NZ"
@@ -312,6 +313,21 @@
     },
     {
       "position": 21,
+      "id": "apple:pl.bcf0370c2ae7473cb29d5afb84c7b559",
+      "provider": "apple-music",
+      "appleId": "pl.bcf0370c2ae7473cb29d5afb84c7b559",
+      "title": "Easy Rock",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/44/23/9d/44239de9-a47f-cc2a-c56f-e9fe1ca04298/U0MtTVMtV1ctRWFzeV9Sb2NrLUFEQU1fSUQ9MTMyMjMxMTQyOS5wbmc.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/easy-rock/pl.bcf0370c2ae7473cb29d5afb84c7b559",
+      "interests": [
+        "rock"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 22,
       "id": "apple:pl.522581bf8c264bafa742e75df9772078",
       "provider": "apple-music",
       "appleId": "pl.522581bf8c264bafa742e75df9772078",
@@ -326,83 +342,7 @@
       ]
     },
     {
-      "position": 22,
-      "id": "apple:pl.ced147c9be394031b858787deeedbf96",
-      "provider": "apple-music",
-      "appleId": "pl.ced147c9be394031b858787deeedbf96",
-      "title": "L.A.B Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/23/d3/50/23d35019-9739-0812-ed59-7569cd160492/ami_U003aidentity_U003a2b58b9686341abcdd0551b836dff2c36-2026-12-04T00-28-55.630Z_cropped.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/l-a-b-essentials/pl.ced147c9be394031b858787deeedbf96",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
       "position": 23,
-      "id": "apple:pl.5c7a6dfe62c647849e9679dae0b6b560",
-      "provider": "apple-music",
-      "appleId": "pl.5c7a6dfe62c647849e9679dae0b6b560",
-      "title": "’90s R&B Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/9e/fc/4e/9efc4e2b-dbe8-31d8-7784-473893ddfd15/d32d72a5-f31a-4d1b-afe6-69910564424e.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/90s-r-b-essentials/pl.5c7a6dfe62c647849e9679dae0b6b560",
-      "interests": [
-        "rnb"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 24,
-      "id": "apple:pl.dcc30348803d4d2ab81642c87d933e90",
-      "provider": "apple-music",
-      "appleId": "pl.dcc30348803d4d2ab81642c87d933e90",
-      "title": "Jazz Soul Café",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/cb/61/17/cb61171b-d0da-46ca-1a19-9616a661859d/U0MtTVMtV1ctSmF6el9Tb3VsX0NhZmVfLUFEQU1fSUQ9OTkxNDExMTM2LnBuZw.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/jazz-soul-caf%C3%A9/pl.dcc30348803d4d2ab81642c87d933e90",
-      "interests": [
-        "jazz",
-        "soul"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 25,
-      "id": "apple:pl.3950454ced8c45a3b0cc693c2a7db97b",
-      "provider": "apple-music",
-      "appleId": "pl.3950454ced8c45a3b0cc693c2a7db97b",
-      "title": "Taylor Swift Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/1c/6f/29/1c6f2982-462a-51ce-c493-a2d558c5f0eb/ami_U003aidentity_U003a994af5c375f4c3aa96cd6ced4a700799-2026-12-11T21-13-32.775Z_cropped.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/taylor-swift-essentials/pl.3950454ced8c45a3b0cc693c2a7db97b",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 26,
-      "id": "apple:pl.eed3aed2f4ec4400888ce132cdaed8ef",
-      "provider": "apple-music",
-      "appleId": "pl.eed3aed2f4ec4400888ce132cdaed8ef",
-      "title": "Solid Gold Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/3e/7d/e4/3e7de400-0331-6a0e-7227-a6c0e50d8d1b/U0MtTVMtV1ctU29saWRfR29sZF9IaXRzLUFEQU1fSUQ9MTQ2OTQyMjcwMy5wbmc.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/solid-gold-hits/pl.eed3aed2f4ec4400888ce132cdaed8ef",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 27,
       "id": "apple:pl.1d5ead185d8a4a9089f3b952770b762c",
       "provider": "apple-music",
       "appleId": "pl.1d5ead185d8a4a9089f3b952770b762c",
@@ -417,52 +357,22 @@
       ]
     },
     {
-      "position": 28,
-      "id": "apple:pl.ad0ee1557e3e4feba314fd70f7982766",
+      "position": 24,
+      "id": "apple:pl.35b8520d9d6a486d9bf5c1b3331165b2",
       "provider": "apple-music",
-      "appleId": "pl.ad0ee1557e3e4feba314fd70f7982766",
-      "title": "Pure Workout",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/6d/56/85/6d5685d4-d8bd-d19a-5f8b-8226c1b384dd/f9dedde7-b559-40e4-b8fb-64ca89e2cbbd.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/pure-workout/pl.ad0ee1557e3e4feba314fd70f7982766",
+      "appleId": "pl.35b8520d9d6a486d9bf5c1b3331165b2",
+      "title": "Punjabi Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/89/2d/f6/892df696-d58f-971e-234c-8a90b83c910e/a29f614b-4cf7-4432-b734-51345429159a.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/punjabi-hits/pl.35b8520d9d6a486d9bf5c1b3331165b2",
       "interests": [
-        "workout"
+        "indian"
       ],
       "regions": [
         "NZ"
       ]
     },
     {
-      "position": 29,
-      "id": "apple:pl.4e00049190354efcb44c5aa5979a0c4f",
-      "provider": "apple-music",
-      "appleId": "pl.4e00049190354efcb44c5aa5979a0c4f",
-      "title": "Good Vibes Only",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d7/af/f1/d7aff16d-c5db-0820-cec6-619473be7f84/U0NHT09EIFZJQkVTTkwucG5n.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/good-vibes-only/pl.4e00049190354efcb44c5aa5979a0c4f",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 30,
-      "id": "apple:pl.e50ccee7318043eaaf8e8e28a2a55114",
-      "provider": "apple-music",
-      "appleId": "pl.e50ccee7318043eaaf8e8e28a2a55114",
-      "title": "2000s Hits Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/1c/3b/cd/1c3bcdcf-a42c-f453-8f46-634ea85d6457/4a1b0fae-64f7-4d30-8764-e1e1325ed079.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/2000s-hits-essentials/pl.e50ccee7318043eaaf8e8e28a2a55114",
-      "interests": [
-        "popular"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 31,
+      "position": 25,
       "id": "apple:pl.3b75f58905aa4486b08432f0e98846e8",
       "provider": "apple-music",
       "appleId": "pl.3b75f58905aa4486b08432f0e98846e8",
@@ -477,7 +387,37 @@
       ]
     },
     {
-      "position": 32,
+      "position": 26,
+      "id": "apple:pl.0eb0cf3412c14c9c9df870ca4da0ca6b",
+      "provider": "apple-music",
+      "appleId": "pl.0eb0cf3412c14c9c9df870ca4da0ca6b",
+      "title": "Back Porch Country",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f5/4c/83/f54c834d-5031-2c3b-6643-d7ee589fd2f5/U0MtTVMtV1ctQmFja19Qb3JjaF9Db3VudHJ5LUFEQU1fSUQ9MTI4MjEzMjIzNi5wbmc.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/back-porch-country/pl.0eb0cf3412c14c9c9df870ca4da0ca6b",
+      "interests": [
+        "country"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 27,
+      "id": "apple:pl.647db163f3f84ccd9a839e5b6e4f34a2",
+      "provider": "apple-music",
+      "appleId": "pl.647db163f3f84ccd9a839e5b6e4f34a2",
+      "title": "Fleetwood Mac Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/1d/51/17/1d5117c7-86de-3075-487c-bbfd06ed4b52/mza_8192933590323373427.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/fleetwood-mac-essentials/pl.647db163f3f84ccd9a839e5b6e4f34a2",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 28,
       "id": "apple:pl.c4074df0f3114c7d9572859645229d75",
       "provider": "apple-music",
       "appleId": "pl.c4074df0f3114c7d9572859645229d75",
@@ -493,15 +433,76 @@
       ]
     },
     {
-      "position": 33,
-      "id": "apple:pl.87bb5b36a9bd49db8c975607452bfa2b",
+      "position": 29,
+      "id": "apple:pl.5c7a6dfe62c647849e9679dae0b6b560",
       "provider": "apple-music",
-      "appleId": "pl.87bb5b36a9bd49db8c975607452bfa2b",
-      "title": "Today’s Country",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/14/e0/e3/14e0e3fa-e710-cd38-dcde-4ed7345bcbf3/98812de4-0436-4018-a36d-54da7d5d0d4b.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/todays-country/pl.87bb5b36a9bd49db8c975607452bfa2b",
+      "appleId": "pl.5c7a6dfe62c647849e9679dae0b6b560",
+      "title": "’90s R&B Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/9e/fc/4e/9efc4e2b-dbe8-31d8-7784-473893ddfd15/d32d72a5-f31a-4d1b-afe6-69910564424e.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/90s-r-b-essentials/pl.5c7a6dfe62c647849e9679dae0b6b560",
       "interests": [
-        "country"
+        "rnb"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 30,
+      "id": "apple:pl.6cbec98d25194addb2b012e681e0eff6",
+      "provider": "apple-music",
+      "appleId": "pl.6cbec98d25194addb2b012e681e0eff6",
+      "title": "Summer Vibes",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/91/c1/96/91c196b3-876d-35a0-80fb-1b559ecbd9a6/U0MtTVMtV1ctU3VtbWVyX1ZpYmVzLWR5bmFtaWNzLUFkYW1fSUQ9IDk3NjQ0OTIwMy5wbmc.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/summer-vibes/pl.6cbec98d25194addb2b012e681e0eff6",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 31,
+      "id": "apple:pl.3950454ced8c45a3b0cc693c2a7db97b",
+      "provider": "apple-music",
+      "appleId": "pl.3950454ced8c45a3b0cc693c2a7db97b",
+      "title": "Taylor Swift Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/1c/6f/29/1c6f2982-462a-51ce-c493-a2d558c5f0eb/ami_U003aidentity_U003a994af5c375f4c3aa96cd6ced4a700799-2026-12-11T21-13-32.775Z_cropped.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/taylor-swift-essentials/pl.3950454ced8c45a3b0cc693c2a7db97b",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 32,
+      "id": "apple:pl.63271312c084419891982eab46cc68ac",
+      "provider": "apple-music",
+      "appleId": "pl.63271312c084419891982eab46cc68ac",
+      "title": "Jazz Chill",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/90/48/90/90489014-9b8e-8f85-6c80-49bc69c5673c/U0MtTVMtV1ctSmF6el9DaGlsbC1BREFNX0lEPTExMjQ2NzgwMjMucG5n.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/jazz-chill/pl.63271312c084419891982eab46cc68ac",
+      "interests": [
+        "jazz",
+        "chill"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 33,
+      "id": "apple:pl.04ba8fa3d4e14ed4a084079cafd8a1fe",
+      "provider": "apple-music",
+      "appleId": "pl.04ba8fa3d4e14ed4a084079cafd8a1fe",
+      "title": "Dire Straits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/76/64/64/7664643e-dd96-0ef0-32c7-b5fa9c8ff918/mzl.sbkpivez.jpg/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/dire-straits-essentials/pl.04ba8fa3d4e14ed4a084079cafd8a1fe",
+      "interests": [
+        "popular"
       ],
       "regions": [
         "NZ"
@@ -509,12 +510,12 @@
     },
     {
       "position": 34,
-      "id": "apple:pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "id": "apple:pl.e50ccee7318043eaaf8e8e28a2a55114",
       "provider": "apple-music",
-      "appleId": "pl.f4d106fed2bd41149aaacabb233eb5eb",
-      "title": "Today’s Hits",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/fd/0e/24/fd0e24c0-6580-a608-921c-bbf76ead1215/0fb88b57-10f5-4754-a02d-09f01e15112c.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "appleId": "pl.e50ccee7318043eaaf8e8e28a2a55114",
+      "title": "2000s Hits Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/1c/3b/cd/1c3bcdcf-a42c-f453-8f46-634ea85d6457/4a1b0fae-64f7-4d30-8764-e1e1325ed079.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/2000s-hits-essentials/pl.e50ccee7318043eaaf8e8e28a2a55114",
       "interests": [
         "popular"
       ],
@@ -524,12 +525,12 @@
     },
     {
       "position": 35,
-      "id": "apple:pl.bf37b6fdf9ee4fa4bf36133908a8c5c7",
+      "id": "apple:pl.eed3aed2f4ec4400888ce132cdaed8ef",
       "provider": "apple-music",
-      "appleId": "pl.bf37b6fdf9ee4fa4bf36133908a8c5c7",
-      "title": "Happy Hour",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/a5/59/1e/a5591eba-36e7-9aca-12a3-616449c3849b/aecf2603-8df7-4366-85e9-a74461232264.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/happy-hour/pl.bf37b6fdf9ee4fa4bf36133908a8c5c7",
+      "appleId": "pl.eed3aed2f4ec4400888ce132cdaed8ef",
+      "title": "Solid Gold Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/3e/7d/e4/3e7de400-0331-6a0e-7227-a6c0e50d8d1b/U0MtTVMtV1ctU29saWRfR29sZF9IaXRzLUFEQU1fSUQ9MTQ2OTQyMjcwMy5wbmc.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/solid-gold-hits/pl.eed3aed2f4ec4400888ce132cdaed8ef",
       "interests": [
         "popular"
       ],
@@ -539,12 +540,12 @@
     },
     {
       "position": 36,
-      "id": "apple:pl.647db163f3f84ccd9a839e5b6e4f34a2",
+      "id": "apple:pl.46bf6d7a51aa48b6a27b37267d293f7f",
       "provider": "apple-music",
-      "appleId": "pl.647db163f3f84ccd9a839e5b6e4f34a2",
-      "title": "Fleetwood Mac Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/1d/51/17/1d5117c7-86de-3075-487c-bbfd06ed4b52/mza_8192933590323373427.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/fleetwood-mac-essentials/pl.647db163f3f84ccd9a839e5b6e4f34a2",
+      "appleId": "pl.46bf6d7a51aa48b6a27b37267d293f7f",
+      "title": "The Lounge",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/eb/4e/80/eb4e80d2-ee5d-211b-2663-c00243b1e149/U0MtTVMtV1ctVGhlX0xvdW5nZS1BREFNX0lEPTExMjQyMTIyODAucG5n.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/the-lounge/pl.46bf6d7a51aa48b6a27b37267d293f7f",
       "interests": [
         "popular"
       ],
@@ -554,73 +555,12 @@
     },
     {
       "position": 37,
-      "id": "apple:pl.94aeee85f6bd48058d1a53873db1e66d",
+      "id": "apple:pl.4df2177612984346a800ac135d142453",
       "provider": "apple-music",
-      "appleId": "pl.94aeee85f6bd48058d1a53873db1e66d",
-      "title": "’90s Rock Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/70/73/5a/70735ae4-5ab8-38b6-a83b-66041e6f8f9e/1c804ce9-0546-4231-ad49-bca88a57a895.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/90s-rock-essentials/pl.94aeee85f6bd48058d1a53873db1e66d",
-      "interests": [
-        "rock"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 38,
-      "id": "apple:pl.bcf0370c2ae7473cb29d5afb84c7b559",
-      "provider": "apple-music",
-      "appleId": "pl.bcf0370c2ae7473cb29d5afb84c7b559",
-      "title": "Easy Rock",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/44/23/9d/44239de9-a47f-cc2a-c56f-e9fe1ca04298/U0MtTVMtV1ctRWFzeV9Sb2NrLUFEQU1fSUQ9MTMyMjMxMTQyOS5wbmc.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/easy-rock/pl.bcf0370c2ae7473cb29d5afb84c7b559",
-      "interests": [
-        "rock"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 39,
-      "id": "apple:pl.674abcd261d04582b58d6388394cd047",
-      "provider": "apple-music",
-      "appleId": "pl.674abcd261d04582b58d6388394cd047",
-      "title": "Hip-Hop/R&B Throwback",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f3/ff/37/f3ff3768-3089-ae2f-f5d1-c89599b84313/U0MtTVMtV1ctSGlwLUhvcF9SX0JfVGhyb3diYWNrLUFEQU1fSUQ9MTExMjk3MjQzMC5wbmc.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/hip-hop-r-b-throwback/pl.674abcd261d04582b58d6388394cd047",
-      "interests": [
-        "hip-hop",
-        "rnb"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 40,
-      "id": "apple:pl.1a7fd42205674dd282d106f533f4bea6",
-      "provider": "apple-music",
-      "appleId": "pl.1a7fd42205674dd282d106f533f4bea6",
-      "title": "Classic Rock Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/0b/ca/8a/0bca8aff-bb5a-5845-040b-b274a09e2516/eb19a238-36fe-4f02-bbcb-2652b59e752e.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/classic-rock-essentials/pl.1a7fd42205674dd282d106f533f4bea6",
-      "interests": [
-        "rock"
-      ],
-      "regions": [
-        "NZ"
-      ]
-    },
-    {
-      "position": 41,
-      "id": "apple:pl.0d4aee5424c74d29ad15252eeb43d3b1",
-      "provider": "apple-music",
-      "appleId": "pl.0d4aee5424c74d29ad15252eeb43d3b1",
-      "title": "Feeling Happy",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/19/d7/86/19d7865d-5501-49be-27fa-cf4e6429e5d5/d1299e68-ec83-472b-bba1-e5e155d3d099.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/feeling-happy/pl.0d4aee5424c74d29ad15252eeb43d3b1",
+      "appleId": "pl.4df2177612984346a800ac135d142453",
+      "title": "Bob Marley Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/32/46/85/32468561-e97e-ceea-a440-edc8e45fbd18/65ca7595-6e33-4078-8336-1a269649174f_ami-identity-1239e4cc10efd3ed2be17108fa2fcbec-2023-09-14T20-49-21.083Z_cropped.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/bob-marley-essentials/pl.4df2177612984346a800ac135d142453",
       "interests": [
         "popular"
       ],
@@ -629,7 +569,53 @@
       ]
     },
     {
-      "position": 42,
+      "position": 38,
+      "id": "apple:pl.4e00049190354efcb44c5aa5979a0c4f",
+      "provider": "apple-music",
+      "appleId": "pl.4e00049190354efcb44c5aa5979a0c4f",
+      "title": "Good Vibes Only",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d7/af/f1/d7aff16d-c5db-0820-cec6-619473be7f84/U0NHT09EIFZJQkVTTkwucG5n.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/good-vibes-only/pl.4e00049190354efcb44c5aa5979a0c4f",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 39,
+      "id": "apple:pl.dcc30348803d4d2ab81642c87d933e90",
+      "provider": "apple-music",
+      "appleId": "pl.dcc30348803d4d2ab81642c87d933e90",
+      "title": "Jazz Soul Café",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/cb/61/17/cb61171b-d0da-46ca-1a19-9616a661859d/U0MtTVMtV1ctSmF6el9Tb3VsX0NhZmVfLUFEQU1fSUQ9OTkxNDExMTM2LnBuZw.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/jazz-soul-caf%C3%A9/pl.dcc30348803d4d2ab81642c87d933e90",
+      "interests": [
+        "jazz",
+        "soul"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 40,
+      "id": "apple:pl.88bc653184544ac5a3c88b4e92f8199d",
+      "provider": "apple-music",
+      "appleId": "pl.88bc653184544ac5a3c88b4e92f8199d",
+      "title": "Pure Party",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/8c/55/01/8c55013d-7c35-d9f8-c545-f0ac13bff4cd/U0MtTVMtV1ctUHVyZV9QYXJ0eS1BREFNX0lEPTEyOTAxMjg5NDgucG5n.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/pure-party/pl.88bc653184544ac5a3c88b4e92f8199d",
+      "interests": [
+        "popular"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 41,
       "id": "apple:pl.f54198ad42404535be13eabf3835fb22",
       "provider": "apple-music",
       "appleId": "pl.f54198ad42404535be13eabf3835fb22",
@@ -644,13 +630,13 @@
       ]
     },
     {
-      "position": 43,
-      "id": "apple:pl.7ccff6d4a36e4c0db37af3f77cdbb0dc",
+      "position": 42,
+      "id": "apple:pl.f30c526dddef46678f94d99ce5c16688",
       "provider": "apple-music",
-      "appleId": "pl.7ccff6d4a36e4c0db37af3f77cdbb0dc",
-      "title": "Fat Freddy's Drop Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f3/45/3c/f3453c00-322e-66f3-dc06-1789e48674a2/302a1701-9144-47c9-af77-54e8ad82901f_ami-identity-06295e774772615ecb4091564718cf35-2024-05-31T02-38-32.382Z_cropped.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/fat-freddys-drop-essentials/pl.7ccff6d4a36e4c0db37af3f77cdbb0dc",
+      "appleId": "pl.f30c526dddef46678f94d99ce5c16688",
+      "title": "Teddy Swims Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/04/1a/1f/041a1fc5-c514-e18b-8cb0-6cd5b2e82fcd/ami-identity-6acfba2c102ce0d21662c3346bcf6aa8-2026-04-09T16-56-36.154Z_cropped.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/teddy-swims-essentials/pl.f30c526dddef46678f94d99ce5c16688",
       "interests": [
         "popular"
       ],
@@ -659,13 +645,28 @@
       ]
     },
     {
-      "position": 44,
-      "id": "apple:pl.4b004100537543c28dea3b36df77ff63",
+      "position": 43,
+      "id": "apple:pl.1c1744bbc1174cf2880c53b302d428a0",
       "provider": "apple-music",
-      "appleId": "pl.4b004100537543c28dea3b36df77ff63",
-      "title": "Michael Bublé Christmas Essentials",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/fc/f0/47/fcf04715-934a-9b69-fe61-e4a9eb3ee4d0/721131a2-9240-4716-beda-98c439999951.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/michael-bubl%C3%A9-christmas-essentials/pl.4b004100537543c28dea3b36df77ff63",
+      "appleId": "pl.1c1744bbc1174cf2880c53b302d428a0",
+      "title": "Lo-Fi Jazz",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/e3/04/b2/e304b2a0-c213-5704-ed22-9add8271e17b/433be08f-87bd-42eb-9b6f-02366839aab3.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/lo-fi-jazz/pl.1c1744bbc1174cf2880c53b302d428a0",
+      "interests": [
+        "jazz"
+      ],
+      "regions": [
+        "NZ"
+      ]
+    },
+    {
+      "position": 44,
+      "id": "apple:pl.17a41e613df44c0ab2c0fcb49bda1e5f",
+      "provider": "apple-music",
+      "appleId": "pl.17a41e613df44c0ab2c0fcb49bda1e5f",
+      "title": "Disney Hits",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/54/c8/fa/54c8fa18-c6c1-dad7-b9e0-e91958561390/2e2e487a-1f96-47bd-9b92-1920ef30e3de.png/100x25cc.jpg",
+      "appleUrl": "https://music.apple.com/nz/playlist/disney-hits/pl.17a41e613df44c0ab2c0fcb49bda1e5f",
       "interests": [
         "popular"
       ],
@@ -690,14 +691,14 @@
     },
     {
       "position": 46,
-      "id": "apple:pl.1c1744bbc1174cf2880c53b302d428a0",
+      "id": "apple:pl.b0e04e25887741ea845e1d5c88397fd4",
       "provider": "apple-music",
-      "appleId": "pl.1c1744bbc1174cf2880c53b302d428a0",
-      "title": "Lo-Fi Jazz",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/e3/04/b2/e304b2a0-c213-5704-ed22-9add8271e17b/433be08f-87bd-42eb-9b6f-02366839aab3.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/lo-fi-jazz/pl.1c1744bbc1174cf2880c53b302d428a0",
+      "appleId": "pl.b0e04e25887741ea845e1d5c88397fd4",
+      "title": "Essential Christmas",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7c/51/2a/7c512a2c-85dc-0b31-7c65-9661a4b1cf36/dfba94c8-75c8-42d9-ae23-31ddd13573fe.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/essential-christmas/pl.b0e04e25887741ea845e1d5c88397fd4",
       "interests": [
-        "jazz"
+        "popular"
       ],
       "regions": [
         "NZ"
@@ -705,12 +706,12 @@
     },
     {
       "position": 47,
-      "id": "apple:pl.122bc516cd8045558e127ccd5f5d84cc",
+      "id": "apple:pl.4b004100537543c28dea3b36df77ff63",
       "provider": "apple-music",
-      "appleId": "pl.122bc516cd8045558e127ccd5f5d84cc",
-      "title": "100 All-Time Summer Songs",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/cd/e8/85/cde8851a-c5bb-2db4-7c19-962b8643d11d/89b07db0-4a09-466f-9c82-b6783aebcfc1.png/100x25cc.jpg",
-      "appleUrl": "https://music.apple.com/nz/playlist/100-all-time-summer-songs/pl.122bc516cd8045558e127ccd5f5d84cc",
+      "appleId": "pl.4b004100537543c28dea3b36df77ff63",
+      "title": "Michael Bublé Christmas Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/fc/f0/47/fcf04715-934a-9b69-fe61-e4a9eb3ee4d0/721131a2-9240-4716-beda-98c439999951.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/michael-bubl%C3%A9-christmas-essentials/pl.4b004100537543c28dea3b36df77ff63",
       "interests": [
         "popular"
       ],
@@ -720,12 +721,12 @@
     },
     {
       "position": 48,
-      "id": "apple:pl.89a3084973a34031b6d5fcd5a239ce44",
+      "id": "apple:pl.7ccff6d4a36e4c0db37af3f77cdbb0dc",
       "provider": "apple-music",
-      "appleId": "pl.89a3084973a34031b6d5fcd5a239ce44",
-      "title": "Family Road Trip",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/bd/e6/1f/bde61fc6-0dea-f89c-352b-5a5df709992e/05e5409e-72e2-4c84-91d0-4b1945114b7d.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/family-road-trip/pl.89a3084973a34031b6d5fcd5a239ce44",
+      "appleId": "pl.7ccff6d4a36e4c0db37af3f77cdbb0dc",
+      "title": "Fat Freddy's Drop Essentials",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f3/45/3c/f3453c00-322e-66f3-dc06-1789e48674a2/302a1701-9144-47c9-af77-54e8ad82901f_ami-identity-06295e774772615ecb4091564718cf35-2024-05-31T02-38-32.382Z_cropped.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/fat-freddys-drop-essentials/pl.7ccff6d4a36e4c0db37af3f77cdbb0dc",
       "interests": [
         "popular"
       ],
@@ -735,15 +736,14 @@
     },
     {
       "position": 49,
-      "id": "apple:pl.63271312c084419891982eab46cc68ac",
+      "id": "apple:pl.2af2eb86663c449c9432816ddb273ba0",
       "provider": "apple-music",
-      "appleId": "pl.63271312c084419891982eab46cc68ac",
-      "title": "Jazz Chill",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/90/48/90/90489014-9b8e-8f85-6c80-49bc69c5673c/U0MtTVMtV1ctSmF6el9DaGlsbC1BREFNX0lEPTExMjQ2NzgwMjMucG5n.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/jazz-chill/pl.63271312c084419891982eab46cc68ac",
+      "appleId": "pl.2af2eb86663c449c9432816ddb273ba0",
+      "title": "Kids Party",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/b9/f4/60/b9f4608f-5cd4-c24d-d7a3-6a6e585e1eb0/1c4f9c23-9459-4e21-b7c4-92ba30f20f6c.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/kids-party/pl.2af2eb86663c449c9432816ddb273ba0",
       "interests": [
-        "jazz",
-        "chill"
+        "popular"
       ],
       "regions": [
         "NZ"
@@ -751,12 +751,12 @@
     },
     {
       "position": 50,
-      "id": "apple:pl.46bf6d7a51aa48b6a27b37267d293f7f",
+      "id": "apple:pl.10fc76a3edc14e759deb60535854e339",
       "provider": "apple-music",
-      "appleId": "pl.46bf6d7a51aa48b6a27b37267d293f7f",
-      "title": "The Lounge",
-      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/eb/4e/80/eb4e80d2-ee5d-211b-2663-c00243b1e149/U0MtTVMtV1ctVGhlX0xvdW5nZS1BREFNX0lEPTExMjQyMTIyODAucG5n.png/1200x1200bb.jpg?l=en-AU",
-      "appleUrl": "https://music.apple.com/nz/playlist/the-lounge/pl.46bf6d7a51aa48b6a27b37267d293f7f",
+      "appleId": "pl.10fc76a3edc14e759deb60535854e339",
+      "title": "Feeling Good",
+      "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/8a/da/4f/8ada4f14-1b1b-eb01-789e-a2d2043528ce/3c77927f-66b3-4de2-b5c0-ea83d2943b0f.png/1200x1200bb.jpg?l=en-AU",
+      "appleUrl": "https://music.apple.com/nz/playlist/feeling-good/pl.10fc76a3edc14e759deb60535854e339",
       "interests": [
         "popular"
       ],
